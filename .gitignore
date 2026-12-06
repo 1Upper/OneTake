@@ -1,0 +1,21 @@
+# Local build output
+_site/
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep downloadable binaries in GitHub Releases, never in Git history
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.AppImage
+*.appimage
+*.zip
+*.tar.gz
+*.tgz
+*.7z
