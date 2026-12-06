@@ -21,6 +21,8 @@
       <nav class="header-nav" aria-label="Primary navigation">
         <a class="nav-link" href="#tools">Tools</a>
         <a class="nav-link" href="./quickmarkpad/en/">QuickMarkPad</a>
+        <a class="nav-link" href="./quicksearch/en/">QuickSearch</a>
+        <a class="nav-link" href="./quicktranslator/en/">QuickTranslator</a>
         <a class="nav-link" href="https://github.com/1Upper/OneTake/releases">Releases</a>
         <a class="nav-link" href="https://github.com/1Upper/OneTake/issues">Support</a>
       </nav>
@@ -38,7 +40,7 @@
             product documentation, release notes, and verified downloadable packages in one place.
           </p>
           <div class="actions">
-            <a class="btn btn-primary" href="./quickmarkpad/en/">Explore QuickMarkPad</a>
+            <a class="btn btn-primary" href="#tools">Explore Tools</a>
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/releases">Browse All Releases</a>
           </div>
         </div>
@@ -81,13 +83,58 @@
             </div>
           </article>
 
-          <!-- Future tools can be added by duplicating the tool-card block above -->
-          <article class="tool-card card-placeholder" aria-label="Upcoming tools">
-            <h3>More Tools Coming</h3>
-            <p class="tool-card-body">
-              OneTake is structured to host multiple standalone tools over time, each with dedicated pages, localized user guides where available, and product-prefixed GitHub Releases.
-            </p>
+          <!-- Tool entry: QuickSearch -->
+          <article class="tool-card">
+            <div>
+              <div class="tool-card-header">
+                <img class="tool-card-icon" src="./assets/quicksearch/icon.svg" alt="QuickSearch icon" width="44" height="44">
+                <div>
+                  <h3 class="tool-card-title">QuickSearch</h3>
+                  <div class="tool-card-version">v1.0 · Windows x64 (Rust &amp; C#)</div>
+                </div>
+              </div>
+              <p class="tool-card-body">
+                A fast standalone Windows local file indexing and search tool with native Rust (egui/DirectX 12 + CLI) and self-contained C# editions — supporting multi-folder scopes, bilingual field queries, Traditional-to-Simplified retry, and sidecar metadata.
+              </p>
+              <div class="meta-badges">
+                <span class="badge badge-accent">v1.0 Available</span>
+                <span class="badge">English</span>
+                <span class="badge">Simplified Chinese</span>
+              </div>
+            </div>
+            <div class="tool-card-footer">
+              <a class="btn btn-primary btn-sm" href="./quicksearch/en/">Docs &amp; Downloads (EN)</a>
+              <a class="btn btn-secondary btn-sm" href="./quicksearch/zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0">Release Notes</a>
+            </div>
           </article>
+
+          <!-- Tool entry: QuickTranslator -->
+          <article class="tool-card">
+            <div>
+              <div class="tool-card-header">
+                <img class="tool-card-icon" src="./assets/quicktranslator/icon.svg" alt="QuickTranslator icon" width="44" height="44">
+                <div>
+                  <h3 class="tool-card-title">QuickTranslator (Lingua)</h3>
+                  <div class="tool-card-version">v0.1.0 · Windows x64</div>
+                </div>
+              </div>
+              <p class="tool-card-body">
+                A pure Rust offline desktop app running local CPU inference via ONNX Runtime — combining 8-language NLLB translation (56 directions), CoEdIT English rewriting, and Qwen2.5 bilingual story generation with zero text uploads.
+              </p>
+              <div class="meta-badges">
+                <span class="badge badge-accent">v0.1.0 Available</span>
+                <span class="badge">English</span>
+                <span class="badge">Simplified Chinese</span>
+              </div>
+            </div>
+            <div class="tool-card-footer">
+              <a class="btn btn-primary btn-sm" href="./quicktranslator/en/">Docs &amp; Downloads (EN)</a>
+              <a class="btn btn-secondary btn-sm" href="./quicktranslator/zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0">Release Notes</a>
+            </div>
+          </article>
+          <!-- Future tools can be added by duplicating a tool-card block above -->
         </div>
       </div>
     </section>
@@ -116,6 +163,8 @@
       <p>OneTake · Published by 1Upper</p>
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="./quickmarkpad/en/">QuickMarkPad</a>
+        <a href="./quicksearch/en/">QuickSearch</a>
+        <a href="./quicktranslator/en/">QuickTranslator</a>
         <a href="https://github.com/1Upper/OneTake">GitHub Repository</a>
         <a href="https://github.com/1Upper/OneTake/releases">Releases</a>
         <a href="https://github.com/1Upper/OneTake/issues">Support &amp; Issues</a>

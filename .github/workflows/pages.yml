@@ -39,6 +39,8 @@ jobs:
             "404.html"
             "assets"
             "quickmarkpad"
+            "quicksearch"
+            "quicktranslator"
           )
 
           for item in "${WEBSITE_PATHS[@]}"; do

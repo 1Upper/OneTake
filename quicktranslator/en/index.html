@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuickTranslator (Lingua) — Documentation &amp; Downloads | OneTake</title>
+  <meta name="description" content="QuickTranslator (Lingua) is an offline Windows x64 desktop app built in Rust for local ONNX multilingual translation, English rewriting, and bilingual story generation.">
+  <link rel="canonical" href="https://1upper.github.io/OneTake/quicktranslator/en/">
+  <link rel="alternate" hreflang="en" href="https://1upper.github.io/OneTake/quicktranslator/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://1upper.github.io/OneTake/quicktranslator/zh-cn/">
+  <link rel="alternate" hreflang="x-default" href="https://1upper.github.io/OneTake/quicktranslator/en/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <img class="brand-mark" src="../../assets/favicon.svg" alt="" width="28" height="28">
+        <span>OneTake</span>
+      </a>
+      <nav class="header-nav" aria-label="QuickTranslator navigation">
+        <a class="nav-link" href="../../">Hub</a>
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="#downloads">Downloads</a>
+        <a class="nav-link" href="#install">Install</a>
+        <a class="nav-link" href="#usage">Usage</a>
+        <a class="nav-link" href="#requirements">Requirements</a>
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <a class="lang-link" href="./" aria-current="page" lang="en" hreflang="en">English</a>
+          <a class="lang-link" href="../zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-top">
+            <img class="app-icon" src="../../assets/quicktranslator/icon.svg" alt="QuickTranslator icon" width="56" height="56">
+            <div>
+              <p class="eyebrow">Offline Local AI Translation &amp; Writing</p>
+              <h1>QuickTranslator (Lingua)</h1>
+            </div>
+          </div>
+          <p class="lead">
+            A pure Rust / egui Windows desktop application for local CPU inference via ONNX Runtime — combining offline 8-language NLLB translation (56 directions), CoEdIT English rewriting, and Qwen2.5 bilingual story generation without ever uploading your text.
+          </p>
+          <div class="meta-badges">
+            <span class="badge badge-accent">Version 0.1.0</span>
+            <span class="badge">Windows x64</span>
+            <span class="badge">Offline ONNX CPU Inference</span>
+            <span class="badge">8 Languages · 56 Directions</span>
+            <span class="badge">App: Unlicense</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="#downloads">Download v0.1.0</a>
+            <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0">Release Notes</a>
+            <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/issues">Support &amp; Issues</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="features-heading">Verified Features</h2>
+          <p class="section-subtitle">
+            All inference runs locally on your CPU. Network access is used strictly when downloading or repairing model packages and ONNX Runtime.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <h3>Offline Multilingual Translation</h3>
+            <ul>
+              <li>Supports any pair across 8 languages (56 directions): English, Simplified Chinese, Traditional Chinese, Japanese, Spanish, Korean, French, and German (default: English → Simplified Chinese).</li>
+              <li>Uses INT8 <code>NLLB-200-distilled-600M</code> for cross-language translation and built-in OpenCC dictionaries for direct Simplified ↔ Traditional Chinese conversion and Traditional bridge normalization.</li>
+              <li>Dual-pane editor with language swap, Light/Dark themes, <code>Ctrl + Enter</code> to translate, cancellation, copy, and UTF-8 TXT export.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>English Rewrite Workspace</h3>
+            <ul>
+              <li>4 dedicated editing modes powered by INT8 <code>CoEdIT-Large</code>: <strong>Natural</strong>, <strong>Grammar</strong>, <strong>Formal</strong>, and <strong>Concise</strong>.</li>
+              <li>Optional <strong>Custom Rewrite Instruction</strong> box (accepts English or Chinese instructions up to 2,000 characters) reusing an installed <code>Qwen2.5-1.5B-Instruct</code> model.</li>
+              <li>Dedicated source/output panes, word counts, examples, TXT/text-PDF import, copy, export, and iterative polish without overwriting other workspaces.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Bilingual Story Generation</h3>
+            <ul>
+              <li>Generate or continue stories in Chinese or English using Q4 <code>Qwen2.5-1.5B-Instruct</code> (decoder-only with KV cache).</li>
+              <li>Configure character notes, genre, style, and generation cap (<code>256 / 512 / 768</code> tokens) with live streaming output.</li>
+              <li>Stop generation at any time while keeping the draft, continue writing from existing text or imported TXT/PDF, copy, or export to UTF-8 TXT.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Document Import &amp; Local Privacy</h3>
+            <ul>
+              <li>Paste text, choose files, or drag-and-drop UTF-8 (with or without BOM), UTF-16 LE/BE (with BOM) <code>.txt</code> files, or text-layer <code>.pdf</code> files (up to 30 MiB / 200,000 characters for translation).</li>
+              <li>Never uploads source text, translations, prompts, character notes, or telemetry.</li>
+              <li>Only UI preferences (theme, language pair, modes, paths) are saved; your source text and generated outputs are not auto-saved to disk.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Verified One-Click Model Downloads</h3>
+            <ul>
+              <li>Download and activate recommended ONNX models and Microsoft ONNX Runtime <code>1.22.0</code> directly inside the app with per-file and total progress bars.</li>
+              <li>Supports cancel, resumable <code>.part</code> downloads, cache reuse, cache locking, and full file-size + SHA-256 verification before loading.</li>
+              <li>Advanced settings also support pointing to a manually extracted ONNX Runtime <code>1.22.x</code> CPU package or compatible local model directory.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="downloads" aria-labelledby="downloads-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="downloads-heading">Downloads — QuickTranslator v0.1.0</h2>
+          <p class="section-subtitle">
+            The archive below links directly to the verified release asset published under tag
+            <a href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0"><code>quicktranslator-v0.1.0</code></a>.
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <article class="download-card" data-platform="windows">
+            <div class="download-card-head">
+              <h3>Windows</h3>
+              <span class="badge badge-accent">Portable ZIP · x64</span>
+            </div>
+            <ul class="download-list">
+              <li class="download-item">
+                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quicktranslator-v0.1.0/QuickTranslator-v0.1.0-windows-x64.zip">Download Windows Portable (.zip)</a>
+                <span class="download-meta"><code>QuickTranslator-v0.1.0-windows-x64.zip</code> · 6.7 MB · Contains <code>local-translator.exe</code> and <code>LICENSE</code></span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="notice" role="note">
+          <strong>Unsigned Executable, On-Demand Models &amp; Non-Commercial Model Licenses</strong>
+          <code>local-translator.exe</code> is currently unsigned (Windows SmartScreen may warn on first run) and does <strong>not</strong> bundle AI model weights. Models and ONNX Runtime are downloaded on demand inside the app after you review their sizes and licenses. Verify the ZIP against
+          <a href="https://github.com/1Upper/OneTake/releases/download/quicktranslator-v0.1.0/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>.
+        </div>
+
+        <div class="card">
+          <h3>Verify SHA-256 Checksum</h3>
+          <p>Download <a href="https://github.com/1Upper/OneTake/releases/download/quicktranslator-v0.1.0/SHA256SUMS.txt">SHA256SUMS.txt</a> alongside the archive and verify in PowerShell:</p>
+          <div class="code-block-wrap">
+            <button type="button" class="copy-btn" data-copy-target="qt-checksum-en" data-copied-label="Copied">Copy</button>
+            <pre><code id="qt-checksum-en">Get-FileHash .\QuickTranslator-v0.1.0-windows-x64.zip -Algorithm SHA256
+Get-Content .\SHA256SUMS.txt</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="install" aria-labelledby="install-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="install-heading">Installation &amp; First-Run Model Setup</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <h3>1. Extract &amp; Launch</h3>
+            <ul>
+              <li>Extract <code>QuickTranslator-v0.1.0-windows-x64.zip</code> to any folder of your choice.</li>
+              <li>Run <code>local-translator.exe</code>. If Windows SmartScreen warns about an unrecognized publisher, select <strong>More info</strong> → <strong>Run anyway</strong> after checking the SHA-256 hash.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>2. Download Models On Demand</h3>
+            <ul>
+              <li>On first launch, click the in-app download button in the workspace you want to use (Translation, English Rewrite, or Story Generation) and confirm the download size and model license.</li>
+              <li>Models and ONNX Runtime are cached in <code>C:\opt\Lingua\packages</code> (ensure your user account has read/write permission). Once verified, the app runs completely offline.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="usage" aria-labelledby="usage-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="usage-heading">Basic Usage &amp; Model Packages</h2>
+          <p class="section-subtitle">
+            Switch between Translation, English Rewrite, and Story Generation from the sidebar — each workspace preserves its own text independently during your session.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Workspace</th>
+                <th scope="col">Model Package</th>
+                <th scope="col">Approx. Download</th>
+                <th scope="col">Model License</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Offline Translation (8 languages)</td>
+                <td><code>NLLB-200-distilled-600M</code> (INT8) + ONNX Runtime 1.22.0</td>
+                <td>~934 MiB (~865 MiB model + ~69 MiB Runtime)</td>
+                <td><strong>CC-BY-NC-4.0</strong> (non-commercial)</td>
+              </tr>
+              <tr>
+                <td>English Rewrite (4 preset modes)</td>
+                <td><code>CoEdIT-Large</code> (INT8; shares Runtime)</td>
+                <td>~783 MiB (+ ~69 MiB if Runtime not yet installed)</td>
+                <td><strong>CC-BY-NC-4.0</strong> (non-commercial)</td>
+              </tr>
+              <tr>
+                <td>Story Generation &amp; Custom Rewrite</td>
+                <td><code>Qwen2.5-1.5B-Instruct</code> (Q4; shares Runtime)</td>
+                <td>~1.67 GiB (+ ~69 MiB if Runtime not yet installed)</td>
+                <td><strong>Apache-2.0</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="feature-grid" style="margin-top: 1.25rem;">
+          <article class="card">
+            <h3>Quick Workflow</h3>
+            <ul>
+              <li>Paste text or drag-and-drop a <code>.txt</code> / text-layer <code>.pdf</code> file into the source pane.</li>
+              <li>Press <kbd>Ctrl + Enter</kbd> (or click the action button) to translate, rewrite, or generate.</li>
+              <li>Click <strong>Cancel / Stop</strong> to halt after the current ONNX step, then copy or export the result as UTF-8 <code>.txt</code>.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Supported Translation Languages</h3>
+            <ul>
+              <li>English (<code>eng_Latn</code>), Simplified Chinese (<code>zho_Hans</code>), Traditional Chinese (<code>zho_Hant</code>), Japanese (<code>jpn_Jpan</code>)</li>
+              <li>Spanish (<code>spa_Latn</code>), Korean (<code>kor_Hang</code>), French (<code>fra_Latn</code>), German (<code>deu_Latn</code>)</li>
+              <li>All 56 directed pairs are supported; Simplified ↔ Traditional uses built-in OpenCC directly without generative drift.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="requirements" aria-labelledby="requirements-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="requirements-heading">System Requirements &amp; Limitations</h2>
+        </div>
+
+        <div class="card">
+          <ul>
+            <li><strong>Operating System:</strong> 64-bit Windows (x64). Automatic ONNX Runtime download currently targets Windows x64; the UI uses system Microsoft YaHei and OS CJK fallback fonts.</li>
+            <li><strong>Disk Space &amp; Memory:</strong> Translation requires ≥ 1.2 GiB free disk and several GiB free RAM; Story Generation recommends ≥ 4 GiB free disk and ≥ 8 GiB free RAM (especially if multiple models stay loaded).</li>
+            <li><strong>CPU Inference Speed:</strong> All models run locally on CPU and tasks execute serially in the background; generation speed depends on your CPU.</li>
+            <li><strong>Input Limits &amp; PDF Scope:</strong> Translation accepts up to 30 MiB / 200,000 characters (long texts split into ≤ 384-token chunks); Rewrite accepts up to 8,000 characters (384 tokens/line in CoEdIT mode); Story Generation accepts up to 8,000 characters / 1,024-token prompt context. Scanned/image-only PDFs are rejected with an error (no OCR).</li>
+            <li><strong>Model Licensing:</strong> While the application itself is under the Unlicense, <code>NLLB-200-distilled-600M</code> and <code>CoEdIT-Large</code> carry <strong>CC-BY-NC-4.0</strong> (non-commercial) licenses. <code>Qwen2.5-1.5B-Instruct</code> is licensed under <strong>Apache-2.0</strong>.</li>
+            <li><strong>Review AI Outputs &amp; Code Signing:</strong> Always review important translations, rewrites (numbers, negations, names, dates), and story drafts. Release v0.1.0 is unsigned and does not include auto-updates.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support" aria-labelledby="support-heading">
+      <div class="container">
+        <div class="card">
+          <h2 id="support-heading">Release Notes &amp; Support</h2>
+          <p>
+            View the asset list and release notes for version 0.1.0 on the
+            <a href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0">QuickTranslator v0.1.0 Release Page</a>.
+          </p>
+          <p>
+            To report a bug or ask a question, open an issue in the
+            <a href="https://github.com/1Upper/OneTake/issues">OneTake Issue Tracker</a>
+            and mention <code>QuickTranslator v0.1.0</code> along with your Windows version and workspace (Translation, Rewrite, or Story).
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>QuickTranslator (Lingua) v0.1.0 · Published on OneTake by 1Upper</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="../../">OneTake Hub</a>
+        <a href="../zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+        <a href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0">v0.1.0 Release</a>
+        <a href="https://github.com/1Upper/OneTake/issues">Support</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../../assets/site.js" defer></script>
+</body>
+</html>

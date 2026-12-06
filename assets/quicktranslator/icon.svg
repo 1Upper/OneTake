@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="QuickTranslator icon">
+  <defs>
+    <linearGradient id="qt-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b59c3"/>
+      <stop offset="100%" stop-color="#6b4de6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#qt-bg)"/>
+  <path d="M16 20h18M25 16v4M29 20c-1.5 6.5-5.5 11.5-12 14.5M20 24c2.2 4 5.5 7.2 10 9.5" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 46l7-18 7 18M37.4 40h9.2" fill="none" stroke="#dce7ff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

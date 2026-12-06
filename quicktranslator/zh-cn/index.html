@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuickTranslator (Lingua) — 使用文档与下载 | OneTake</title>
+  <meta name="description" content="QuickTranslator (Lingua) 是一款纯 Rust / egui 打造的 Windows x64 本地离线桌面应用，基于 ONNX Runtime 提供多语言翻译、英文改写与双语故事创作。">
+  <link rel="canonical" href="https://1upper.github.io/OneTake/quicktranslator/zh-cn/">
+  <link rel="alternate" hreflang="en" href="https://1upper.github.io/OneTake/quicktranslator/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://1upper.github.io/OneTake/quicktranslator/zh-cn/">
+  <link rel="alternate" hreflang="x-default" href="https://1upper.github.io/OneTake/quicktranslator/en/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <img class="brand-mark" src="../../assets/favicon.svg" alt="" width="28" height="28">
+        <span>OneTake</span>
+      </a>
+      <nav class="header-nav" aria-label="QuickTranslator 导航">
+        <a class="nav-link" href="../../">首页</a>
+        <a class="nav-link" href="#features">核心特性</a>
+        <a class="nav-link" href="#downloads">下载</a>
+        <a class="nav-link" href="#install">安装说明</a>
+        <a class="nav-link" href="#usage">基本用法</a>
+        <a class="nav-link" href="#requirements">系统要求</a>
+        <div class="lang-switcher" role="group" aria-label="语言切换">
+          <a class="lang-link" href="../en/" lang="en" hreflang="en">English</a>
+          <a class="lang-link" href="./" aria-current="page" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-top">
+            <img class="app-icon" src="../../assets/quicktranslator/icon.svg" alt="QuickTranslator 图标" width="56" height="56">
+            <div>
+              <p class="eyebrow">本地离线 AI 翻译与写作工具</p>
+              <h1>QuickTranslator (Lingua)</h1>
+            </div>
+          </div>
+          <p class="lead">
+            一款纯 Rust / egui 原生 Windows 桌面应用，基于 ONNX Runtime 在本地 CPU 上完成推理 —— 集离线 8 语种（56 个方向）NLLB 翻译、CoEdIT 英文改写与 Qwen2.5 双语故事创作于一体，绝不上传您的任何文本。
+          </p>
+          <div class="meta-badges">
+            <span class="badge badge-accent">版本 0.1.0</span>
+            <span class="badge">Windows x64</span>
+            <span class="badge">本地 ONNX CPU 推理</span>
+            <span class="badge">8 种语言 · 56 个方向</span>
+            <span class="badge">应用：Unlicense</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="#downloads">下载 v0.1.0</a>
+            <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0">发布说明</a>
+            <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/issues">问题反馈与支持</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="features-heading">已验证的核心特性</h2>
+          <p class="section-subtitle">
+            全部推理均在本地 CPU 上完成；仅在按需下载或修复模型包与 ONNX Runtime 时联网，不上传原文、译文或创作内容。
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <h3>离线多语言翻译</h3>
+            <ul>
+              <li>支持 8 种语言任意互译（共 56 个方向）：英语、简体中文、繁体中文、日语、西班牙语、韩语、法语与德语（默认英语 → 简体中文）。</li>
+              <li>跨语言翻译使用 INT8 量化 <code>NLLB-200-distilled-600M</code>；简体 ↔ 繁体直接使用内置 OpenCC 词典转换，繁体跨语言翻译通过简体规范化桥接以保证稳定。</li>
+              <li>双栏编辑器，支持浅色/深色主题、一键语言交换、<code>Ctrl + Enter</code> 触发翻译、取消任务、复制结果及导出 UTF-8 TXT。</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>English Rewrite 英文改写工作区</h3>
+            <ul>
+              <li>基于专用英文文本编辑模型 <code>CoEdIT-Large</code>（INT8），内置 4 种模式：<strong>自然改写</strong>、<strong>语法修正</strong>、<strong>正式表达</strong>与<strong>更简洁</strong>。</li>
+              <li>支持可选的<strong>自定义改写要求</strong>（可输入中/英文自然语言要求，上限 2,000 字符），复用已安装的 <code>Qwen2.5-1.5B-Instruct</code> 模型执行。</li>
+              <li>独立原文/结果双栏、字数统计、示例、TXT/文本型 PDF 导入、复制、导出与继续润色，切换工作区时不覆盖其他页面文本。</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>双语故事创作与续写</h3>
+            <ul>
+              <li>基于 Q4 量化 <code>Qwen2.5-1.5B-Instruct</code>（decoder-only + KV cache）支持中文与英文故事创作及已有内容续写。</li>
+              <li>可设置人物设定、题材、风格与单次生成上限（<code>256 / 512 / 768</code> tokens），实时流式输出完整 Unicode 文本。</li>
+              <li>随时点击停止并保留已生成草稿，支持导入 TXT/PDF 续写、将草稿作为上下文继续续写，以及复制与导出 UTF-8 TXT。</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>文档导入与本地隐私保护</h3>
+            <ul>
+              <li>支持粘贴、选择或拖放 UTF-8（可带 BOM）、带 BOM 的 UTF-16 LE/BE <code>.txt</code> 文件及文本层 <code>.pdf</code> 文件（翻译单文件上限 30 MiB / 200,000 字符）。</li>
+              <li>不访问云端翻译 API，不发送文本，不上传遥测数据。</li>
+              <li>仅保存主题、语言、模式与目录路径等界面偏好，不会自动将原文、译文、人物设定或生成结果写入磁盘。</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>带完整性校验的一键模型下载</h3>
+            <ul>
+              <li>应用内一键下载并启用推荐 ONNX 模型与微软 ONNX Runtime <code>1.22.0</code>，实时显示单文件及总进度。</li>
+              <li>支持取消、<code>.part</code> 断点续传、完整缓存复用、缓存锁保护，以及文件大小与 SHA-256 双重校验。</li>
+              <li>高级设置亦支持手动指定本机已下载的 ONNX Runtime <code>1.22.x</code> CPU 包或兼容的本地模型目录。</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="downloads" aria-labelledby="downloads-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="downloads-heading">下载 — QuickTranslator v0.1.0</h2>
+          <p class="section-subtitle">
+            以下便携压缩包直接指向标签为
+            <a href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0"><code>quicktranslator-v0.1.0</code></a>
+            的已验证发布资产。
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <article class="download-card" data-platform="windows">
+            <div class="download-card-head">
+              <h3>Windows</h3>
+              <span class="badge badge-accent">便携 ZIP · x64</span>
+            </div>
+            <ul class="download-list">
+              <li class="download-item">
+                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quicktranslator-v0.1.0/QuickTranslator-v0.1.0-windows-x64.zip">下载 Windows 便携版 (.zip)</a>
+                <span class="download-meta"><code>QuickTranslator-v0.1.0-windows-x64.zip</code> · 6.7 MB · 包含 <code>local-translator.exe</code> 与 <code>LICENSE</code></span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="notice" role="note">
+          <strong>未签名程序、按需下载模型与非商业模型许可说明</strong>
+          <code>local-translator.exe</code> 目前未进行代码签名（首次运行可能触发 Windows SmartScreen 提示），且压缩包<strong>不包含</strong> AI 模型权重。模型与 ONNX Runtime 需在首次使用时于应用内确认体积与许可后按需下载。请先使用
+          <a href="https://github.com/1Upper/OneTake/releases/download/quicktranslator-v0.1.0/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>
+          核对压缩包校验和。
+        </div>
+
+        <div class="card">
+          <h3>校验 SHA-256 哈希值</h3>
+          <p>下载 <a href="https://github.com/1Upper/OneTake/releases/download/quicktranslator-v0.1.0/SHA256SUMS.txt">SHA256SUMS.txt</a> 至同一目录，并在 PowerShell 中核对：</p>
+          <div class="code-block-wrap">
+            <button type="button" class="copy-btn" data-copy-target="qt-checksum-zh" data-copied-label="已复制">复制</button>
+            <pre><code id="qt-checksum-zh">Get-FileHash .\QuickTranslator-v0.1.0-windows-x64.zip -Algorithm SHA256
+Get-Content .\SHA256SUMS.txt</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="install" aria-labelledby="install-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="install-heading">安装与首次模型准备</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <h3>1. 解压并启动</h3>
+            <ul>
+              <li>将 <code>QuickTranslator-v0.1.0-windows-x64.zip</code> 解压到任意文件夹。</li>
+              <li>运行 <code>local-translator.exe</code>。若 Windows SmartScreen 弹出未识别发布者警告，请在核对 SHA-256 校验和后点击<strong>更多信息</strong> → <strong>仍要运行</strong>。</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>2. 应用内按需下载模型</h3>
+            <ul>
+              <li>首次使用翻译、英文改写或故事创作工作区时，点击对应的一键下载并启用按钮，确认下载体积与模型许可。</li>
+              <li>模型与 ONNX Runtime 缓存在 <code>C:\opt\Lingua\packages</code>（请确保当前用户具有读写权限）；下载校验完成后即可完全离线运行。</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="usage" aria-labelledby="usage-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="usage-heading">基本用法与模型包一览</h2>
+          <p class="section-subtitle">
+            在左侧栏切换翻译、English Rewrite 与文字生成/故事创作工作区，三个工作区在本次运行中各自保留文本、互不覆盖。
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">工作区</th>
+                <th scope="col">模型包</th>
+                <th scope="col">预计下载体积</th>
+                <th scope="col">原始模型许可</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>离线翻译（8 种语言）</td>
+                <td><code>NLLB-200-distilled-600M</code>（INT8）+ ONNX Runtime 1.22.0</td>
+                <td>约 934 MiB（模型约 865 MiB + Runtime 约 69 MiB）</td>
+                <td><strong>CC-BY-NC-4.0</strong>（仅限非商业用途）</td>
+              </tr>
+              <tr>
+                <td>English Rewrite（4 种预设模式）</td>
+                <td><code>CoEdIT-Large</code>（INT8；共用 Runtime）</td>
+                <td>约 783 MiB（未装 Runtime 时额外约 69 MiB）</td>
+                <td><strong>CC-BY-NC-4.0</strong>（仅限非商业用途）</td>
+              </tr>
+              <tr>
+                <td>故事创作与自定义改写</td>
+                <td><code>Qwen2.5-1.5B-Instruct</code>（Q4；共用 Runtime）</td>
+                <td>约 1.67 GiB（未装 Runtime 时额外约 69 MiB）</td>
+                <td><strong>Apache-2.0</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="feature-grid" style="margin-top: 1.25rem;">
+          <article class="card">
+            <h3>快速操作流程</h3>
+            <ul>
+              <li>粘贴文本，或直接拖入 <code>.txt</code> / 文本型 <code>.pdf</code> 文件至输入栏。</li>
+              <li>按 <kbd>Ctrl + Enter</kbd>（或点击执行按钮）开始翻译、改写或故事创作。</li>
+              <li>运行中可随时取消/停止（在当前 ONNX 推理步骤完成后生效），随后复制或导出 UTF-8 <code>.txt</code>。</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>支持的翻译语种</h3>
+            <ul>
+              <li>英语（<code>eng_Latn</code>）、简体中文（<code>zho_Hans</code>）、繁体中文（<code>zho_Hant</code>）、日语（<code>jpn_Jpan</code>）</li>
+              <li>西班牙语（<code>spa_Latn</code>）、韩语（<code>kor_Hang</code>）、法语（<code>fra_Latn</code>）、德语（<code>deu_Latn</code>）</li>
+              <li>支持全部 56 个互译方向；简体 ↔ 繁体由内置 OpenCC 直接转换，不经生成式改写。</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="requirements" aria-labelledby="requirements-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="requirements-heading">系统要求与限制</h2>
+        </div>
+
+        <div class="card">
+          <ul>
+            <li><strong>操作系统：</strong>64 位 Windows（x64）。自动准备 ONNX Runtime 目前仅支持 Windows x64；界面使用系统微软雅黑及系统 CJK 后备字体。</li>
+            <li><strong>磁盘与内存建议：</strong>翻译模型建议预留 ≥ 1.2 GiB 磁盘空间与数 GiB 可用内存；故事创作模型建议预留 ≥ 4 GiB 磁盘空间及至少 8 GiB 可用内存（多模型同时驻留时内存占用更高）。</li>
+            <li><strong>CPU 推理速度：</strong>所有推理均在本地 CPU 串行后台运行，生成速度取决于您的处理器性能。</li>
+            <li><strong>输入上限与 PDF 限制：</strong>翻译上限为 30 MiB / 200,000 字符（长文本按最多 384 token 分块）；改写上限为 8,000 字符（CoEdIT 单行连同指令最多 384 tokens）；故事创作输入上限 8,000 字符 / 1,024 tokens 上下文。无文本层的扫描件 PDF 会明确报错（不包含 OCR）。</li>
+            <li><strong>模型许可声明：</strong>应用程序本身采用 Unlicense，但 <code>NLLB-200-distilled-600M</code> 与 <code>CoEdIT-Large</code> 模型均采用 <strong>CC-BY-NC-4.0</strong>（仅限非商业用途）；<code>Qwen2.5-1.5B-Instruct</code> 采用 <strong>Apache-2.0</strong> 许可。</li>
+            <li><strong>人工复核与签名状态：</strong>重要译文、改写结果（尤其是数字、否定词、人名与日期）及故事草稿请人工核对。v0.1.0 未提供代码签名或自动更新功能。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support" aria-labelledby="support-heading">
+      <div class="container">
+        <div class="card">
+          <h2 id="support-heading">发布说明与技术支持</h2>
+          <p>
+            查看 v0.1.0 的完整资产清单与英文发布说明，请访问
+            <a href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0">QuickTranslator v0.1.0 发布页</a>。
+          </p>
+          <p>
+            如需报告缺陷或提出建议，请前往
+            <a href="https://github.com/1Upper/OneTake/issues">OneTake 问题反馈页</a>
+            提交 Issue，并注明 <code>QuickTranslator v0.1.0</code>、Windows 版本及对应工作区（翻译、改写或故事创作）。
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>QuickTranslator (Lingua) v0.1.0 · 由 1Upper 发布于 OneTake</p>
+      <nav class="footer-links" aria-label="页脚导航">
+        <a href="../../">OneTake 首页</a>
+        <a href="../en/" lang="en" hreflang="en">English</a>
+        <a href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0">v0.1.0 发布页</a>
+        <a href="https://github.com/1Upper/OneTake/issues">技术支持</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../../assets/site.js" defer></script>
+</body>
+</html>

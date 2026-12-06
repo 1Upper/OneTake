@@ -3,8 +3,9 @@
 **OneTake** is the public publishing, documentation, and binary distribution hub for software tools created by [1Upper](https://github.com/1Upper).
 
 - **Website:** https://1upper.github.io/OneTake/
-- **QuickMarkPad (English):** https://1upper.github.io/OneTake/quickmarkpad/en/
-- **QuickMarkPad (Simplified Chinese):** https://1upper.github.io/OneTake/quickmarkpad/zh-cn/
+- **QuickMarkPad:** [English](https://1upper.github.io/OneTake/quickmarkpad/en/) · [Simplified Chinese](https://1upper.github.io/OneTake/quickmarkpad/zh-cn/)
+- **QuickSearch:** [English](https://1upper.github.io/OneTake/quicksearch/en/) · [Simplified Chinese](https://1upper.github.io/OneTake/quicksearch/zh-cn/)
+- **QuickTranslator (Lingua):** [English](https://1upper.github.io/OneTake/quicktranslator/en/) · [Simplified Chinese](https://1upper.github.io/OneTake/quicktranslator/zh-cn/)
 - **Releases:** https://github.com/1Upper/OneTake/releases
 - **Support & Issue Tracker:** https://github.com/1Upper/OneTake/issues
 
@@ -22,11 +23,21 @@ OneTake/
 │   ├── favicon.svg
 │   ├── site.js
 │   ├── styles.css
-│   └── quickmarkpad/             # Public icon and verified screenshots for QuickMarkPad
+│   ├── quickmarkpad/             # Public icon and verified screenshots for QuickMarkPad
+│   ├── quicksearch/              # Public icon for QuickSearch
+│   └── quicktranslator/          # Public icon for QuickTranslator
 ├── quickmarkpad/
 │   ├── index.html                # Redirects to /OneTake/quickmarkpad/en/
 │   ├── en/index.html             # QuickMarkPad English product page & docs
 │   └── zh-cn/index.html          # QuickMarkPad Simplified Chinese product page & docs
+├── quicksearch/
+│   ├── index.html                # Redirects to /OneTake/quicksearch/en/
+│   ├── en/index.html             # QuickSearch English product page & docs
+│   └── zh-cn/index.html          # QuickSearch Simplified Chinese product page & docs
+├── quicktranslator/
+│   ├── index.html                # Redirects to /OneTake/quicktranslator/en/
+│   ├── en/index.html             # QuickTranslator English product page & docs
+│   └── zh-cn/index.html          # QuickTranslator Simplified Chinese product page & docs
 ├── 404.html                      # Fallback page for unknown routes
 ├── index.html                    # OneTake hub landing page
 └── README.md                     # Maintainer documentation (never deployed to Pages)
