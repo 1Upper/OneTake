@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QuickSearch — 文档与下载 | OneTake</title>
-  <meta name="description" content="QuickSearch 是一款毫秒级原生 Rust Windows x64 本地文件索引与搜索工具，包含桌面端与命令行。">
+  <meta name="description" content="QuickSearch 是一款毫秒级 Windows 本地文件搜索工具，支持中英文智能筛选、标签与快捷文件操作。">
   <link rel="canonical" href="https://1upper.github.io/OneTake/quicksearch/zh-cn/">
   <link rel="alternate" hreflang="en" href="https://1upper.github.io/OneTake/quicksearch/en/">
   <link rel="alternate" hreflang="zh-CN" href="https://1upper.github.io/OneTake/quicksearch/zh-cn/">
@@ -42,21 +42,14 @@
           <div class="hero-top">
             <img class="app-icon" src="../../assets/quicksearch/icon.svg" alt="QuickSearch 图标" width="64" height="64">
             <div>
-              <p class="eyebrow">原生 Rust Windows 文件搜索</p>
+              <p class="eyebrow">Windows 极速文件搜索</p>
               <h1>QuickSearch</h1>
             </div>
           </div>
           <p class="lead">
-            毫秒级 Windows x64 本地文件索引与检索工具 —— 将原生 Rust DirectX 12 桌面端与可脚本化 CLI 浓缩于 8.2 MB 绿色便携包。
+            毫秒级跨目录本地文件检索 —— 配备清爽桌面端、中英文智能筛选语法，以及可选命令行批量搜索。
           </p>
-          <div class="meta-badges">
-            <span class="badge badge-accent">v1.0 可下载</span>
-            <span class="badge">Windows x64</span>
-            <span class="badge">原生 Rust · 8.2 MB</span>
-            <span class="badge">桌面端 + CLI</span>
-            <span class="badge">Unlicense</span>
-          </div>
-          <div class="actions">
+          <div class="actions" style="margin-top: 1.5rem;">
             <a class="btn btn-primary" href="#downloads">下载 v1.0</a>
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0">发布说明</a>
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/issues">问题反馈</a>
@@ -77,20 +70,20 @@
             <a class="screenshot-trigger"
                href="../../assets/quicksearch/desktop-light.png"
                data-lightbox-src="../../assets/quicksearch/desktop-light.png"
-               data-lightbox-alt="QuickSearch Rust 桌面端浅色主题界面，展示中文字段查询 合同 类型:pdf"
-               data-lightbox-caption="浅色主题 — 原生中文字段别名查询（合同 类型:pdf）与多目录索引计数">
-              <img src="../../assets/quicksearch/desktop-light.png" alt="QuickSearch 浅色主题桌面端" width="1280" height="800">
+               data-lightbox-alt="QuickSearch 浅色主题界面，展示中文字段查询 合同 类型:pdf"
+               data-lightbox-caption="浅色主题 — 中文字段筛选（合同 类型:pdf）与多目录实时计数">
+              <img src="../../assets/quicksearch/desktop-light.png" alt="QuickSearch 浅色主题界面" width="1280" height="800">
             </a>
-            <figcaption>浅色主题 — 原生中文字段别名（<code>合同 类型:pdf</code>）与实时目录计数。</figcaption>
+            <figcaption>浅色主题 — 中文字段筛选（<code>合同 类型:pdf</code>）与实时目录计数。</figcaption>
           </figure>
 
           <figure class="screenshot-figure">
             <a class="screenshot-trigger"
                href="../../assets/quicksearch/desktop-dark.png"
                data-lightbox-src="../../assets/quicksearch/desktop-dark.png"
-               data-lightbox-alt="QuickSearch Rust 桌面端深色主题界面，展示 ext:pdf last:10 亚毫秒筛选结果"
-               data-lightbox-caption="深色主题 — 使用 ext:pdf last:10 跨多个索引目录毫秒级筛选最新 PDF">
-              <img src="../../assets/quicksearch/desktop-dark.png" alt="QuickSearch 深色主题桌面端" width="1280" height="800" loading="lazy">
+               data-lightbox-alt="QuickSearch 深色主题界面，展示 ext:pdf last:10 即时筛选结果"
+               data-lightbox-caption="深色主题 — 使用 ext:pdf last:10 跨多个目录即时筛选最新 PDF">
+              <img src="../../assets/quicksearch/desktop-dark.png" alt="QuickSearch 深色主题界面" width="1280" height="800" loading="lazy">
             </a>
             <figcaption>深色主题 — 使用 <code>ext:pdf last:10</code> 跨目录即时筛出最新 PDF。</figcaption>
           </figure>
@@ -109,32 +102,32 @@
             <div class="bento-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
             </div>
-            <h3>毫秒级并行检索</h3>
-            <p>跨多个 CRC32 校验的本地目录快照并行搜索，搭配 50 ms 防抖即输即得。</p>
+            <h3>毫秒级即时检索</h3>
+            <p>跨多个本地目录并行搜索，键入瞬间实时呈现精准结果。</p>
           </article>
 
           <article class="bento-card">
             <div class="bento-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
             </div>
-            <h3>中英文双语查询</h3>
-            <p>混用 <code>ext:</code>/<code>类型:</code>、<code>recent:</code>/<code>最近:</code>、<code>last:</code>/<code>最新:</code> 等过滤语法，并自动支持繁简二次重试。</p>
+            <h3>中英文智能筛选</h3>
+            <p>支持按类型、路径与时间筛选（<code>类型:pdf</code>、<code>最新:10</code>），自动兼容繁简体。</p>
           </article>
 
           <article class="bento-card">
             <div class="bento-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
             </div>
-            <h3>桌面端与 CLI 一体</h3>
-            <p><code>qsearch-desktop.exe</code> 与 <code>qcm.exe</code> 共用解析器与索引库，支持 <code>--json</code> 与 <code>--dry-run</code> 预演。</p>
+            <h3>桌面端与命令行一体</h3>
+            <p>桌面端与命令行共享同一索引和查询语法，支持批处理前安全预演。</p>
           </article>
 
           <article class="bento-card">
             <div class="bento-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
             </div>
-            <h3>伴生标签与评分</h3>
-            <p>通过 UTF-8 <code>.prop</code> 文件维护评分（<code>0–100</code>）、标签与发布年月，支持分组浏览。</p>
+            <h3>标签与评分整理</h3>
+            <p>为文件添加自定义标签与 0–100 评分并分组浏览，不改动原始文件内容。</p>
           </article>
 
           <article class="bento-card">
@@ -142,15 +135,15 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
             <h3>安全文件操作</h3>
-            <p>支持直接打开、定位目录、复制路径、重命名与批量移动，严格防止覆盖同名文件。</p>
+            <p>支持直接打开、在资源管理器中定位、复制路径、重命名与移动，防止覆盖同名文件。</p>
           </article>
 
           <article class="bento-card">
             <div class="bento-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
             </div>
-            <h3>零依赖绿色便携</h3>
-            <p>静态链接 MSVC 运行时的原生 Rust 程序，免安装、免 .NET、无常驻后台服务。</p>
+            <h3>解压即用</h3>
+            <p>轻巧绿色便携包，无需安装、无需额外环境、无常驻后台服务。</p>
           </article>
         </div>
       </div>
@@ -164,19 +157,19 @@
         <div class="usecase-grid">
           <article class="usecase-card">
             <h3>海量文档归档查找</h3>
-            <p>在多层嵌套的合同、发票或项目方案中亚毫秒定位目标文件。</p>
+            <p>在多层嵌套的合同、发票或项目方案中瞬间定位目标文件。</p>
           </article>
           <article class="usecase-card">
             <h3>跨目录近期文件盘点</h3>
-            <p>一条 <code>ext:pdf,docx last:10</code> 即可跨多个项目根目录列出最新交付物。</p>
+            <p>一条 <code>ext:pdf,docx last:10</code> 即可跨多个项目目录列出最新交付物。</p>
           </article>
           <article class="usecase-card">
             <h3>素材与资料库整理</h3>
-            <p>借助 <code>.prop</code> 评分与标签管理参考资料库，不改动原始文件内容。</p>
+            <p>用评分与标签管理参考资料库，既直观又不破坏原文件。</p>
           </article>
           <article class="usecase-card">
-            <h3>命令行安全批处理</h3>
-            <p>在 PowerShell 中结合 <code>qcm --json</code> 与 <code>--dry-run</code> 自动化检索、重命名或迁移。</p>
+            <h3>安全批量整理</h3>
+            <p>通过命令行结合预演模式，批量检索、重命名或归档文件更放心。</p>
           </article>
         </div>
       </div>
@@ -186,37 +179,22 @@
       <div class="container">
         <div class="section-header">
           <h2 id="downloads-heading">下载 — v1.0</h2>
-          <p class="section-subtitle">
-            已验证的原生 Rust 便携包，来自发布版本 <a href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0"><code>quicksearch-v1.0</code></a>。
-          </p>
         </div>
 
         <div class="download-grid">
           <article class="download-card" data-platform="windows">
             <div class="download-card-head">
               <h3>Windows</h3>
-              <span class="badge badge-accent">原生 Rust 便携 ZIP · x64</span>
+              <span class="badge">Windows 10 / 11 (64 位)</span>
             </div>
             <ul class="download-list">
               <li class="download-item">
                 <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/QuickSearch-rust-v1.0-win-x64.zip">下载 QuickSearch v1.0 (.zip)</a>
-                <span class="download-meta"><code>QuickSearch-rust-v1.0-win-x64.zip</code> · 8.2 MB · 内含 <code>qsearch-desktop.exe</code>、<code>qcm.exe</code> 与 <code>LICENSE</code></span>
+                <span class="download-meta">绿色便携 ZIP · 8.2 MB · 内含桌面端与命令行工具</span>
               </li>
             </ul>
           </article>
         </div>
-
-        <details class="details-box">
-          <summary>SHA-256 校验与 SmartScreen 提示</summary>
-          <div class="details-content">
-            <p>v1.0 可执行文件暂未进行代码签名。解压前请对照 <a href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> 核对哈希，如遇 SmartScreen 提示请点击<strong>更多信息 → 仍要运行</strong>：</p>
-            <div class="code-block-wrap">
-              <button type="button" class="copy-btn" data-copy-target="qs-sha-zh" data-copied-label="已复制">复制</button>
-              <pre><code id="qs-sha-zh">Get-FileHash .\QuickSearch-rust-v1.0-win-x64.zip -Algorithm SHA256
-Get-Content .\SHA256SUMS.txt</code></pre>
-            </div>
-          </div>
-        </details>
       </div>
     </section>
 
@@ -229,56 +207,37 @@ Get-Content .\SHA256SUMS.txt</code></pre>
         <div class="steps-grid">
           <article class="step-card">
             <div class="step-num">1</div>
-            <h3>解压即用</h3>
-            <p>解压到任意可写目录（如 <code>C:\Tools\QuickSearch</code>），且置于待索引目录之外。</p>
+            <h3>解压到任意目录</h3>
+            <p>将压缩包解压到任意文件夹（例如 <code>C:\Tools\QuickSearch</code>）。</p>
           </article>
           <article class="step-card">
             <div class="step-num">2</div>
-            <h3>添加索引目录</h3>
-            <p>运行 <code>qsearch-desktop.exe</code> 在左侧添加文件夹，或在终端执行 <code>qcm add "D:\Docs"</code>。</p>
+            <h3>添加搜索目录</h3>
+            <p>运行 <code>qsearch-desktop.exe</code>，在左侧添加需要索引的文件夹。</p>
           </article>
           <article class="step-card">
             <div class="step-num">3</div>
-            <h3>即时检索与操作</h3>
-            <p>输入关键词或字段过滤实时查看结果，按 <kbd>Enter</kbd> 打开或 <kbd>Ctrl + E</kbd> 定位所在目录。</p>
+            <h3>输入即搜</h3>
+            <p>键入关键词或筛选条件即时定位文件，按 <kbd>Enter</kbd> 打开或 <kbd>Ctrl + E</kbd> 定位所在目录。</p>
           </article>
         </div>
 
-        <div class="table-wrap" style="margin-bottom: 1.5rem;">
+        <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th scope="col">过滤语法 / 快捷键</th>
+                <th scope="col">筛选语法 / 快捷键</th>
                 <th scope="col">说明</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td><code>ext:pdf,docx</code> / <code>类型:pdf</code></td><td>按扩展名筛选（逗号表示“或”）</td></tr>
-              <tr><td><code>path:项目</code> / <code>路径:项目</code></td><td>按相对目录路径过滤</td></tr>
-              <tr><td><code>recent:10d</code> · <code>last:10</code> / <code>最新:10</code></td><td>最近 10 天更新 · 全局最新 10 个匹配</td></tr>
-              <tr><td><code>tag:精选</code> · <code>glob:*.md</code></td><td>匹配 <code>.prop</code> 标签 · 通配符匹配文件名</td></tr>
+              <tr><td><code>ext:pdf,docx</code> / <code>类型:pdf</code></td><td>按文件扩展名筛选</td></tr>
+              <tr><td><code>path:项目</code> / <code>路径:项目</code></td><td>按目录路径过滤</td></tr>
+              <tr><td><code>recent:10d</code> · <code>last:10</code> / <code>最新:10</code></td><td>最近 10 天更新 · 最新 10 个匹配</td></tr>
+              <tr><td><code>tag:精选</code> · <code>glob:*.md</code></td><td>按标签筛选 · 通配符匹配文件名</td></tr>
               <tr><td><kbd>Ctrl + F</kbd> · <kbd>Alt + S</kbd> · <kbd>Ctrl + C</kbd></td><td>聚焦搜索框 · 全选查询 · 复制完整路径</td></tr>
             </tbody>
           </table>
-        </div>
-
-        <div class="spec-grid">
-          <div class="spec-item">
-            <div class="spec-label">支持平台</div>
-            <div class="spec-value">Windows 10 / 11（64 位 x64），支持 DirectX 12</div>
-          </div>
-          <div class="spec-item">
-            <div class="spec-label">运行依赖</div>
-            <div class="spec-value">无 — 静态链接 MSVC 运行时</div>
-          </div>
-          <div class="spec-item">
-            <div class="spec-label">索引范围</div>
-            <div class="spec-value">文件名、路径、大小、修改时间与 <code>.prop</code> 元数据</div>
-          </div>
-          <div class="spec-item">
-            <div class="spec-label">数据目录</div>
-            <div class="spec-value">默认共用同级 <code>data/</code> 目录（可用 <code>--data-dir</code> 覆盖）</div>
-          </div>
         </div>
       </div>
     </section>
@@ -288,7 +247,7 @@ Get-Content .\SHA256SUMS.txt</code></pre>
         <div class="support-bar">
           <div>
             <h2>发布说明与支持</h2>
-            <p>查看 v1.0 完整发布说明，或在 OneTake 提交反馈与建议。</p>
+            <p>查看 v1.0 更新日志，或在 OneTake 提交反馈与建议。</p>
           </div>
           <div class="actions">
             <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0">v1.0 发布页</a>
@@ -311,7 +270,7 @@ Get-Content .\SHA256SUMS.txt</code></pre>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>QuickSearch v1.0 · 由 1Upper 发布于 OneTake</p>
+      <p>QuickSearch v1.0 · OneTake by 1Upper</p>
       <nav class="footer-links" aria-label="页脚导航">
         <a href="../../">OneTake 首页</a>
         <a href="../en/" lang="en" hreflang="en">English</a>

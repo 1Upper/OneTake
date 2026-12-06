@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QuickTranslator (Lingua) — 文档与下载 | OneTake</title>
-  <meta name="description" content="QuickTranslator (Lingua) 是一款基于 Rust 的 Windows x64 离线本地 AI 翻译、英语语法纠错与文本改写桌面应用。">
+  <meta name="description" content="QuickTranslator (Lingua) 是一款完全离线的 Windows 桌面应用，支持 8 语种翻译、英语语法纠错与多风格改写。">
   <link rel="canonical" href="https://1upper.github.io/OneTake/quicktranslator/zh-cn/">
   <link rel="alternate" hreflang="en" href="https://1upper.github.io/OneTake/quicktranslator/en/">
   <link rel="alternate" hreflang="zh-CN" href="https://1upper.github.io/OneTake/quicktranslator/zh-cn/">
@@ -42,21 +42,14 @@
           <div class="hero-top">
             <img class="app-icon" src="../../assets/quicktranslator/icon.svg" alt="QuickTranslator 图标" width="64" height="64">
             <div>
-              <p class="eyebrow">离线本地 AI 写作与翻译工作室</p>
+              <p class="eyebrow">离线翻译与写作工作室</p>
               <h1>QuickTranslator (Lingua)</h1>
             </div>
           </div>
           <p class="lead">
-            100% 本地运行的 Windows x64 翻译、英语语法纠错与语气改写工具 —— 基于 Rust、ONNX Runtime 与 llama.cpp，全文永不上传云端。
+            完全离线完成 8 语种翻译、英语语法纠错与文本语气改写 —— 所有文字始终留在你的电脑本地。
           </p>
-          <div class="meta-badges">
-            <span class="badge badge-accent">v0.1.0 可下载</span>
-            <span class="badge">Windows x64</span>
-            <span class="badge">8 种语言</span>
-            <span class="badge">100% 本地推理</span>
-            <span class="badge">应用：Unlicense</span>
-          </div>
-          <div class="actions">
+          <div class="actions" style="margin-top: 1.5rem;">
             <a class="btn btn-primary" href="#downloads">下载 v0.1.0</a>
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0">发布说明</a>
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/issues">问题反馈</a>
@@ -77,22 +70,22 @@
             <a class="screenshot-trigger"
                href="../../assets/quicktranslator/translate-light.png"
                data-lightbox-src="../../assets/quicktranslator/translate-light.png"
-               data-lightbox-alt="QuickTranslator 浅色主题翻译界面，展示本地 NLLB-200 英译简中结果"
-               data-lightbox-caption="翻译工作区（浅色主题）— 双栏本地 NLLB-200 神经翻译与实时耗时显示">
+               data-lightbox-alt="QuickTranslator 浅色主题翻译界面"
+               data-lightbox-caption="翻译（浅色主题）— 双栏离线英文到简体中文翻译">
               <img src="../../assets/quicktranslator/translate-light.png" alt="QuickTranslator 浅色主题翻译界面" width="1344" height="852">
             </a>
-            <figcaption>翻译（浅色主题）— 双栏本地 NLLB-200 英文 → 简体中文离线翻译。</figcaption>
+            <figcaption>翻译（浅色主题）— 双栏离线英文 → 简体中文翻译。</figcaption>
           </figure>
 
           <figure class="screenshot-figure">
             <a class="screenshot-trigger"
                href="../../assets/quicktranslator/rewrite-dark.png"
                data-lightbox-src="../../assets/quicktranslator/rewrite-dark.png"
-               data-lightbox-alt="QuickTranslator 深色主题改写界面，展示本地 Qwen2.5-1.5B 四种语气预设"
-               data-lightbox-caption="改写工作区（深色主题）— 本地 Qwen2.5-1.5B 支持正式、轻松、精简与流畅四种风格">
+               data-lightbox-alt="QuickTranslator 深色主题改写界面"
+               data-lightbox-caption="改写（深色主题）— 一键切换正式、轻松、精简与流畅四种风格">
               <img src="../../assets/quicktranslator/rewrite-dark.png" alt="QuickTranslator 深色主题改写界面" width="1344" height="852" loading="lazy">
             </a>
-            <figcaption>改写（深色主题）— 本地 Qwen2.5-1.5B 一键切换正式、轻松、精简与流畅风格。</figcaption>
+            <figcaption>改写（深色主题）— 离线一键切换正式、轻松、精简与流畅风格。</figcaption>
           </figure>
         </div>
       </div>
@@ -110,7 +103,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
             </div>
             <h3>8 语种离线互译</h3>
-            <p>内置 NLLB-200，支持英、简中、繁中、日、西、韩、法、德互译与源语自动检测。</p>
+            <p>支持英、简中、繁中、日、西、韩、法、德互译，并自动识别源语言。</p>
           </article>
 
           <article class="bento-card">
@@ -118,39 +111,39 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
             </div>
             <h3>英语语法逐词纠错</h3>
-            <p>专用 CoEdIT-Large 本地模型，以行内逐词差异高亮直观呈现每一处改动。</p>
+            <p>自动修正英文语法与表达问题，并以清晰的逐词高亮展示每处改动。</p>
           </article>
 
           <article class="bento-card">
             <div class="bento-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
             </div>
-            <h3>多风格本地改写</h3>
-            <p>使用 Qwen2.5-1.5B 进行中英文改写，提供正式、轻松、精简、流畅 4 种预设。</p>
+            <h3>4 种改写风格</h3>
+            <p>支持中英文草稿一键改写为正式、轻松、精简或流畅表达。</p>
           </article>
 
           <article class="bento-card">
             <div class="bento-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
             </div>
-            <h3>完全端侧隐私</h3>
-            <p>无需 API 密钥、账号或联网遥测；模型包下载完成后即可全程断网使用。</p>
+            <h3>完全隐私与离线</h3>
+            <p>无需账号、无需 API 密钥、绝不上传文本，语言包下载后断网也能顺畅使用。</p>
           </article>
 
           <article class="bento-card">
             <div class="bento-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             </div>
-            <h3>按需模型管理</h3>
-            <p>应用内按需拉取所需模型，自动执行 SHA-256 校验并展示实时下载进度。</p>
+            <h3>按需下载离线包</h3>
+            <p>在应用内按需选择翻译、语法或改写离线包，不用不占空间。</p>
           </article>
 
           <article class="bento-card">
             <div class="bento-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
             </div>
-            <h3>6.7 MB 轻量 Rust 桌面端</h3>
-            <p>原生 DirectX 12 界面，支持浅/深主题与可选 Vulkan GPU 加速，告别 Electron 臃肿。</p>
+            <h3>轻量清爽桌面体验</h3>
+            <p>启动迅速，支持浅色与深色主题、一键复制与高效快捷键。</p>
           </article>
         </div>
       </div>
@@ -164,19 +157,19 @@
         <div class="usecase-grid">
           <article class="usecase-card">
             <h3>机密与内部文档</h3>
-            <p>在本地安全翻译合同、人事记录或架构文档，杜绝敏感信息外泄。</p>
+            <p>在本地安全翻译合同、人事记录或内部方案，避免把敏感内容粘贴到网页。</p>
           </article>
           <article class="usecase-card">
-            <h3>断网与差旅办公</h3>
-            <p>在飞行途中或隔离内网环境中依然稳定使用翻译、纠错与改写。</p>
+            <h3>差旅与断网办公</h3>
+            <p>在飞机上或隔离内网环境中依然随时可用翻译、纠错与改写。</p>
           </article>
           <article class="usecase-card">
             <h3>英文邮件与文档润色</h3>
-            <p>通过逐词差异高亮核对语法修订，让英文邮件与 PR 说明更地道。</p>
+            <p>逐词对比查看语法修改建议，让英文邮件与方案更自然地道。</p>
           </article>
           <article class="usecase-card">
-            <h3>一键调整表达语气</h3>
-            <p>在本地将口语草稿快速改写为正式公告或精炼摘要。</p>
+            <h3>一键调整语气</h3>
+            <p>把随手写下的草稿快速整理成正式通知或精炼摘要。</p>
           </article>
         </div>
       </div>
@@ -186,118 +179,76 @@
       <div class="container">
         <div class="section-header">
           <h2 id="downloads-heading">下载 — v0.1.0</h2>
-          <p class="section-subtitle">
-            已验证便携包，来自发布版本 <a href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0"><code>quicktranslator-v0.1.0</code></a>。
-          </p>
         </div>
 
         <div class="download-grid">
           <article class="download-card" data-platform="windows">
             <div class="download-card-head">
               <h3>Windows</h3>
-              <span class="badge badge-accent">便携 ZIP · x64</span>
+              <span class="badge">Windows 10 / 11 (64 位)</span>
             </div>
             <ul class="download-list">
               <li class="download-item">
                 <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quicktranslator-v0.1.0/QuickTranslator-v0.1.0-windows-x64.zip">下载 QuickTranslator v0.1.0 (.zip)</a>
-                <span class="download-meta"><code>QuickTranslator-v0.1.0-windows-x64.zip</code> · 6.7 MB · 内含 <code>local-translator.exe</code> 与 <code>LICENSE</code></span>
+                <span class="download-meta">绿色便携 ZIP · 6.7 MB · 首次使用时在应用内按需下载离线语言包</span>
               </li>
             </ul>
           </article>
         </div>
-
-        <details class="details-box">
-          <summary>SHA-256 校验、SmartScreen 与首次模型下载说明</summary>
-          <div class="details-content">
-            <p>v0.1.0 暂未进行代码签名，且为保持下载轻巧未内置模型权重。运行前请先对照 <a href="https://github.com/1Upper/OneTake/releases/download/quicktranslator-v0.1.0/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> 核对哈希：</p>
-            <div class="code-block-wrap">
-              <button type="button" class="copy-btn" data-copy-target="qt-sha-zh" data-copied-label="已复制">复制</button>
-              <pre><code id="qt-sha-zh">Get-FileHash .\QuickTranslator-v0.1.0-windows-x64.zip -Algorithm SHA256
-Get-Content .\SHA256SUMS.txt</code></pre>
-            </div>
-            <ul>
-              <li><strong>首次模型下载：</strong>模型与 ONNX Runtime 会在应用内按需从 Hugging Face / GitHub 下载至 <code>C:\opt\Lingua\packages</code>（全部安装约 3.0 GiB）。</li>
-              <li><strong>第三方模型协议：</strong>应用程序采用 Unlicense；各模型遵循各自上游协议（NLLB-200 为 CC-BY-NC-4.0、CoEdIT-Large 为 CC-BY-NC-SA-4.0、Qwen2.5-1.5B 为 Apache-2.0、ONNX Runtime 为 MIT）。</li>
-            </ul>
-          </div>
-        </details>
       </div>
     </section>
 
     <section class="section" id="guide" aria-labelledby="guide-heading">
       <div class="container">
         <div class="section-header">
-          <h2 id="guide-heading">快速上手与本地模型一览</h2>
+          <h2 id="guide-heading">快速上手与功能工作区</h2>
         </div>
 
         <div class="steps-grid">
           <article class="step-card">
             <div class="step-num">1</div>
             <h3>解压并运行</h3>
-            <p>在 Windows x64 解压并启动 <code>local-translator.exe</code>（若遇 SmartScreen 提示请选择<strong>更多信息 → 仍要运行</strong>）。</p>
+            <p>解压到任意文件夹，双击 <code>local-translator.exe</code> 即可启动。</p>
           </article>
           <article class="step-card">
             <div class="step-num">2</div>
-            <h3>按需下载模型</h3>
-            <p>在左侧打开 <strong>Models</strong> 按需下载所需工作区模型，程序会自动完成 SHA-256 完整性校验。</p>
+            <h3>下载所需离线包</h3>
+            <p>在左侧打开 <strong>Models</strong>，按需下载你常用的离线工作区包。</p>
           </article>
           <article class="step-card">
             <div class="step-num">3</div>
             <h3>全程离线使用</h3>
-            <p>在翻译、语法与改写工作区间自由切换，按 <kbd>Ctrl + Enter</kbd> 立即触发本地推理。</p>
+            <p>在翻译、语法与改写间自由切换，按 <kbd>Ctrl + Enter</kbd> 立即生成结果。</p>
           </article>
         </div>
 
-        <div class="table-wrap" style="margin-bottom: 1.5rem;">
+        <div class="table-wrap">
           <table>
             <thead>
               <tr>
                 <th scope="col">工作区</th>
-                <th scope="col">模型与引擎</th>
-                <th scope="col">约占空间</th>
-                <th scope="col">上游许可协议</th>
+                <th scope="col">支持内容</th>
+                <th scope="col">离线包大小</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>翻译</strong>（8 语种）</td>
-                <td>NLLB-200-distilled-600M INT8 · ONNX Runtime 1.22.0</td>
-                <td>约 934 MiB</td>
-                <td>CC-BY-NC-4.0（非商业用途）</td>
+                <td><strong>翻译</strong></td>
+                <td>8 种语言互译：英、简中、繁中、日、西、韩、法、德</td>
+                <td>约 0.9 GB</td>
               </tr>
               <tr>
-                <td><strong>语法</strong>（英语）</td>
-                <td>CoEdIT-Large INT8 · ONNX Runtime 1.22.0</td>
-                <td>约 758 MiB</td>
-                <td>CC-BY-NC-SA-4.0（非商业用途）</td>
+                <td><strong>语法</strong></td>
+                <td>英语语法纠错与逐词高亮对比</td>
+                <td>约 0.8 GB</td>
               </tr>
               <tr>
-                <td><strong>改写</strong>（中/英）</td>
-                <td>Qwen2.5-1.5B-Instruct Q4_K_M · llama.cpp</td>
-                <td>约 1.22 GiB</td>
-                <td>Apache-2.0</td>
+                <td><strong>改写</strong></td>
+                <td>中英文正式、轻松、精简、流畅 4 种风格</td>
+                <td>约 1.2 GB</td>
               </tr>
             </tbody>
           </table>
-        </div>
-
-        <div class="spec-grid">
-          <div class="spec-item">
-            <div class="spec-label">支持平台</div>
-            <div class="spec-value">Windows 10 / 11（64 位 x64），支持 DirectX 12</div>
-          </div>
-          <div class="spec-item">
-            <div class="spec-label">内存与磁盘</div>
-            <div class="spec-value">建议 8 GB 内存（全模型推荐 16 GB）· 约 3.5 GB 空间</div>
-          </div>
-          <div class="spec-item">
-            <div class="spec-label">GPU 加速</div>
-            <div class="spec-value">Qwen2.5 改写支持可选 Vulkan GPU（默认 CPU）</div>
-          </div>
-          <div class="spec-item">
-            <div class="spec-label">支持语言</div>
-            <div class="spec-value">英、简体中文、繁體中文、日、西、韩、法、德</div>
-          </div>
         </div>
       </div>
     </section>
@@ -307,7 +258,7 @@ Get-Content .\SHA256SUMS.txt</code></pre>
         <div class="support-bar">
           <div>
             <h2>发布说明与支持</h2>
-            <p>查看 v0.1.0 完整发布说明与模型许可明细，或在 OneTake 提交反馈。</p>
+            <p>查看 v0.1.0 更新日志与说明，或在 OneTake 提交使用反馈。</p>
           </div>
           <div class="actions">
             <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0">v0.1.0 发布页</a>
@@ -330,7 +281,7 @@ Get-Content .\SHA256SUMS.txt</code></pre>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>QuickTranslator (Lingua) v0.1.0 · 由 1Upper 发布于 OneTake</p>
+      <p>QuickTranslator (Lingua) v0.1.0 · OneTake by 1Upper</p>
       <nav class="footer-links" aria-label="页脚导航">
         <a href="../../">OneTake 首页</a>
         <a href="../en/" lang="en" hreflang="en">English</a>
