@@ -23,6 +23,8 @@
       </a>
       <nav class="header-nav" aria-label="QuickTranslator navigation">
         <a class="nav-link" href="../../">Hub</a>
+        <a class="nav-link" href="#screenshots">Screenshots</a>
+        <a class="nav-link" href="#highlights">Highlights</a>
         <a class="nav-link" href="#features">Features</a>
         <a class="nav-link" href="#downloads">Downloads</a>
         <a class="nav-link" href="#install">Install</a>
@@ -53,7 +55,7 @@
           <div class="meta-badges">
             <span class="badge badge-accent">Version 0.1.0</span>
             <span class="badge">Windows x64</span>
-            <span class="badge">Offline ONNX CPU Inference</span>
+            <span class="badge">Native Rust (6.7 MB)</span>
             <span class="badge">8 Languages · 56 Directions</span>
             <span class="badge">App: Unlicense</span>
           </div>
@@ -62,6 +64,78 @@
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0">Release Notes</a>
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/issues">Support &amp; Issues</a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots" aria-labelledby="screenshots-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="screenshots-heading">Screenshots</h2>
+          <p class="section-subtitle">
+            Real captures of QuickTranslator (Lingua) running local ONNX CPU inference on Windows in Light and Dark themes. Select any image to view it larger.
+          </p>
+        </div>
+
+        <div class="screenshot-grid">
+          <figure class="screenshot-figure">
+            <a class="screenshot-trigger"
+               href="../../assets/quicktranslator/translate-light.png"
+               data-lightbox-src="../../assets/quicktranslator/translate-light.png"
+               data-lightbox-alt="QuickTranslator (Lingua) Light theme showing offline English to Simplified Chinese translation via local NLLB ONNX Runtime"
+               data-lightbox-caption="Light Theme — Offline English to Simplified Chinese translation with TXT/PDF import and local NLLB model">
+              <img src="../../assets/quicktranslator/translate-light.png"
+                   alt="QuickTranslator (Lingua) Light theme showing offline English to Simplified Chinese translation via local NLLB ONNX Runtime"
+                   width="1344" height="852">
+            </a>
+            <figcaption>Light Theme — Offline 8-language translation (<code>English → 简体中文</code>) running completely on local CPU.</figcaption>
+          </figure>
+
+          <figure class="screenshot-figure">
+            <a class="screenshot-trigger"
+               href="../../assets/quicktranslator/rewrite-dark.png"
+               data-lightbox-src="../../assets/quicktranslator/rewrite-dark.png"
+               data-lightbox-alt="QuickTranslator (Lingua) Dark theme showing offline English Rewrite in concise mode using local CoEdIT ONNX Runtime"
+               data-lightbox-caption="Dark Theme — Sub-second offline English Rewrite (CoEdIT) tightening an email draft locally">
+              <img src="../../assets/quicktranslator/rewrite-dark.png"
+                   alt="QuickTranslator (Lingua) Dark theme showing offline English Rewrite in concise mode using local CoEdIT ONNX Runtime"
+                   width="1344" height="852" loading="lazy">
+            </a>
+            <figcaption>Dark Theme — Instant local English Rewrite (<code>更简洁 / Concise</code> mode) via CoEdIT ONNX Runtime.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="highlights" aria-labelledby="highlights-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="highlights-heading">Key Highlights &amp; Use Cases</h2>
+          <p class="section-subtitle">
+            Designed for people who want fast translation, English editing, and writing assistance without sending private text to cloud APIs.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <h3>What Makes It Stand Out</h3>
+            <ul>
+              <li><strong>True Local Privacy:</strong> Your text stays strictly in RAM during inference — zero cloud requests, zero telemetry, and no auto-saved history files on disk.</li>
+              <li><strong>No GPU or Python Setup:</strong> Runs directly on standard x64 CPUs via ONNX Runtime in a compact 6.7 MB portable Rust package with one-click in-app model setup.</li>
+              <li><strong>Three Workspaces, One App:</strong> Switch cleanly between 8-language translation (NLLB), targeted English rewriting (CoEdIT), and bilingual creative writing (Qwen2.5) without juggling multiple tools.</li>
+              <li><strong>Direct Document Import &amp; Export:</strong> Drag and drop <code>.txt</code> or text-layer <code>.pdf</code> files straight into the workspace, then save results locally as UTF-8 <code>.txt</code>.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Where It Shines (Use Cases)</h3>
+            <ul>
+              <li><strong>Sensitive Contracts &amp; Internal Docs:</strong> Translate confidential business memos, NDAs, internal specs, or PDFs in air-gapped or restricted networks without cloud exposure.</li>
+              <li><strong>Daily English Email &amp; Technical Writing:</strong> Tighten wordy messages, fix grammar, or shift tone to formal or neutral in under a second using offline CoEdIT modes.</li>
+              <li><strong>Reading Foreign Docs &amp; Papers Offline:</strong> Translate technical manuals, release notes, or study materials across English, Simplified/Traditional Chinese, Japanese, Spanish, Korean, French, and German on flights or offline workstations.</li>
+              <li><strong>Distraction-Free Bilingual Drafting:</strong> Brainstorm outlines, continue stories, or expand paragraphs in Chinese or English with live streaming local output.</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
@@ -293,6 +367,16 @@ Get-Content .\SHA256SUMS.txt</code></pre>
       </div>
     </section>
   </main>
+
+  <dialog id="screenshot-lightbox" class="lightbox" aria-label="Enlarged screenshot preview">
+    <div class="lightbox-bar">
+      <p class="lightbox-caption"></p>
+      <button type="button" class="btn btn-secondary btn-sm" data-lightbox-close>Close</button>
+    </div>
+    <div class="lightbox-body">
+      <img class="lightbox-img" alt="">
+    </div>
+  </dialog>
 
   <footer class="site-footer">
     <div class="container footer-inner">

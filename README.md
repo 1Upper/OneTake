@@ -24,8 +24,8 @@ OneTake/
 │   ├── site.js
 │   ├── styles.css
 │   ├── quickmarkpad/             # Public icon and verified screenshots for QuickMarkPad
-│   ├── quicksearch/              # Public icon for QuickSearch
-│   └── quicktranslator/          # Public icon for QuickTranslator
+│   ├── quicksearch/              # Public icon and verified screenshots for QuickSearch
+│   └── quicktranslator/          # Public icon and verified screenshots for QuickTranslator
 ├── quickmarkpad/
 │   ├── index.html                # Redirects to /OneTake/quickmarkpad/en/
 │   ├── en/index.html             # QuickMarkPad English product page & docs

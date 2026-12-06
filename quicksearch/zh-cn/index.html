@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QuickSearch — 使用文档与下载 | OneTake</title>
-  <meta name="description" content="QuickSearch 是一款面向 Windows x64 的本地文件索引与检索工具，提供 Rust 原生版与 C# 自包含版桌面程序和命令行工具。">
+  <meta name="description" content="QuickSearch 是一款面向 Windows x64 的原生 Rust 本地文件索引与检索工具，提供 egui/DirectX 12 桌面端和可脚本化命令行工具。">
   <link rel="canonical" href="https://1upper.github.io/OneTake/quicksearch/zh-cn/">
   <link rel="alternate" hreflang="en" href="https://1upper.github.io/OneTake/quicksearch/en/">
   <link rel="alternate" hreflang="zh-CN" href="https://1upper.github.io/OneTake/quicksearch/zh-cn/">
@@ -23,6 +23,8 @@
       </a>
       <nav class="header-nav" aria-label="QuickSearch 导航">
         <a class="nav-link" href="../../">首页</a>
+        <a class="nav-link" href="#screenshots">界面截图</a>
+        <a class="nav-link" href="#highlights">特点与场景</a>
         <a class="nav-link" href="#features">核心特性</a>
         <a class="nav-link" href="#downloads">下载</a>
         <a class="nav-link" href="#install">安装说明</a>
@@ -43,17 +45,17 @@
           <div class="hero-top">
             <img class="app-icon" src="../../assets/quicksearch/icon.svg" alt="QuickSearch 图标" width="56" height="56">
             <div>
-              <p class="eyebrow">Windows 本地文件索引与搜索</p>
+              <p class="eyebrow">原生 Rust Windows 本地文件搜索</p>
               <h1>QuickSearch</h1>
             </div>
           </div>
           <p class="lead">
-            一款独立的 Windows x64 本地文件索引与快速搜索工具，同时提供轻量的原生 <strong>Rust 版</strong>（egui / DirectX 12 桌面端 + <code>qcm</code> 命令行）以及自包含的 <strong>C# 版</strong>（WinForms 桌面端 + 命令行）。
+            一款使用 <strong>Rust</strong> 编写的毫秒级 Windows x64 独立本地文件索引与快速搜索工具 —— 将 egui / DirectX 12 图形桌面端（<code>qsearch-desktop.exe</code>）与支持 JSON 输出的命令行工具（<code>qcm.exe</code>）打包在一个轻量便携压缩包中。
           </p>
           <div class="meta-badges">
             <span class="badge badge-accent">版本 1.0</span>
             <span class="badge">Windows x64</span>
-            <span class="badge">Rust / C# 双版本</span>
+            <span class="badge">原生 Rust（8.2 MB）</span>
             <span class="badge">桌面端 + 命令行</span>
             <span class="badge">Unlicense 许可</span>
           </div>
@@ -62,6 +64,78 @@
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0">发布说明</a>
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/issues">问题反馈与支持</a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots" aria-labelledby="screenshots-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="screenshots-heading">界面截图</h2>
+          <p class="section-subtitle">
+            QuickSearch（原生 Rust 版）在 Windows 上的真实运行界面，展示深色 / 浅色主题、多目录搜索范围与中英文双语字段查询。点击任意截图可放大查看。
+          </p>
+        </div>
+
+        <div class="screenshot-grid">
+          <figure class="screenshot-figure">
+            <a class="screenshot-trigger"
+               href="../../assets/quicksearch/desktop-dark.png"
+               data-lightbox-src="../../assets/quicksearch/desktop-dark.png"
+               data-lightbox-alt="QuickSearch Rust 桌面端深色主题界面，展示跨三个索引目录执行 ext:pdf last:10 的毫秒级筛选结果"
+               data-lightbox-caption="深色主题 — 使用 ext:pdf last:10 跨多个索引目录毫秒级筛选最新 PDF 文件">
+              <img src="../../assets/quicksearch/desktop-dark.png"
+                   alt="QuickSearch Rust 桌面端深色主题界面，展示跨三个索引目录执行 ext:pdf last:10 的毫秒级筛选结果"
+                   width="1280" height="800">
+            </a>
+            <figcaption>深色主题 — 使用 <code>ext:pdf last:10</code> 跨多个目录即时筛选最新 PDF。</figcaption>
+          </figure>
+
+          <figure class="screenshot-figure">
+            <a class="screenshot-trigger"
+               href="../../assets/quicksearch/desktop-light.png"
+               data-lightbox-src="../../assets/quicksearch/desktop-light.png"
+               data-lightbox-alt="QuickSearch Rust 桌面端浅色主题界面，展示中文字段别名查询 合同 类型:pdf"
+               data-lightbox-caption="浅色主题 — 原生中文字段别名查询（合同 类型:pdf）与高对比度暖色浅色界面">
+              <img src="../../assets/quicksearch/desktop-light.png"
+                   alt="QuickSearch Rust 桌面端浅色主题界面，展示中文字段别名查询 合同 类型:pdf"
+                   width="1280" height="800" loading="lazy">
+            </a>
+            <figcaption>浅色主题 — 原生中文字段别名（<code>合同 类型:pdf</code>）与目录索引计数。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="highlights" aria-labelledby="highlights-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="highlights-heading">核心特点与适用场景</h2>
+          <p class="section-subtitle">
+            告别 Windows 资源管理器漫长的逐层扫描，用轻量原生 Rust 引擎快速定位并管理海量本地文件。
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <h3>核心特点</h3>
+            <ul>
+              <li><strong>零依赖原生 Rust 便携包：</strong>仅 8.2 MB 绿色压缩包，静态链接 MSVC 运行时，无需安装 .NET、浏览器内核或常驻后台服务。</li>
+              <li><strong>毫秒级并行检索：</strong>在多个已勾选的本地索引快照间并行搜索，搭配 50 毫秒实时防抖与 CRC32 校验，结果立等可见。</li>
+              <li><strong>中英文双语查询 + 简繁容错：</strong>自由混用英文与中文字段别名（<code>ext:</code>/<code>类型:</code>、<code>recent:</code>/<code>最近:</code>、<code>last:</code>/<code>最新:</code>），繁体无结果时自动按简体二次检索。</li>
+              <li><strong>桌面端与 CLI 共用引擎：</strong>图形界面与 <code>qcm.exe</code> 共享同一套查询解析器、索引快照和防覆盖安全文件操作，方便人工查找与脚本批处理无缝衔接。</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>典型适用场景</h3>
+            <ul>
+              <li><strong>海量文档与项目归档查找：</strong>在多层嵌套的项目文档、合同、发票或规格说明中快速定位目标（例如 <code>合同 类型:pdf 最近:10天</code>）。</li>
+              <li><strong>跨目录近期文件快速盘点：</strong>跨多个盘符或项目根目录一键列出最近修改的交付物（<code>ext:pdf,docx last:10</code>）。</li>
+              <li><strong>素材与资料库评分标签管理：</strong>借助 <code>.prop</code> 伴生文件为参考资料、作品集或归档目录维护评分（<code>0–100</code>）、发布日期与标签（<code>tag:featured</code>）。</li>
+              <li><strong>安全可控的命令行批处理：</strong>在 PowerShell 中通过 <code>--json</code> 获取检索结果，并在执行批量 <code>move</code>、<code>rename</code> 或 <code>property set</code> 前使用 <code>--dry-run</code> 预览变更。</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
@@ -113,7 +187,7 @@
           </article>
 
           <article class="card">
-            <h3>原生桌面体验（Rust 版）</h3>
+            <h3>原生桌面体验</h3>
             <ul>
               <li>提供浅色与深色主题（正文对比度 ≥ 4.5:1），设置自动保存于数据目录的 <code>theme.json</code>。</li>
               <li>默认记录最近 100 条有效搜索历史并提供输入建议下拉菜单，可随时一键清空历史或关闭记录。</li>
@@ -129,35 +203,22 @@
         <div class="section-header">
           <h2 id="downloads-heading">下载 — QuickSearch v1.0</h2>
           <p class="section-subtitle">
-            以下便携压缩包均直接指向标签为
+            以下便携压缩包直接指向标签为
             <a href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0"><code>quicksearch-v1.0</code></a>
-            的已验证发布资产。
+            的已验证原生 Rust 发布资产。
           </p>
         </div>
 
         <div class="download-grid">
           <article class="download-card" data-platform="windows">
             <div class="download-card-head">
-              <h3>Windows — Rust 原生版（推荐）</h3>
-              <span class="badge badge-accent">便携 ZIP · x64</span>
+              <h3>Windows</h3>
+              <span class="badge badge-accent">原生 Rust 便携 ZIP · x64</span>
             </div>
             <ul class="download-list">
               <li class="download-item">
-                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/QuickSearch-rust-v1.0-win-x64.zip">下载 Rust 版 (.zip)</a>
+                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/QuickSearch-rust-v1.0-win-x64.zip">下载 QuickSearch v1.0 (.zip)</a>
                 <span class="download-meta"><code>QuickSearch-rust-v1.0-win-x64.zip</code> · 8.2 MB · 包含 <code>qsearch-desktop.exe</code>、<code>qcm.exe</code> 与 <code>LICENSE</code></span>
-              </li>
-            </ul>
-          </article>
-
-          <article class="download-card" data-platform="windows">
-            <div class="download-card-head">
-              <h3>Windows — C# 自包含版</h3>
-              <span class="badge">自包含 ZIP · x64</span>
-            </div>
-            <ul class="download-list">
-              <li class="download-item">
-                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/QuickSearch-csharp-v1.0-win-x64.zip">下载 C# 版 (.zip)</a>
-                <span class="download-meta"><code>QuickSearch-csharp-v1.0-win-x64.zip</code> · 82.9 MB · 包含自包含 <code>desktop/qsearch.exe</code>、<code>cli/qcm.exe</code> 与 <code>LICENSE</code></span>
               </li>
             </ul>
           </article>
@@ -167,7 +228,7 @@
           <strong>未签名程序提示与校验和验证</strong>
           QuickSearch v1.0 程序目前未进行代码签名，首次运行时 Windows SmartScreen 可能会弹出安全提示。解压前请务必使用
           <a href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>
-          核对压缩包 SHA-256 校验值。请注意，Rust 版与 C# 版的<strong>索引格式互不兼容</strong>，请勿共用数据目录。
+          核对压缩包 SHA-256 校验值。
         </div>
 
         <div class="card">
@@ -188,24 +249,13 @@ Get-Content .\SHA256SUMS.txt</code></pre>
           <h2 id="install-heading">安装说明</h2>
         </div>
 
-        <div class="feature-grid">
-          <article class="card">
-            <h3>Rust 原生版（推荐）</h3>
-            <ul>
-              <li>将 <code>QuickSearch-rust-v1.0-win-x64.zip</code> 解压到任意可写目录（例如 <code>C:\Tools\QuickSearch</code>），并确保该目录位于<strong>被索引文件夹之外</strong>。</li>
-              <li>双击 <code>qsearch-desktop.exe</code> 启动桌面端，或在 PowerShell 中运行 <code>qcm.exe --help</code> 使用命令行工具。</li>
-              <li>两者默认共用可执行文件旁的 <code>data</code> 目录保存注册表与索引；也可通过 <code>--data-dir &lt;路径&gt;</code> 或环境变量 <code>QSEARCH_DATA_DIR</code> 指定统一数据目录。</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>C# 自包含版</h3>
-            <ul>
-              <li>将 <code>QuickSearch-csharp-v1.0-win-x64.zip</code> 解压到可写目录，并保持 <code>cli/</code> 与 <code>desktop/</code> 子目录完整（内含各自独立的 .NET 运行时文件）。</li>
-              <li>在 <code>desktop</code> 目录中运行 <code>qsearch.exe</code>，或在 <code>cli</code> 目录中运行 <code>qcm.exe --help</code>。</li>
-              <li>请勿将 C# 版指向 Rust 版的数据目录或混用两者的索引文件。</li>
-            </ul>
-          </article>
+        <div class="card">
+          <h3>Windows x64 便携版部署</h3>
+          <ul>
+            <li>将 <code>QuickSearch-rust-v1.0-win-x64.zip</code> 解压到任意可写目录（例如 <code>C:\Tools\QuickSearch</code>），并确保该目录位于<strong>被索引文件夹之外</strong>。</li>
+            <li>双击 <code>qsearch-desktop.exe</code> 启动桌面端，或在 PowerShell 中运行 <code>qcm.exe --help</code> 使用命令行工具。如 Windows SmartScreen 弹出提示，校验 SHA-256 无误后点击<strong>更多信息</strong> → <strong>仍要运行</strong>。</li>
+            <li>两者默认共用可执行文件旁的 <code>data</code> 目录保存注册表与索引；也可通过 <code>--data-dir &lt;路径&gt;</code> 或环境变量 <code>QSEARCH_DATA_DIR</code> 指定统一数据目录。</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -265,7 +315,7 @@ qcm help-all</code></pre>
         </div>
 
         <div class="section" aria-labelledby="shortcuts-heading" style="padding-bottom: 0;">
-          <h3 id="shortcuts-heading">桌面端快捷键（Rust 版）</h3>
+          <h3 id="shortcuts-heading">桌面端快捷键</h3>
           <div class="table-wrap">
             <table>
               <thead>
@@ -297,10 +347,10 @@ qcm help-all</code></pre>
 
         <div class="card">
           <ul>
-            <li><strong>操作系统：</strong>64 位 Windows（x64）。Rust 桌面端需要 Windows 10 或 Windows 11 及 DirectX 12 支持，窗口最小尺寸为 <code>960 × 640</code> 逻辑像素。</li>
-            <li><strong>运行依赖：</strong>两个版本均无需额外安装依赖 —— Rust 版静态链接 MSVC 运行时，C# 版自带 .NET win-x64 运行时。</li>
+            <li><strong>操作系统：</strong>64 位 Windows 10 或 Windows 11（x64），桌面 GUI 需要 DirectX 12 支持，窗口最小尺寸为 <code>960 × 640</code> 逻辑像素。</li>
+            <li><strong>运行依赖：</strong>无额外前置依赖 —— 静态链接 MSVC 运行时，无需安装 .NET、浏览器内核或 Visual C++ Redistributable。</li>
             <li><strong>仅索引文件名与元数据：</strong>不索引文件内容。检索范围涵盖文件名、相对路径、文件大小/修改时间及 <code>.prop</code> 伴生属性。</li>
-            <li><strong>双版本索引不互通：</strong>Rust（<code>.qsi</code>）与 C#（<code>.bin</code>）索引格式互不兼容。请为两者保留独立的数据目录，并存放在被索引目录之外。</li>
+            <li><strong>数据目录位置：</strong>请将运行时 <code>data</code> 目录存放在被索引目录之外。</li>
             <li><strong>多文件移动与并发写入：</strong>多文件移动绝不覆盖目标文件，但中途出错时不会自动回滚已完成项；进程锁会阻止并发写入，命令行更新索引后请在已打开的桌面端点击 <strong>Reload</strong>。</li>
             <li><strong>代码签名：</strong>v1.0 发布包目前未签名。</li>
           </ul>
@@ -319,12 +369,22 @@ qcm help-all</code></pre>
           <p>
             如需报告缺陷或咨询使用问题，请前往
             <a href="https://github.com/1Upper/OneTake/issues">OneTake 问题反馈页</a>
-            提交 Issue，并注明 <code>QuickSearch v1.0</code> 以及所使用的版本（Rust 或 C#）。
+            提交 Issue，并注明 <code>QuickSearch v1.0</code> 及 Windows 版本。
           </p>
         </div>
       </div>
     </section>
   </main>
+
+  <dialog id="screenshot-lightbox" class="lightbox" aria-label="放大预览截图">
+    <div class="lightbox-bar">
+      <p class="lightbox-caption"></p>
+      <button type="button" class="btn btn-secondary btn-sm" data-lightbox-close>关闭</button>
+    </div>
+    <div class="lightbox-body">
+      <img class="lightbox-img" alt="">
+    </div>
+  </dialog>
 
   <footer class="site-footer">
     <div class="container footer-inner">

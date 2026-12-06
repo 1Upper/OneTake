@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QuickSearch — Documentation &amp; Downloads | OneTake</title>
-  <meta name="description" content="QuickSearch is a fast Windows x64 local file indexing and search tool with native desktop and CLI editions in Rust and C#.">
+  <meta name="description" content="QuickSearch is a fast native Rust Windows x64 local file indexing and search tool with an egui/DirectX 12 desktop app and scriptable CLI.">
   <link rel="canonical" href="https://1upper.github.io/OneTake/quicksearch/en/">
   <link rel="alternate" hreflang="en" href="https://1upper.github.io/OneTake/quicksearch/en/">
   <link rel="alternate" hreflang="zh-CN" href="https://1upper.github.io/OneTake/quicksearch/zh-cn/">
@@ -23,6 +23,8 @@
       </a>
       <nav class="header-nav" aria-label="QuickSearch navigation">
         <a class="nav-link" href="../../">Hub</a>
+        <a class="nav-link" href="#screenshots">Screenshots</a>
+        <a class="nav-link" href="#highlights">Highlights</a>
         <a class="nav-link" href="#features">Features</a>
         <a class="nav-link" href="#downloads">Downloads</a>
         <a class="nav-link" href="#install">Install</a>
@@ -43,17 +45,17 @@
           <div class="hero-top">
             <img class="app-icon" src="../../assets/quicksearch/icon.svg" alt="QuickSearch icon" width="56" height="56">
             <div>
-              <p class="eyebrow">Windows File Indexing &amp; Search</p>
+              <p class="eyebrow">Native Rust Windows File Search</p>
               <h1>QuickSearch</h1>
             </div>
           </div>
           <p class="lead">
-            A standalone Windows x64 local file indexing and search tool available in a lightweight native <strong>Rust edition</strong> (egui/DirectX 12 desktop + <code>qcm</code> CLI) and a self-contained <strong>C# edition</strong> (WinForms desktop + CLI).
+            A standalone, millisecond-fast Windows x64 local file indexing and search tool written in <strong>Rust</strong> — pairing an egui/DirectX 12 desktop interface (<code>qsearch-desktop.exe</code>) with a scriptable JSON-ready CLI (<code>qcm.exe</code>) in one lightweight portable archive.
           </p>
           <div class="meta-badges">
             <span class="badge badge-accent">Version 1.0</span>
             <span class="badge">Windows x64</span>
-            <span class="badge">Rust &amp; C# Editions</span>
+            <span class="badge">Native Rust (8.2 MB)</span>
             <span class="badge">Desktop + CLI</span>
             <span class="badge">Unlicense</span>
           </div>
@@ -62,6 +64,78 @@
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0">Release Notes</a>
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/issues">Support &amp; Issues</a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots" aria-labelledby="screenshots-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="screenshots-heading">Screenshots</h2>
+          <p class="section-subtitle">
+            Real captures of QuickSearch (Rust) running on Windows, showing Dark and Light themes, multi-folder search scopes, and bilingual field queries. Select any image to view it larger.
+          </p>
+        </div>
+
+        <div class="screenshot-grid">
+          <figure class="screenshot-figure">
+            <a class="screenshot-trigger"
+               href="../../assets/quicksearch/desktop-dark.png"
+               data-lightbox-src="../../assets/quicksearch/desktop-dark.png"
+               data-lightbox-alt="QuickSearch Rust desktop window in Dark theme showing results for ext:pdf last:10 across three indexed folder scopes"
+               data-lightbox-caption="Dark Theme — Instant sub-millisecond filtering with ext:pdf last:10 across multiple indexed folders">
+              <img src="../../assets/quicksearch/desktop-dark.png"
+                   alt="QuickSearch Rust desktop window in Dark theme showing results for ext:pdf last:10 across three indexed folder scopes"
+                   width="1280" height="800">
+            </a>
+            <figcaption>Dark Theme — Filtering recent PDFs across multiple folder scopes with <code>ext:pdf last:10</code>.</figcaption>
+          </figure>
+
+          <figure class="screenshot-figure">
+            <a class="screenshot-trigger"
+               href="../../assets/quicksearch/desktop-light.png"
+               data-lightbox-src="../../assets/quicksearch/desktop-light.png"
+               data-lightbox-alt="QuickSearch Rust desktop window in Light theme showing Chinese field alias query 合同 类型:pdf"
+               data-lightbox-caption="Light Theme — Bilingual Chinese field aliases (合同 类型:pdf) with warm high-contrast surfaces">
+              <img src="../../assets/quicksearch/desktop-light.png"
+                   alt="QuickSearch Rust desktop window in Light theme showing Chinese field alias query 合同 类型:pdf"
+                   width="1280" height="800" loading="lazy">
+            </a>
+            <figcaption>Light Theme — Native Chinese field aliases (<code>合同 类型:pdf</code>) and live scope counts.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="highlights" aria-labelledby="highlights-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="highlights-heading">Key Highlights &amp; Use Cases</h2>
+          <p class="section-subtitle">
+            Why use QuickSearch instead of waiting on slow folder-by-folder Windows Explorer searches.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <h3>What Makes It Stand Out</h3>
+            <ul>
+              <li><strong>Zero-Dependency Rust Binary:</strong> Only 8.2 MB portable ZIP with statically linked MSVC CRT — no .NET runtime, browser engine, or background service required.</li>
+              <li><strong>Millisecond Parallel Search:</strong> Searches across multiple checked local index snapshots in parallel with 50 ms live debounce and CRC32-verified snapshots.</li>
+              <li><strong>Bilingual &amp; CJK-Friendly Queries:</strong> Mix English and Chinese field aliases (<code>ext:</code>/<code>类型:</code>, <code>recent:</code>/<code>最近:</code>, <code>last:</code>/<code>最新:</code>) with automatic Traditional-to-Simplified Chinese fallback.</li>
+              <li><strong>Shared Desktop &amp; CLI Engine:</strong> Identical query parser, index snapshots, and safe no-overwrite file operations across GUI and terminal scripts.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Where It Shines (Use Cases)</h3>
+            <ul>
+              <li><strong>Large Document &amp; Project Archives:</strong> Instantly locate contracts, specs, invoices, or reports spread across deeply nested folders (e.g., <code>合同 类型:pdf 最近:10天</code>).</li>
+              <li><strong>Recently Modified File Triage:</strong> Find the newest deliverables across several drives or project roots with one query (<code>ext:pdf,docx last:10</code>).</li>
+              <li><strong>Curated Libraries with Ratings &amp; Tags:</strong> Organize reference collections, portfolios, or archives using <code>.prop</code> sidecar ratings (<code>0–100</code>), release dates, and tags (<code>tag:featured</code>).</li>
+              <li><strong>Safe Batch Scripting &amp; Automation:</strong> Query indexes as <code>--json</code> in PowerShell and preview batch <code>move</code>, <code>rename</code>, or <code>property set</code> changes with <code>--dry-run</code> before touching disk.</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
@@ -113,7 +187,7 @@
           </article>
 
           <article class="card">
-            <h3>Native Desktop UX (Rust Edition)</h3>
+            <h3>Native Desktop UX</h3>
             <ul>
               <li>Light and Dark themes with ≥ 4.5:1 body contrast, remembered automatically in <code>theme.json</code>.</li>
               <li>Optional local search history (latest 100 distinct queries) with live syntax suggestions and one-click <strong>Forget all history</strong>.</li>
@@ -129,7 +203,7 @@
         <div class="section-header">
           <h2 id="downloads-heading">Downloads — QuickSearch v1.0</h2>
           <p class="section-subtitle">
-            All portable archives below link directly to verified release assets published under tag
+            The portable archive below links directly to the verified native Rust release asset published under tag
             <a href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0"><code>quicksearch-v1.0</code></a>.
           </p>
         </div>
@@ -137,26 +211,13 @@
         <div class="download-grid">
           <article class="download-card" data-platform="windows">
             <div class="download-card-head">
-              <h3>Windows — Rust Edition (Recommended)</h3>
-              <span class="badge badge-accent">Portable ZIP · x64</span>
+              <h3>Windows</h3>
+              <span class="badge badge-accent">Native Rust Portable ZIP · x64</span>
             </div>
             <ul class="download-list">
               <li class="download-item">
-                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/QuickSearch-rust-v1.0-win-x64.zip">Download Rust Edition (.zip)</a>
+                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/QuickSearch-rust-v1.0-win-x64.zip">Download QuickSearch v1.0 (.zip)</a>
                 <span class="download-meta"><code>QuickSearch-rust-v1.0-win-x64.zip</code> · 8.2 MB · Contains <code>qsearch-desktop.exe</code>, <code>qcm.exe</code>, and <code>LICENSE</code></span>
-              </li>
-            </ul>
-          </article>
-
-          <article class="download-card" data-platform="windows">
-            <div class="download-card-head">
-              <h3>Windows — C# Edition</h3>
-              <span class="badge">Self-Contained ZIP · x64</span>
-            </div>
-            <ul class="download-list">
-              <li class="download-item">
-                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/QuickSearch-csharp-v1.0-win-x64.zip">Download C# Edition (.zip)</a>
-                <span class="download-meta"><code>QuickSearch-csharp-v1.0-win-x64.zip</code> · 82.9 MB · Contains self-contained <code>desktop/qsearch.exe</code>, <code>cli/qcm.exe</code>, and <code>LICENSE</code></span>
               </li>
             </ul>
           </article>
@@ -164,9 +225,9 @@
 
         <div class="notice" role="note">
           <strong>Unsigned Executables &amp; Checksum Verification</strong>
-          QuickSearch v1.0 packages are currently unsigned, so Windows SmartScreen may display a warning on first launch. Verify your archive against
+          QuickSearch v1.0 executables are currently unsigned, so Windows SmartScreen may display a warning on first launch. Verify your archive against
           <a href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>
-          before extracting. Note that the Rust and C# editions use <strong>separate, non-interchangeable index formats</strong>.
+          before extracting.
         </div>
 
         <div class="card">
@@ -187,24 +248,13 @@ Get-Content .\SHA256SUMS.txt</code></pre>
           <h2 id="install-heading">Installation Instructions</h2>
         </div>
 
-        <div class="feature-grid">
-          <article class="card">
-            <h3>Rust Edition (Recommended)</h3>
-            <ul>
-              <li>Extract <code>QuickSearch-rust-v1.0-win-x64.zip</code> to a writable folder (for example, <code>C:\Tools\QuickSearch</code>) that is <strong>outside</strong> any directory you plan to index.</li>
-              <li>Run <code>qsearch-desktop.exe</code> for the graphical interface, or run <code>qcm.exe --help</code> in PowerShell for the CLI.</li>
-              <li>By default, both binaries share a <code>data</code> folder beside the executables. You can override it with <code>--data-dir &lt;path&gt;</code> or the <code>QSEARCH_DATA_DIR</code> environment variable.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>C# Edition</h3>
-            <ul>
-              <li>Extract <code>QuickSearch-csharp-v1.0-win-x64.zip</code> to a writable folder and keep the <code>cli/</code> and <code>desktop/</code> subdirectories intact (each bundles its own self-contained .NET runtime files).</li>
-              <li>Launch <code>desktop\qsearch.exe</code> from the <code>desktop</code> folder or run <code>cli\qcm.exe --help</code> from the <code>cli</code> folder.</li>
-              <li>Do not point the C# edition at a Rust data directory or mix their index files.</li>
-            </ul>
-          </article>
+        <div class="card">
+          <h3>Portable Windows x64 Setup</h3>
+          <ul>
+            <li>Extract <code>QuickSearch-rust-v1.0-win-x64.zip</code> to a writable folder (for example, <code>C:\Tools\QuickSearch</code>) that is <strong>outside</strong> any directory you plan to index.</li>
+            <li>Run <code>qsearch-desktop.exe</code> for the graphical interface, or run <code>qcm.exe --help</code> in PowerShell for the CLI. If Windows SmartScreen warns about an unrecognized publisher, select <strong>More info</strong> → <strong>Run anyway</strong> after checking the SHA-256 hash.</li>
+            <li>By default, both binaries share a <code>data</code> folder beside the executables. You can override it with <code>--data-dir &lt;path&gt;</code> or the <code>QSEARCH_DATA_DIR</code> environment variable.</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -264,7 +314,7 @@ qcm help-all</code></pre>
         </div>
 
         <div class="section" aria-labelledby="shortcuts-heading" style="padding-bottom: 0;">
-          <h3 id="shortcuts-heading">Desktop Keyboard Shortcuts (Rust Edition)</h3>
+          <h3 id="shortcuts-heading">Desktop Keyboard Shortcuts</h3>
           <div class="table-wrap">
             <table>
               <thead>
@@ -296,10 +346,10 @@ qcm help-all</code></pre>
 
         <div class="card">
           <ul>
-            <li><strong>Operating System:</strong> 64-bit Windows (x64). The Rust desktop app requires Windows 10 or Windows 11 with DirectX 12 support and a minimum window size of <code>960 × 640</code> logical pixels.</li>
-            <li><strong>Runtime Dependencies:</strong> None required for either package — the Rust edition statically links the MSVC C runtime, and the C# edition bundles a self-contained .NET win-x64 runtime.</li>
+            <li><strong>Operating System:</strong> 64-bit Windows 10 or Windows 11 (x64) with DirectX 12 support for the desktop GUI and a minimum window size of <code>960 × 640</code> logical pixels.</li>
+            <li><strong>Runtime Dependencies:</strong> None — the MSVC C runtime is statically linked, so no .NET runtime, browser engine, or Visual C++ Redistributable installation is needed.</li>
             <li><strong>Filename &amp; Metadata Indexing Only:</strong> File contents are not indexed. QuickSearch indexes filenames, relative paths, file sizes/modification timestamps, and <code>.prop</code> sidecar metadata.</li>
-            <li><strong>Non-Interchangeable Index Formats:</strong> Rust (<code>.qsi</code>) and C# (<code>.bin</code>) index formats are incompatible. Keep each edition's runtime data directory separate and outside indexed root folders.</li>
+            <li><strong>Data Directory Placement:</strong> Keep the runtime <code>data</code> directory outside any indexed root folder.</li>
             <li><strong>Multi-File Moves &amp; Concurrency:</strong> Multi-file moves never overwrite existing files, but are not transactional if interrupted mid-batch. A process lock prevents concurrent index writers; after updating indexes from the CLI, click <strong>Reload</strong> in a running desktop window.</li>
             <li><strong>Code Signing:</strong> Release v1.0 executables are unsigned.</li>
           </ul>
@@ -318,12 +368,22 @@ qcm help-all</code></pre>
           <p>
             To report an issue or ask a question, open a ticket in the
             <a href="https://github.com/1Upper/OneTake/issues">OneTake Issue Tracker</a>
-            and mention <code>QuickSearch v1.0</code> along with whether you are using the Rust or C# edition.
+            and mention <code>QuickSearch v1.0</code> along with your Windows version.
           </p>
         </div>
       </div>
     </section>
   </main>
+
+  <dialog id="screenshot-lightbox" class="lightbox" aria-label="Enlarged screenshot preview">
+    <div class="lightbox-bar">
+      <p class="lightbox-caption"></p>
+      <button type="button" class="btn btn-secondary btn-sm" data-lightbox-close>Close</button>
+    </div>
+    <div class="lightbox-body">
+      <img class="lightbox-img" alt="">
+    </div>
+  </dialog>
 
   <footer class="site-footer">
     <div class="container footer-inner">
