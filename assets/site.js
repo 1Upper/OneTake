@@ -59,6 +59,7 @@
     });
 
     dialog.addEventListener("close", function () {
+      imgEl.removeAttribute("src");
       if (lastTrigger && typeof lastTrigger.focus === "function") {
         lastTrigger.focus();
       }
