@@ -32,16 +32,22 @@
   <main id="main-content">
     <section class="hero">
       <div class="container">
-        <div class="hero-card">
+        <div class="hero-card hero-hub">
           <p class="eyebrow">Publishing &amp; Documentation Hub</p>
           <h1>OneTake</h1>
           <p class="lead">
-            The public home for software tools by <strong>1Upper</strong> — bringing together
-            product documentation, release notes, and verified downloadable packages in one place.
+            Focused, native desktop tools by <strong>1Upper</strong> — uniting verified downloads,
+            bilingual product documentation, and transparent release notes in one calm workspace.
           </p>
           <div class="actions">
             <a class="btn btn-primary" href="#tools">Explore Tools</a>
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/releases">Browse All Releases</a>
+          </div>
+          <div class="hero-stats" aria-label="Hub highlights">
+            <span class="hero-stat"><span class="hero-stat-dot" aria-hidden="true"></span>3 Native Rust Apps</span>
+            <span class="hero-stat"><span class="hero-stat-dot" aria-hidden="true"></span>SHA-256 Verified Releases</span>
+            <span class="hero-stat"><span class="hero-stat-dot" aria-hidden="true"></span>English &amp; 简体中文 Docs</span>
+            <span class="hero-stat"><span class="hero-stat-dot" aria-hidden="true"></span>Local-First &amp; Private</span>
           </div>
         </div>
       </div>
@@ -52,14 +58,17 @@
         <div class="section-header">
           <h2 id="tools-heading">Published Tools</h2>
           <p class="section-subtitle">
-            Each tool has its own documentation section and product-prefixed release tags so downloads and release notes stay clearly organized.
+            Each tool ships with dedicated bilingual documentation, real screenshots, and product-prefixed release tags.
           </p>
         </div>
 
         <div class="tool-grid">
           <!-- Tool entry: QuickMarkPad -->
           <article class="tool-card">
-            <div>
+            <a class="tool-card-preview" href="./quickmarkpad/en/" aria-label="View QuickMarkPad documentation and screenshots">
+              <img src="./assets/quickmarkpad/editor-light-en.png" alt="QuickMarkPad Fluent Paper light theme desktop preview" width="2720" height="1720">
+            </a>
+            <div class="tool-card-content">
               <div class="tool-card-header">
                 <img class="tool-card-icon" src="./assets/quickmarkpad/icon-128.png" alt="QuickMarkPad icon" width="44" height="44">
                 <div>
@@ -68,24 +77,27 @@
                 </div>
               </div>
               <p class="tool-card-body">
-                A cross-platform, Word-inspired WYSIWYG Markdown desktop editor built with Rust and Tauri 2 — featuring a Fluent paper canvas, round-trip Markdown fidelity, multi-tab editing, customizable WCAG AA themes, and optional GitHub Copilot CLI writing workflows.
+                Word-style WYSIWYG Markdown editor with round-trip source fidelity, multi-tab workspace, WCAG AA themes, and optional Copilot AI diff review.
               </p>
               <div class="meta-badges">
                 <span class="badge badge-accent">v1.0.0 Available</span>
-                <span class="badge">English</span>
-                <span class="badge">Simplified Chinese</span>
+                <span class="badge">Cross-Platform</span>
+                <span class="badge">EN &amp; 简体中文</span>
               </div>
             </div>
             <div class="tool-card-footer">
-              <a class="btn btn-primary btn-sm" href="./quickmarkpad/en/">Docs &amp; Downloads (EN)</a>
+              <a class="btn btn-primary btn-sm" href="./quickmarkpad/en/">Documentation</a>
               <a class="btn btn-secondary btn-sm" href="./quickmarkpad/zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
-              <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0">Release Notes</a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0">Release</a>
             </div>
           </article>
 
           <!-- Tool entry: QuickSearch -->
           <article class="tool-card">
-            <div>
+            <a class="tool-card-preview" href="./quicksearch/en/" aria-label="View QuickSearch documentation and screenshots">
+              <img src="./assets/quicksearch/desktop-light.png" alt="QuickSearch native Rust light theme desktop preview" width="1280" height="800">
+            </a>
+            <div class="tool-card-content">
               <div class="tool-card-header">
                 <img class="tool-card-icon" src="./assets/quicksearch/icon.svg" alt="QuickSearch icon" width="44" height="44">
                 <div>
@@ -94,7 +106,7 @@
                 </div>
               </div>
               <p class="tool-card-body">
-                A millisecond-fast native Rust local file indexing and search tool (egui/DirectX 12 desktop + <code>qcm</code> CLI) — built for multi-folder document archives, bilingual field queries, Traditional-to-Simplified retry, sidecar ratings/tags, and scriptable file workflows.
+                Millisecond-fast native Rust file search (desktop + CLI) with multi-folder indexing, bilingual field queries, sidecar tags, and safe file operations.
               </p>
               <div class="meta-badges">
                 <span class="badge badge-accent">v1.0 Available</span>
@@ -103,15 +115,18 @@
               </div>
             </div>
             <div class="tool-card-footer">
-              <a class="btn btn-primary btn-sm" href="./quicksearch/en/">Docs &amp; Downloads (EN)</a>
+              <a class="btn btn-primary btn-sm" href="./quicksearch/en/">Documentation</a>
               <a class="btn btn-secondary btn-sm" href="./quicksearch/zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
-              <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0">Release Notes</a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0">Release</a>
             </div>
           </article>
 
           <!-- Tool entry: QuickTranslator -->
           <article class="tool-card">
-            <div>
+            <a class="tool-card-preview" href="./quicktranslator/en/" aria-label="View QuickTranslator documentation and screenshots">
+              <img src="./assets/quicktranslator/translate-light.png" alt="QuickTranslator Lingua offline light theme desktop preview" width="1344" height="852">
+            </a>
+            <div class="tool-card-content">
               <div class="tool-card-header">
                 <img class="tool-card-icon" src="./assets/quicktranslator/icon.svg" alt="QuickTranslator icon" width="44" height="44">
                 <div>
@@ -120,18 +135,18 @@
                 </div>
               </div>
               <p class="tool-card-body">
-                A 100% offline native Rust desktop app running local CPU inference via ONNX Runtime — ideal for private document translation across 8 languages, offline English email &amp; prose rewriting, and bilingual story drafting with zero text uploads.
+                100% offline local AI desktop app — 8-language neural translation, English grammar checking, and multi-style tone rewriting with zero cloud uploads.
               </p>
               <div class="meta-badges">
                 <span class="badge badge-accent">v0.1.0 Available</span>
-                <span class="badge">Offline ONNX</span>
+                <span class="badge">100% Local AI</span>
                 <span class="badge">EN &amp; 简体中文</span>
               </div>
             </div>
             <div class="tool-card-footer">
-              <a class="btn btn-primary btn-sm" href="./quicktranslator/en/">Docs &amp; Downloads (EN)</a>
+              <a class="btn btn-primary btn-sm" href="./quicktranslator/en/">Documentation</a>
               <a class="btn btn-secondary btn-sm" href="./quicktranslator/zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
-              <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0">Release Notes</a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/tag/quicktranslator-v0.1.0">Release</a>
             </div>
           </article>
           <!-- Future tools can be added by duplicating a tool-card block above -->

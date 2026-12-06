@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>QuickMarkPad — 产品文档与下载 | OneTake</title>
-  <meta name="description" content="QuickMarkPad 是一款基于 Rust 与 Tauri 2 打造的跨平台仿 Word 所见即所得 Markdown 桌面编辑器，支持 Windows、macOS 与 Linux。">
+  <title>QuickMarkPad — 文档与下载 | OneTake</title>
+  <meta name="description" content="QuickMarkPad 是一款基于 Rust 与 Tauri 2 打造的跨平台所见即所得 Markdown 桌面编辑器。">
   <link rel="canonical" href="https://1upper.github.io/OneTake/quickmarkpad/zh-cn/">
   <link rel="alternate" hreflang="en" href="https://1upper.github.io/OneTake/quickmarkpad/en/">
   <link rel="alternate" hreflang="zh-CN" href="https://1upper.github.io/OneTake/quickmarkpad/zh-cn/">
@@ -12,24 +12,22 @@
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
   <link rel="stylesheet" href="../../assets/styles.css">
 </head>
-<body>
+<body data-product="quickmarkpad">
   <a class="skip-link" href="#main-content">跳至主要内容</a>
 
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="../../">
-        <img class="brand-mark" src="../../assets/favicon.svg" alt="" width="28" height="28">
+        <img class="brand-mark" src="../../assets/favicon.svg" alt="" width="30" height="30">
         <span>OneTake</span>
       </a>
-      <nav class="header-nav" aria-label="QuickMarkPad 页面导航">
-        <a class="nav-link" href="../../">工具主页</a>
-        <a class="nav-link" href="#features">核心特性</a>
-        <a class="nav-link" href="#screenshots">界面预览</a>
-        <a class="nav-link" href="#downloads">下载安装</a>
-        <a class="nav-link" href="#install">安装步骤</a>
-        <a class="nav-link" href="#usage">基础用法</a>
-        <a class="nav-link" href="#requirements">系统要求</a>
-        <div class="lang-switcher" role="group" aria-label="切换语言">
+      <nav class="header-nav" aria-label="QuickMarkPad 导航">
+        <a class="nav-link" href="../../">首页</a>
+        <a class="nav-link" href="#screenshots">截图</a>
+        <a class="nav-link" href="#features">特性</a>
+        <a class="nav-link" href="#downloads">下载</a>
+        <a class="nav-link" href="#guide">指南</a>
+        <div class="lang-switcher" role="group" aria-label="语言切换">
           <a class="lang-link" href="../en/" lang="en" hreflang="en">English</a>
           <a class="lang-link" href="./" aria-current="page" lang="zh-CN" hreflang="zh-CN">简体中文</a>
         </div>
@@ -42,26 +40,25 @@
       <div class="container">
         <div class="hero-card">
           <div class="hero-top">
-            <img class="app-icon" src="../../assets/quickmarkpad/icon-128.png" alt="QuickMarkPad 应用图标" width="56" height="56">
+            <img class="app-icon" src="../../assets/quickmarkpad/icon-128.png" alt="QuickMarkPad 图标" width="64" height="64">
             <div>
-              <p class="eyebrow">桌面端 Markdown 编辑器</p>
+              <p class="eyebrow">跨平台 Markdown 桌面编辑器</p>
               <h1>QuickMarkPad</h1>
             </div>
           </div>
           <p class="lead">
-            一款基于 Rust 与 Tauri 2 打造的跨平台仿 Word 风格所见即所得（WYSIWYG）Markdown 桌面编辑器，融合 Fluent 纸张画布、往返零漂移 Markdown 内核、多标签页编辑、WCAG AA 主题系统与可选的 GitHub Copilot CLI 写作辅助工作流。
+            基于 Rust 与 Tauri 2 的类 Word 所见即所得 Markdown 编辑器 —— 兼顾优雅纸张写作体验与干净无损的 Markdown 源码。
           </p>
           <div class="meta-badges">
-            <span class="badge badge-accent">当前版本 v1.0.0</span>
-            <span class="badge">Windows x64</span>
-            <span class="badge">macOS（Apple Silicon 与 Intel）</span>
-            <span class="badge">Linux x64（.deb 与 AppImage）</span>
-            <span class="badge">MIT 许可证</span>
+            <span class="badge badge-accent">v1.0.0 可下载</span>
+            <span class="badge">Windows · macOS · Linux</span>
+            <span class="badge">Rust + Tauri 2</span>
+            <span class="badge">MIT 协议</span>
           </div>
           <div class="actions">
             <a class="btn btn-primary" href="#downloads">下载 v1.0.0</a>
-            <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0">发行说明（英文）</a>
-            <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/issues">问题反馈与支持</a>
+            <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0">发布说明</a>
+            <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/issues">问题反馈</a>
           </div>
         </div>
       </div>
@@ -70,10 +67,8 @@
     <section class="section" id="screenshots" aria-labelledby="screenshots-heading">
       <div class="container">
         <div class="section-header">
-          <h2 id="screenshots-heading">界面预览</h2>
-          <p class="section-subtitle">
-            以下为 QuickMarkPad 真实界面截图，展示浅色/深色主题、Copilot AI 分块差异审阅弹窗以及偏好设置抽屉。点击任意图片可查看大图。
-          </p>
+          <h2 id="screenshots-heading">界面截图</h2>
+          <p class="section-subtitle">点击任意截图可放大查看高清细节。</p>
         </div>
 
         <div class="screenshot-grid">
@@ -81,52 +76,44 @@
             <a class="screenshot-trigger"
                href="../../assets/quickmarkpad/editor-light-zh.png"
                data-lightbox-src="../../assets/quickmarkpad/editor-light-zh.png"
-               data-lightbox-alt="QuickMarkPad 浅色主题简体中文编辑界面，包含左侧大纲、顶部功能区工具栏与居中纸张画布"
-               data-lightbox-caption="Fluent Paper（浅色主题）—— 所见即所得纸张画布、可折叠大纲与自适应工具栏">
-              <img src="../../assets/quickmarkpad/editor-light-zh.png"
-                   alt="QuickMarkPad 浅色主题简体中文编辑界面，包含左侧大纲、顶部功能区工具栏与居中纸张画布"
-                   width="2720" height="1720">
+               data-lightbox-alt="QuickMarkPad 简体中文浅色主题编辑器界面"
+               data-lightbox-caption="Fluent Paper 浅色主题 — 居中纸张画布、标题大纲与自适应工具栏">
+              <img src="../../assets/quickmarkpad/editor-light-zh.png" alt="QuickMarkPad 浅色主题界面" width="2720" height="1720">
             </a>
-            <figcaption>Fluent Paper（浅色主题）—— 所见即所得画布、文档大纲与功能区工具栏。</figcaption>
-          </figure>
-
-          <figure class="screenshot-figure">
-            <a class="screenshot-trigger"
-               href="../../assets/quickmarkpad/editor-dark-zh.png"
-               data-lightbox-src="../../assets/quickmarkpad/editor-dark-zh.png"
-               data-lightbox-alt="QuickMarkPad 深色主题简体中文编辑界面，展示标题、列表、表格与底部状态栏"
-               data-lightbox-caption="Fluent Obsidian（深色主题）—— 高对比度深色配色与底部实时字数统计状态栏">
-              <img src="../../assets/quickmarkpad/editor-dark-zh.png"
-                   alt="QuickMarkPad 深色主题简体中文编辑界面，展示标题、列表、表格与底部状态栏"
-                   width="2720" height="1720" loading="lazy">
-            </a>
-            <figcaption>Fluent Obsidian（深色主题）—— 深色外观与中文字数统计状态栏。</figcaption>
+            <figcaption>浅色纸张画布 — 居中排版、折叠大纲与自适应功能区。</figcaption>
           </figure>
 
           <figure class="screenshot-figure">
             <a class="screenshot-trigger"
                href="../../assets/quickmarkpad/diff-dark-zh.png"
                data-lightbox-src="../../assets/quickmarkpad/diff-dark-zh.png"
-               data-lightbox-alt="审阅 Copilot AI 修改建议弹窗，显示逐块差异及采纳、应用已选区块、全部接受和全部拒绝按钮"
-               data-lightbox-caption="Copilot AI 分块差异审阅 —— 逐块选择采纳或忽略，支持一步撤销">
-              <img src="../../assets/quickmarkpad/diff-dark-zh.png"
-                   alt="审阅 Copilot AI 修改建议弹窗，显示逐块差异及采纳、应用已选区块、全部接受和全部拒绝按钮"
-                   width="2720" height="1720" loading="lazy">
+               data-lightbox-alt="QuickMarkPad Copilot AI 逐块差异审阅弹窗"
+               data-lightbox-caption="Copilot AI 逐块差异审阅 — 按块保留或跳过修改，支持一步撤销">
+              <img src="../../assets/quickmarkpad/diff-dark-zh.png" alt="Copilot AI 差异审阅界面" width="2720" height="1720" loading="lazy">
             </a>
-            <figcaption>Copilot AI 差异弹窗 —— 按修改块审阅增删内容，支持全部接受或逐块采纳。</figcaption>
+            <figcaption>Copilot AI 差异审阅 — 逐块勾选应用，修改全程可控。</figcaption>
           </figure>
 
           <figure class="screenshot-figure">
             <a class="screenshot-trigger"
                href="../../assets/quickmarkpad/settings-dark-zh.png"
                data-lightbox-src="../../assets/quickmarkpad/settings-dark-zh.png"
-               data-lightbox-alt="偏好设置抽屉，包含外观与主题、编辑器、Copilot AI 和快捷键四个标签页"
-               data-lightbox-caption="偏好设置抽屉 —— 配置主题模式、配色方案、强调色、自定义主题导入与界面语言">
-              <img src="../../assets/quickmarkpad/settings-dark-zh.png"
-                   alt="偏好设置抽屉，包含外观与主题、编辑器、Copilot AI 和快捷键四个标签页"
-                   width="2720" height="1720" loading="lazy">
+               data-lightbox-alt="QuickMarkPad 偏好设置抽屉"
+               data-lightbox-caption="偏好设置 — 主题预设、强调色、自定义 TOML 与快捷键">
+              <img src="../../assets/quickmarkpad/settings-dark-zh.png" alt="QuickMarkPad 偏好设置界面" width="2720" height="1720" loading="lazy">
             </a>
-            <figcaption>偏好设置 —— 集中管理外观与主题、自定义 TOML 导入、编辑器选项、Copilot AI 与快捷键。</figcaption>
+            <figcaption>偏好设置 — 内置 WCAG AA 主题、自定义 TOML 导入与快捷键。</figcaption>
+          </figure>
+
+          <figure class="screenshot-figure">
+            <a class="screenshot-trigger"
+               href="../../assets/quickmarkpad/editor-dark-zh.png"
+               data-lightbox-src="../../assets/quickmarkpad/editor-dark-zh.png"
+               data-lightbox-alt="QuickMarkPad 深色主题编辑器界面"
+               data-lightbox-caption="Fluent Obsidian 深色主题 — 高对比度夜间写作与实时字数统计">
+              <img src="../../assets/quickmarkpad/editor-dark-zh.png" alt="QuickMarkPad 深色主题界面" width="2720" height="1720" loading="lazy">
+            </a>
+            <figcaption>深色主题 — 高对比度夜间界面与中英文实时字数统计。</figcaption>
           </figure>
         </div>
       </div>
@@ -136,59 +123,81 @@
       <div class="container">
         <div class="section-header">
           <h2 id="features-heading">核心特性</h2>
-          <p class="section-subtitle">
-            在提供舒适直观的桌面写作体验的同时，保持 Markdown 源文件的整洁与可控。
-          </p>
         </div>
 
-        <div class="feature-grid">
-          <article class="card">
-            <h3>仿 Word 的 Fluent 纸张界面</h3>
-            <ul>
-              <li>居中纸张画布，支持自定义纸张宽度（600–1200 px）与页面缩放（<code>Ctrl/Cmd + 滚轮</code>，50%–200%）。</li>
-              <li>自适应功能区工具栏（窗口变窄时自动收纳至“更多”菜单），并为表格和代码块提供上下文工具栏。</li>
-              <li>基于 <code>H1–H6</code> 自动生成可折叠文档大纲，支持全屏（<code>F11</code>）与专注模式（<code>Ctrl/Cmd + Shift + F</code>）。</li>
-              <li>一键在<strong>所见即所得</strong>与<strong>源码模式</strong>间无缝切换（<code>Ctrl/Cmd + /</code>）。</li>
-            </ul>
+        <div class="bento-grid">
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+            </div>
+            <h3>Fluent 纸张画布</h3>
+            <p>类 Word 工具栏、折叠大纲、专注模式，支持富文本与源码一键切换。</p>
           </article>
 
-          <article class="card">
-            <h3>完整 CommonMark + GFM 往返保真</h3>
-            <ul>
-              <li>支持标题、正文、加粗、斜体、下划线、删除线、行内代码、引用块、分隔线、有序/无序/嵌套任务列表、可视化表格对齐与语法高亮代码块。</li>
-              <li>本地图片及粘贴/拖拽图片会自动保存至文档同级 <code>&lt;文档目录&gt;/assets/</code> 文件夹。</li>
-              <li>基于 Rope 的 Rust 文档内核保留原有 <code>LF</code>/<code>CRLF</code> 换行符，未修改段落不产生格式漂移。</li>
-              <li>支持 Markdown 符号自动补全（<code>*</code>、<code>`</code>、<code>~</code>、括号自动配对与包裹）及 <code>/</code> 快捷插入菜单。</li>
-            </ul>
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>GFM 无损往返</h3>
+            <p>完整支持表格、任务列表、代码块与本地图片，保存时零格式漂移。</p>
           </article>
 
-          <article class="card">
-            <h3>多标签页、草稿恢复与导出</h3>
-            <ul>
-              <li>支持多标签页编辑、历史记录 / 最近打开、拖拽打开文件，以及 <code>.md</code>、<code>.markdown</code>、<code>.mdown</code>、<code>.mkd</code> 文件关联。</li>
-              <li>可配置会话快照间隔以实现热退出与异常退出草稿恢复（仅保存草稿快照，不会自动覆盖磁盘原文件）。</li>
-              <li>监听外部文件修改，提供<strong>重新加载</strong>或<strong>保留当前内容</strong>提示栏。</li>
-              <li>支持导出独立 <strong>HTML</strong> 以及<strong>打印 / 导出 PDF</strong>，并可选择是否套用当前主题配色与代码高亮。</li>
-            </ul>
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></svg>
+            </div>
+            <h3>可选 Copilot AI</h3>
+            <p>排版优化、语气润色与行内续写，所有改动均经逐块差异审阅后生效。</p>
           </article>
 
-          <article class="card">
-            <h3>可选 GitHub Copilot CLI 写作助手</h3>
-            <ul>
-              <li><strong>优化格式</strong>：整理 Markdown 标题层级、列表、表格、间距与代码围栏，不改写正文语义。</li>
-              <li><strong>优化内容</strong>：按<strong>正式</strong>、<strong>简洁</strong>、<strong>学术</strong>或<strong>专业</strong>风格润色表达，同时保留 Markdown 结构。</li>
-              <li><strong>自动续写（<code>Alt + \</code>）</strong>：在光标处以行内幽灵文字呈现续写建议（按 <code>Tab</code> 接受，按 <code>Esc</code> 放弃）。</li>
-              <li>支持仅处理选中内容（全文处理前二次确认）、逐块差异审阅（全部接受 / 全部拒绝 / 逐块采纳）、一步原子撤销、随时取消，且不授予任何文件写入或 Shell 工具权限。</li>
-            </ul>
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="10" y1="4" x2="10" y2="9"/></svg>
+            </div>
+            <h3>多标签与安全恢复</h3>
+            <p>多标签编辑、定时快照防丢失，以及外部文件变更提醒，绝不静默覆盖。</p>
           </article>
 
-          <article class="card">
-            <h3>多语言界面与 WCAG AA 主题</h3>
-            <ul>
-              <li>内置 4 种界面语言：简体中文（<code>zh-CN</code>）、英语（<code>en-US</code>）、繁体中文（<code>zh-TW</code>）与日语（<code>ja-JP</code>），可即时切换。</li>
-              <li>状态栏按语言自动适配中文字符数与西文词数统计。</li>
-              <li>支持浅色 / 深色 / 跟随系统模式、自定义强调色、4 套内置 WCAG AA 配色方案（<code>Fluent Paper</code>、<code>Warm Ivory</code>、<code>Fluent Obsidian</code>、<code>Nordic Slate</code>）及导入自定义 <code>.toml</code> 主题。</li>
-            </ul>
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18v-18z"/></svg>
+            </div>
+            <h3>高对比度主题与多语言</h3>
+            <p>内置 4 套 WCAG AA 主题、自定义 <code>.toml</code> 主题与英/简/繁/日 4 种界面语言。</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </div>
+            <h3>HTML / PDF 导出</h3>
+            <p>一键导出独立 HTML 或打印为 PDF，完整保留当前主题与代码高亮。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="use-cases" aria-labelledby="use-cases-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="use-cases-heading">适用场景</h2>
+        </div>
+        <div class="usecase-grid">
+          <article class="usecase-card">
+            <h3>技术文档与 README</h3>
+            <p>所见即所得编写仓库文档，提交 Git 时 diff 依然干净整洁。</p>
+          </article>
+          <article class="usecase-card">
+            <h3>方案设计与评审报告</h3>
+            <p>高效编排表格、大纲与代码块，一键导出美观的 PDF 或 HTML。</p>
+          </article>
+          <article class="usecase-card">
+            <h3>沉浸式长文写作</h3>
+            <p>开启专注模式在居中纸张上静心创作，支持中文与英文精准字数统计。</p>
+          </article>
+          <article class="usecase-card">
+            <h3>可控的 AI 辅助润色</h3>
+            <p>借助 Copilot CLI 整理格式或润色文字，逐块审阅掌控每一处改动。</p>
           </article>
         </div>
       </div>
@@ -197,11 +206,9 @@
     <section class="section" id="downloads" aria-labelledby="downloads-heading">
       <div class="container">
         <div class="section-header">
-          <h2 id="downloads-heading">下载 QuickMarkPad v1.0.0</h2>
+          <h2 id="downloads-heading">下载 — v1.0.0</h2>
           <p class="section-subtitle">
-            以下所有按钮均直接指向 OneTake 发布页中经过校验的
-            <a href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0"><code>quickmarkpad-v1.0.0</code></a>
-            发行包。
+            全部安装包均来自已验证的 <a href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0"><code>quickmarkpad-v1.0.0</code></a> 发布版本。
           </p>
         </div>
 
@@ -209,15 +216,15 @@
           <article class="download-card" data-platform="windows">
             <div class="download-card-head">
               <h3>Windows</h3>
-              <span class="badge">x64（64 位）</span>
+              <span class="badge">x64</span>
             </div>
             <ul class="download-list">
               <li class="download-item">
-                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_x64-setup-x86_64-pc-windows-msvc.exe">下载 NSIS 安装包（.exe）</a>
+                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_x64-setup-x86_64-pc-windows-msvc.exe">NSIS 安装包 (.exe)</a>
                 <span class="download-meta"><code>QuickMarkPad_1.0.0_x64-setup-x86_64-pc-windows-msvc.exe</code> · 4.1 MB</span>
               </li>
               <li class="download-item">
-                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_x64_en-US-x86_64-pc-windows-msvc.msi">下载 Windows 安装程序（.msi）</a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_x64_en-US-x86_64-pc-windows-msvc.msi">Windows 安装程序 (.msi)</a>
                 <span class="download-meta"><code>QuickMarkPad_1.0.0_x64_en-US-x86_64-pc-windows-msvc.msi</code> · 5.8 MB</span>
               </li>
             </ul>
@@ -230,12 +237,12 @@
             </div>
             <ul class="download-list">
               <li class="download-item">
-                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_aarch64-aarch64-apple-darwin.dmg">下载 Apple Silicon 版（.dmg）</a>
-                <span class="download-meta"><code>QuickMarkPad_1.0.0_aarch64-aarch64-apple-darwin.dmg</code> · arm64 · 5.7 MB</span>
+                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_aarch64-aarch64-apple-darwin.dmg">Apple Silicon (.dmg)</a>
+                <span class="download-meta"><code>QuickMarkPad_1.0.0_aarch64-aarch64-apple-darwin.dmg</code> · 5.7 MB</span>
               </li>
               <li class="download-item">
-                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_x64-x86_64-apple-darwin.dmg">下载 Intel Mac 版（.dmg）</a>
-                <span class="download-meta"><code>QuickMarkPad_1.0.0_x64-x86_64-apple-darwin.dmg</code> · x86_64 · 5.9 MB</span>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_x64-x86_64-apple-darwin.dmg">Intel Mac (.dmg)</a>
+                <span class="download-meta"><code>QuickMarkPad_1.0.0_x64-x86_64-apple-darwin.dmg</code> · 5.9 MB</span>
               </li>
             </ul>
           </article>
@@ -243,185 +250,124 @@
           <article class="download-card" data-platform="linux">
             <div class="download-card-head">
               <h3>Linux</h3>
-              <span class="badge">x86_64（amd64）</span>
+              <span class="badge">x86_64</span>
             </div>
             <ul class="download-list">
               <li class="download-item">
-                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.deb">下载 Debian / Ubuntu 安装包（.deb）</a>
+                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.deb">Debian / Ubuntu (.deb)</a>
                 <span class="download-meta"><code>QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.deb</code> · 7.3 MB</span>
               </li>
               <li class="download-item">
-                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.AppImage">下载便携版 AppImage</a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.AppImage">便携 AppImage</a>
                 <span class="download-meta"><code>QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.AppImage</code> · 81.5 MB</span>
               </li>
             </ul>
           </article>
         </div>
 
-        <div class="notice" role="note">
-          <strong>未签名安装包提示与校验说明</strong>
-          QuickMarkPad v1.0.0 安装包目前未进行代码签名，Windows SmartScreen 或 macOS Gatekeeper 可能会在安装或首次启动时显示安全提示。安装前请对照
-          <a href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>
-          核对文件的 SHA-256 校验值。
-        </div>
-
-        <div class="card">
-          <h3>校验 SHA-256 摘要</h3>
-          <p>请一并下载 <a href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/SHA256SUMS.txt">SHA256SUMS.txt</a> 并使用以下命令验证安装包完整性：</p>
-          <div class="code-block-wrap">
-            <button type="button" class="copy-btn" data-copy-target="checksum-cmd-zh" data-copied-label="已复制">复制</button>
-            <pre><code id="checksum-cmd-zh"># Windows（PowerShell）
+        <details class="details-box">
+          <summary>SHA-256 校验与未签名安装包说明</summary>
+          <div class="details-content">
+            <p>v1.0.0 安装包暂未进行代码签名，首次运行时 SmartScreen 或 Gatekeeper 可能会弹出提示。安装前请对照 <a href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> 校验哈希：</p>
+            <div class="code-block-wrap">
+              <button type="button" class="copy-btn" data-copy-target="qmp-sha-zh" data-copied-label="已复制">复制</button>
+              <pre><code id="qmp-sha-zh"># Windows PowerShell
 Get-FileHash .\QuickMarkPad_1.0.0_x64-setup-x86_64-pc-windows-msvc.exe -Algorithm SHA256
 
-# macOS
+# macOS / Linux
 shasum -a 256 QuickMarkPad_1.0.0_aarch64-aarch64-apple-darwin.dmg
-
-# Linux
 sha256sum -c --ignore-missing SHA256SUMS.txt</code></pre>
+            </div>
+            <ul>
+              <li><strong>Windows：</strong>校验哈希后点击<strong>更多信息 → 仍要运行</strong>。</li>
+              <li><strong>macOS：</strong>拖入<code>应用程序</code>，首次启动按住 Control 键点击选择<strong>打开</strong>。</li>
+              <li><strong>Linux：</strong>使用 <code>sudo apt install ./QuickMarkPad_*.deb</code> 安装，或为 AppImage 添加可执行权限后运行。</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="guide" aria-labelledby="guide-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="guide-heading">快速上手与常用参考</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num">1</div>
+            <h3>安装并打开</h3>
+            <p>安装对应平台版本，拖入任意 <code>.md</code> 文件或新建空白文档即可开始。</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">2</div>
+            <h3>可视化或源码编辑</h3>
+            <p>通过工具栏或输入 <code>/</code> 插入元素，随时按 <kbd>Ctrl/Cmd + /</kbd> 切换原始 Markdown。</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">3</div>
+            <h3>按需启用 AI 与导出</h3>
+            <p>在<strong>偏好设置 → Copilot AI</strong> 启用差异审阅润色，或导出为独立 HTML / PDF。</p>
+          </article>
+        </div>
+
+        <div class="table-wrap" style="margin-bottom: 1.5rem;">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">操作</th>
+                <th scope="col">快捷键</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>新建 / 打开 / 保存</td><td><kbd>Ctrl/Cmd + N</kbd> · <kbd>Ctrl/Cmd + O</kbd> · <kbd>Ctrl/Cmd + S</kbd></td></tr>
+              <tr><td>切换富文本 / 源码模式</td><td><kbd>Ctrl/Cmd + /</kbd></td></tr>
+              <tr><td>专注模式 / 全屏</td><td><kbd>Ctrl/Cmd + Shift + F</kbd> · <kbd>F11</kbd></td></tr>
+              <tr><td>查找 / 替换</td><td><kbd>Ctrl/Cmd + F</kbd> · <kbd>Ctrl/Cmd + H</kbd></td></tr>
+              <tr><td>斜杠插入 / AI 续写</td><td><kbd>/</kbd> · <kbd>Alt + \</kbd>（<kbd>Tab</kbd> 采纳，<kbd>Esc</kbd> 取消）</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="spec-grid">
+          <div class="spec-item">
+            <div class="spec-label">支持平台</div>
+            <div class="spec-value">Windows 10/11 (x64)、macOS (arm64 / x64)、Linux (x86_64)</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label">WebView 运行时</div>
+            <div class="spec-value">WebView2 (Windows)、WebKit (macOS)、WebKitGTK (Linux)</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label">Copilot AI</div>
+            <div class="spec-value">可选功能 — 需本机已登录 GitHub Copilot CLI</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label">代码签名</div>
+            <div class="spec-value">v1.0.0 暂未签名，随发布提供 SHA-256 校验</div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="install" aria-labelledby="install-heading">
+    <section class="section" aria-label="支持与反馈">
       <div class="container">
-        <div class="section-header">
-          <h2 id="install-heading">安装步骤</h2>
-        </div>
-
-        <div class="feature-grid">
-          <article class="card">
-            <h3>Windows（x64）</h3>
-            <ul>
-              <li>下载 NSIS <code>.exe</code> 安装包或 <code>.msi</code> 安装程序。</li>
-              <li>运行安装程序。若 Windows SmartScreen 提示“未知发布者”，在确认 SHA-256 校验值一致后点击<strong>更多信息</strong>并选择<strong>仍要运行</strong>。</li>
-              <li>安装完成后从“开始”菜单启动 QuickMarkPad，可在<strong>偏好设置 → 编辑器</strong>中一键关联 <code>.md</code> 文件。</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>macOS（Apple Silicon 与 Intel）</h3>
-            <ul>
-              <li>Apple Silicon（M 系列芯片）请选择 <code>aarch64</code> 的 <code>.dmg</code>，Intel 芯片 Mac 请选择 <code>x64</code> 的 <code>.dmg</code>。</li>
-              <li>双击打开 <code>.dmg</code> 镜像，将 <strong>QuickMarkPad</strong> 拖入<strong>应用程序（Applications）</strong>文件夹。</li>
-              <li>由于应用未签名，首次打开可能会触发 Gatekeeper 提示。校验哈希无误后，请在“应用程序”中右键点击 <strong>QuickMarkPad</strong> 选择<strong>打开</strong>，或在<strong>系统设置 → 隐私与安全性</strong>中允许运行。</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Linux（x86_64）</h3>
-            <ul>
-              <li><strong>Debian / Ubuntu（.deb）：</strong>运行 <code>sudo apt install ./QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.deb</code>，以便自动安装所需系统依赖（GTK 3 / WebKitGTK 4.1）。</li>
-              <li><strong>便携版 AppImage：</strong>赋予可执行权限后直接运行：<code>chmod +x QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.AppImage &amp;&amp; ./QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.AppImage</code>。</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="usage" aria-labelledby="usage-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="usage-heading">基础用法</h2>
-          <p class="section-subtitle">
-            打开 QuickMarkPad 即可在整洁的纸张画布上直接开始写作。
-          </p>
-        </div>
-
-        <div class="feature-grid">
-          <article class="card">
-            <h3>编辑与视图切换</h3>
-            <ul>
-              <li>通过顶部工具栏或 Markdown 语法排版标题、列表、任务列表、表格、链接、图片与代码块。</li>
-              <li>随时按 <code>Ctrl/Cmd + /</code> 在<strong>所见即所得</strong>与<strong>源码模式</strong>之间切换。</li>
-              <li>使用左侧<strong>大纲</strong>快速跳转章节，或按 <code>Ctrl/Cmd + Shift + F</code> 进入<strong>专注模式</strong>隐藏界面元素。</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>多标签页、文件管理与导出</h3>
-            <ul>
-              <li>同时在多个标签页中编辑文档，支持直接拖拽 <code>.md</code> 文件到窗口打开，或通过历史记录快速重新打开最近文件。</li>
-              <li>会话快照可在下次启动时恢复未保存草稿，且不会擅自覆盖磁盘上的原文件。</li>
-              <li>点击导出按钮可将文档保存为独立 <strong>HTML</strong>，或使用<strong>打印 / 导出 PDF</strong>。</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>配置可选的 Copilot AI</h3>
-            <ul>
-              <li>在本地安装 GitHub Copilot CLI（确保 <code>copilot</code> 在系统 <code>PATH</code> 中），并运行 <code>copilot login</code> 完成登录。</li>
-              <li>打开<strong>偏好设置 → Copilot AI</strong>，点击<strong>重新检测 Copilot CLI</strong>确认状态，并可自定义模型、默认润色风格、超时时间及提示词模板。</li>
-              <li>选中文本后在工具栏选择<strong>优化格式</strong>或<strong>优化内容</strong>，或按 <code>Alt + \</code> 触发行内<strong>自动续写</strong>。</li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="section" aria-labelledby="shortcuts-heading" style="padding-bottom: 0;">
-          <h3 id="shortcuts-heading">常用快捷键</h3>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">功能</th>
-                  <th scope="col">快捷键</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td>加粗 / 斜体 / 下划线</td><td><kbd>Ctrl/Cmd + B</kbd> · <kbd>Ctrl/Cmd + I</kbd> · <kbd>Ctrl/Cmd + U</kbd></td></tr>
-                <tr><td>保存文档 / 全部保存</td><td><kbd>Ctrl/Cmd + S</kbd> · <kbd>Ctrl/Cmd + Alt + S</kbd></td></tr>
-                <tr><td>关闭标签页</td><td><kbd>Ctrl/Cmd + W</kbd></td></tr>
-                <tr><td>查找与替换</td><td><kbd>Ctrl/Cmd + F</kbd></td></tr>
-                <tr><td>撤销 / 重做</td><td><kbd>Ctrl/Cmd + Z</kbd> · <kbd>Ctrl/Cmd + Y</kbd></td></tr>
-                <tr><td>切换源码模式</td><td><kbd>Ctrl/Cmd + /</kbd></td></tr>
-                <tr><td>切换全屏</td><td><kbd>F11</kbd></td></tr>
-                <tr><td>切换专注模式</td><td><kbd>Ctrl/Cmd + Shift + F</kbd></td></tr>
-                <tr><td>AI 自动续写（幽灵文字）</td><td><kbd>Alt + \</kbd>（<kbd>Tab</kbd> 接受，<kbd>Esc</kbd> 放弃）</td></tr>
-                <tr><td>缩放纸张画布（50%–200%）</td><td><kbd>Ctrl/Cmd + 滚轮</kbd></td></tr>
-              </tbody>
-            </table>
+        <div class="support-bar">
+          <div>
+            <h2>发布说明与支持</h2>
+            <p>查看完整变更日志，或在 OneTake 仓库提交使用问题与反馈。</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="requirements" aria-labelledby="requirements-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="requirements-heading">系统要求与已知限制</h2>
-        </div>
-
-        <div class="card">
-          <ul>
-            <li><strong>Windows：</strong>64 位 Windows（x64），需安装 Microsoft Edge WebView2 Runtime（Windows 10 / 11 通常已预装）。</li>
-            <li><strong>macOS：</strong>Apple Silicon（<code>aarch64</code>）或 Intel（<code>x86_64</code>）Mac，请下载与处理器架构对应的 <code>.dmg</code> 镜像。</li>
-            <li><strong>Linux：</strong>64 位 <code>x86_64</code> Linux。<code>.deb</code> 安装包需要 GTK 3 与 WebKitGTK 4.1（<code>libwebkit2gtk-4.1</code>，Ubuntu 22.04+ / Debian 12+ 默认提供）；<code>.AppImage</code> 需要 FUSE 支持（或使用 <code>--appimage-extract-and-run</code> 启动）。</li>
-            <li><strong>代码签名状态：</strong>v1.0.0 安装包暂未进行代码签名，首次安装或启动时可能出现 SmartScreen 或 Gatekeeper 安全提醒。</li>
-            <li><strong>可选 AI 依赖：</strong>Copilot AI 功能依赖本地已安装并登录的 GitHub Copilot CLI（<code>copilot</code>）。未安装时，所有离线编辑、大纲、主题和导出功能均可正常使用。</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="support" aria-labelledby="support-heading">
-      <div class="container">
-        <div class="card">
-          <h2 id="support-heading">发行说明与问题反馈</h2>
-          <p>
-            查看 v1.0.0 完整发行包列表与更新说明（英文），请访问
-            <a href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0">QuickMarkPad v1.0.0 发布页</a>。
-          </p>
-          <p>
-            如需报告缺陷、咨询使用问题或提交功能建议，请在
-            <a href="https://github.com/1Upper/OneTake/issues">OneTake Issues</a>
-            中新建工单，并注明 <code>QuickMarkPad v1.0.0</code> 及您的操作系统版本。
-          </p>
+          <div class="actions">
+            <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0">v1.0.0 发布页</a>
+            <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/issues">提交 Issue</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <dialog id="screenshot-lightbox" class="lightbox" aria-label="放大查看截图">
+  <dialog id="screenshot-lightbox" class="lightbox" aria-label="放大预览截图">
     <div class="lightbox-bar">
       <p class="lightbox-caption"></p>
       <button type="button" class="btn btn-secondary btn-sm" data-lightbox-close>关闭</button>
@@ -433,9 +379,9 @@ sha256sum -c --ignore-missing SHA256SUMS.txt</code></pre>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>QuickMarkPad v1.0.0 · 由 1Upper 通过 OneTake 发布</p>
+      <p>QuickMarkPad v1.0.0 · 由 1Upper 发布于 OneTake</p>
       <nav class="footer-links" aria-label="页脚导航">
-        <a href="../../">OneTake 工具主页</a>
+        <a href="../../">OneTake 首页</a>
         <a href="../en/" lang="en" hreflang="en">English</a>
         <a href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0">v1.0.0 发布页</a>
         <a href="https://github.com/1Upper/OneTake/issues">问题反馈</a>

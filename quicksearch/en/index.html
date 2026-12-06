@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QuickSearch — Documentation &amp; Downloads | OneTake</title>
-  <meta name="description" content="QuickSearch is a fast native Rust Windows x64 local file indexing and search tool with an egui/DirectX 12 desktop app and scriptable CLI.">
+  <meta name="description" content="QuickSearch is a millisecond-fast native Rust Windows x64 local file indexing and search tool with desktop UI and scriptable CLI.">
   <link rel="canonical" href="https://1upper.github.io/OneTake/quicksearch/en/">
   <link rel="alternate" hreflang="en" href="https://1upper.github.io/OneTake/quicksearch/en/">
   <link rel="alternate" hreflang="zh-CN" href="https://1upper.github.io/OneTake/quicksearch/zh-cn/">
@@ -12,24 +12,21 @@
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
   <link rel="stylesheet" href="../../assets/styles.css">
 </head>
-<body>
+<body data-product="quicksearch">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="../../">
-        <img class="brand-mark" src="../../assets/favicon.svg" alt="" width="28" height="28">
+        <img class="brand-mark" src="../../assets/favicon.svg" alt="" width="30" height="30">
         <span>OneTake</span>
       </a>
       <nav class="header-nav" aria-label="QuickSearch navigation">
         <a class="nav-link" href="../../">Hub</a>
         <a class="nav-link" href="#screenshots">Screenshots</a>
-        <a class="nav-link" href="#highlights">Highlights</a>
         <a class="nav-link" href="#features">Features</a>
         <a class="nav-link" href="#downloads">Downloads</a>
-        <a class="nav-link" href="#install">Install</a>
-        <a class="nav-link" href="#usage">Usage</a>
-        <a class="nav-link" href="#requirements">Requirements</a>
+        <a class="nav-link" href="#guide">Guide</a>
         <div class="lang-switcher" role="group" aria-label="Language switcher">
           <a class="lang-link" href="./" aria-current="page" lang="en" hreflang="en">English</a>
           <a class="lang-link" href="../zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
@@ -43,26 +40,26 @@
       <div class="container">
         <div class="hero-card">
           <div class="hero-top">
-            <img class="app-icon" src="../../assets/quicksearch/icon.svg" alt="QuickSearch icon" width="56" height="56">
+            <img class="app-icon" src="../../assets/quicksearch/icon.svg" alt="QuickSearch icon" width="64" height="64">
             <div>
               <p class="eyebrow">Native Rust Windows File Search</p>
               <h1>QuickSearch</h1>
             </div>
           </div>
           <p class="lead">
-            A standalone, millisecond-fast Windows x64 local file indexing and search tool written in <strong>Rust</strong> — pairing an egui/DirectX 12 desktop interface (<code>qsearch-desktop.exe</code>) with a scriptable JSON-ready CLI (<code>qcm.exe</code>) in one lightweight portable archive.
+            Millisecond-fast local file indexing and search for Windows x64 — pairing a native Rust DirectX 12 desktop app with a JSON-ready CLI in one 8.2 MB portable archive.
           </p>
           <div class="meta-badges">
-            <span class="badge badge-accent">Version 1.0</span>
+            <span class="badge badge-accent">v1.0 Available</span>
             <span class="badge">Windows x64</span>
-            <span class="badge">Native Rust (8.2 MB)</span>
+            <span class="badge">Native Rust · 8.2 MB</span>
             <span class="badge">Desktop + CLI</span>
             <span class="badge">Unlicense</span>
           </div>
           <div class="actions">
             <a class="btn btn-primary" href="#downloads">Download v1.0</a>
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0">Release Notes</a>
-            <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/issues">Support &amp; Issues</a>
+            <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/issues">Support</a>
           </div>
         </div>
       </div>
@@ -72,70 +69,31 @@
       <div class="container">
         <div class="section-header">
           <h2 id="screenshots-heading">Screenshots</h2>
-          <p class="section-subtitle">
-            Real captures of QuickSearch (Rust) running on Windows, showing Dark and Light themes, multi-folder search scopes, and bilingual field queries. Select any image to view it larger.
-          </p>
+          <p class="section-subtitle">Click any capture to inspect in full resolution.</p>
         </div>
 
         <div class="screenshot-grid">
           <figure class="screenshot-figure">
             <a class="screenshot-trigger"
-               href="../../assets/quicksearch/desktop-dark.png"
-               data-lightbox-src="../../assets/quicksearch/desktop-dark.png"
-               data-lightbox-alt="QuickSearch Rust desktop window in Dark theme showing results for ext:pdf last:10 across three indexed folder scopes"
-               data-lightbox-caption="Dark Theme — Instant sub-millisecond filtering with ext:pdf last:10 across multiple indexed folders">
-              <img src="../../assets/quicksearch/desktop-dark.png"
-                   alt="QuickSearch Rust desktop window in Dark theme showing results for ext:pdf last:10 across three indexed folder scopes"
-                   width="1280" height="800">
+               href="../../assets/quicksearch/desktop-light.png"
+               data-lightbox-src="../../assets/quicksearch/desktop-light.png"
+               data-lightbox-alt="QuickSearch Rust desktop window in Light theme showing Chinese field query 合同 类型:pdf"
+               data-lightbox-caption="Light Theme — Bilingual Chinese field aliases (合同 类型:pdf) across multiple indexed scopes">
+              <img src="../../assets/quicksearch/desktop-light.png" alt="QuickSearch Rust desktop window in Light theme" width="1280" height="800">
             </a>
-            <figcaption>Dark Theme — Filtering recent PDFs across multiple folder scopes with <code>ext:pdf last:10</code>.</figcaption>
+            <figcaption>Light Theme — Bilingual Chinese field aliases (<code>合同 类型:pdf</code>) and live scope counts.</figcaption>
           </figure>
 
           <figure class="screenshot-figure">
             <a class="screenshot-trigger"
-               href="../../assets/quicksearch/desktop-light.png"
-               data-lightbox-src="../../assets/quicksearch/desktop-light.png"
-               data-lightbox-alt="QuickSearch Rust desktop window in Light theme showing Chinese field alias query 合同 类型:pdf"
-               data-lightbox-caption="Light Theme — Bilingual Chinese field aliases (合同 类型:pdf) with warm high-contrast surfaces">
-              <img src="../../assets/quicksearch/desktop-light.png"
-                   alt="QuickSearch Rust desktop window in Light theme showing Chinese field alias query 合同 类型:pdf"
-                   width="1280" height="800" loading="lazy">
+               href="../../assets/quicksearch/desktop-dark.png"
+               data-lightbox-src="../../assets/quicksearch/desktop-dark.png"
+               data-lightbox-alt="QuickSearch Rust desktop window in Dark theme showing sub-millisecond results for ext:pdf last:10"
+               data-lightbox-caption="Dark Theme — Sub-millisecond filtering with ext:pdf last:10 across indexed folders">
+              <img src="../../assets/quicksearch/desktop-dark.png" alt="QuickSearch Rust desktop window in Dark theme" width="1280" height="800" loading="lazy">
             </a>
-            <figcaption>Light Theme — Native Chinese field aliases (<code>合同 类型:pdf</code>) and live scope counts.</figcaption>
+            <figcaption>Dark Theme — Instant filtering of recent PDFs across folders with <code>ext:pdf last:10</code>.</figcaption>
           </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="highlights" aria-labelledby="highlights-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="highlights-heading">Key Highlights &amp; Use Cases</h2>
-          <p class="section-subtitle">
-            Why use QuickSearch instead of waiting on slow folder-by-folder Windows Explorer searches.
-          </p>
-        </div>
-
-        <div class="feature-grid">
-          <article class="card">
-            <h3>What Makes It Stand Out</h3>
-            <ul>
-              <li><strong>Zero-Dependency Rust Binary:</strong> Only 8.2 MB portable ZIP with statically linked MSVC CRT — no .NET runtime, browser engine, or background service required.</li>
-              <li><strong>Millisecond Parallel Search:</strong> Searches across multiple checked local index snapshots in parallel with 50 ms live debounce and CRC32-verified snapshots.</li>
-              <li><strong>Bilingual &amp; CJK-Friendly Queries:</strong> Mix English and Chinese field aliases (<code>ext:</code>/<code>类型:</code>, <code>recent:</code>/<code>最近:</code>, <code>last:</code>/<code>最新:</code>) with automatic Traditional-to-Simplified Chinese fallback.</li>
-              <li><strong>Shared Desktop &amp; CLI Engine:</strong> Identical query parser, index snapshots, and safe no-overwrite file operations across GUI and terminal scripts.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Where It Shines (Use Cases)</h3>
-            <ul>
-              <li><strong>Large Document &amp; Project Archives:</strong> Instantly locate contracts, specs, invoices, or reports spread across deeply nested folders (e.g., <code>合同 类型:pdf 最近:10天</code>).</li>
-              <li><strong>Recently Modified File Triage:</strong> Find the newest deliverables across several drives or project roots with one query (<code>ext:pdf,docx last:10</code>).</li>
-              <li><strong>Curated Libraries with Ratings &amp; Tags:</strong> Organize reference collections, portfolios, or archives using <code>.prop</code> sidecar ratings (<code>0–100</code>), release dates, and tags (<code>tag:featured</code>).</li>
-              <li><strong>Safe Batch Scripting &amp; Automation:</strong> Query indexes as <code>--json</code> in PowerShell and preview batch <code>move</code>, <code>rename</code>, or <code>property set</code> changes with <code>--dry-run</code> before touching disk.</li>
-            </ul>
-          </article>
         </div>
       </div>
     </section>
@@ -143,56 +101,82 @@
     <section class="section" id="features" aria-labelledby="features-heading">
       <div class="container">
         <div class="section-header">
-          <h2 id="features-heading">Verified Features</h2>
-          <p class="section-subtitle">
-            Built for fast local filename, path, extension, recency, and metadata search across multiple indexed directories.
-          </p>
+          <h2 id="features-heading">Key Features</h2>
         </div>
 
-        <div class="feature-grid">
-          <article class="card">
-            <h3>Multi-Index Local Search</h3>
-            <ul>
-              <li>Recursively index, refresh, rebuild, reload, and remove local directories without touching your original files.</li>
-              <li>Search across multiple checked folder scopes in parallel with instant live filtering (50 ms debounce) in the Rust desktop app.</li>
-              <li>CRC32-checked versioned snapshots (<code>QSRUST02</code>) with atomic writes and process locking to protect registry integrity.</li>
-            </ul>
+        <div class="bento-grid">
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>Millisecond Parallel Search</h3>
+            <p>Queries multiple CRC32-verified local folder indexes in parallel with 50 ms live debounce.</p>
           </article>
 
-          <article class="card">
-            <h3>Expressive Field Queries &amp; CJK Support</h3>
-            <ul>
-              <li>Desktop and CLI share one query parser: default case-insensitive token AND matching, optional <strong>Substring match</strong> (<code>--substring</code>), and <code>glob:</code> / <code>--wildcard</code> matching.</li>
-              <li>Supports both English and Chinese field aliases: <code>name:</code>/<code>名字:</code>, <code>path:</code>/<code>路径:</code>, <code>ext:</code>/<code>类型:</code>, <code>tag:</code>/<code>标签:</code>, <code>recent:</code>/<code>最近:</code>, and <code>last:</code>/<code>最新:</code>.</li>
-              <li>Automatic zero-result Traditional-to-Simplified Chinese retry via embedded OpenCC dictionaries (toggleable with <strong>Simplified retry</strong> or <code>--no-simplify</code>).</li>
-            </ul>
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <h3>Bilingual Field Queries</h3>
+            <p>Mix English and Chinese filters (<code>ext:</code>/<code>类型:</code>, <code>recent:</code>/<code>最近:</code>, <code>last:</code>/<code>最新:</code>) plus glob &amp; OpenCC retry.</p>
           </article>
 
-          <article class="card">
-            <h3>Metadata &amp; Safe File Actions</h3>
-            <ul>
-              <li>Switch between file view and grouped directory/property view showing sizes, release dates, ratings, and tags.</li>
-              <li>Read and edit <code>.prop</code> sidecar metadata (rating <code>0–100</code>, tags, producer, company, release <code>YYYY-MM</code>, comment) with atomic UTF-8 saves.</li>
-              <li>Open, reveal in Explorer, copy paths, rename, or move multiple files without ever overwriting existing destinations.</li>
-            </ul>
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            </div>
+            <h3>Shared Desktop &amp; CLI</h3>
+            <p><code>qsearch-desktop.exe</code> and <code>qcm.exe</code> share one parser, index store, <code>--json</code> output, and <code>--dry-run</code> previews.</p>
           </article>
 
-          <article class="card">
-            <h3>Scriptable CLI (<code>qcm.exe</code>)</h3>
-            <ul>
-              <li>Manage indexes and run searches from the terminal: <code>list</code>, <code>add</code>, <code>remove</code>, <code>rebuild</code>, <code>refresh</code>, <code>stats</code>, <code>search</code>, <code>property</code>, <code>move</code>, <code>rename</code>, <code>open</code>, and <code>reveal</code>.</li>
-              <li>Structured <code>--json</code> output on stdout with diagnostics separated on stderr.</li>
-              <li>Supports <code>--dry-run</code> validation before running <code>move</code>, <code>rename</code>, or <code>property set</code>, plus <code>qcm help-all</code> for the complete offline manual.</li>
-            </ul>
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            </div>
+            <h3>Sidecar Metadata &amp; Tags</h3>
+            <p>Organize libraries with UTF-8 <code>.prop</code> ratings (<code>0–100</code>), tags, release dates, and grouped views.</p>
           </article>
 
-          <article class="card">
-            <h3>Native Desktop UX</h3>
-            <ul>
-              <li>Light and Dark themes with ≥ 4.5:1 body contrast, remembered automatically in <code>theme.json</code>.</li>
-              <li>Optional local search history (latest 100 distinct queries) with live syntax suggestions and one-click <strong>Forget all history</strong>.</li>
-              <li>No .NET runtime, browser runtime, or Visual C++ Redistributable required — statically linked MSVC runtime on Windows 10/11.</li>
-            </ul>
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Safe File Operations</h3>
+            <p>Open, reveal, copy paths, rename, or batch-move files with strict no-overwrite protection.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            </div>
+            <h3>Zero-Dependency Portable</h3>
+            <p>Statically linked Rust binary — no .NET runtime, browser engine, installer, or background service.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="use-cases" aria-labelledby="use-cases-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="use-cases-heading">Built For</h2>
+        </div>
+        <div class="usecase-grid">
+          <article class="usecase-card">
+            <h3>Deep Document Archives</h3>
+            <p>Locate contracts, invoices, or specs across nested drives in under a millisecond.</p>
+          </article>
+          <article class="usecase-card">
+            <h3>Recent File Triage</h3>
+            <p>Pull the latest deliverables across projects instantly with <code>ext:pdf,docx last:10</code>.</p>
+          </article>
+          <article class="usecase-card">
+            <h3>Curated Reference Libraries</h3>
+            <p>Filter rated or tagged assets with <code>.prop</code> sidecars without touching file contents.</p>
+          </article>
+          <article class="usecase-card">
+            <h3>Scripted Batch Workflows</h3>
+            <p>Pipe <code>qcm --json</code> in PowerShell and dry-run batch renames or moves safely.</p>
           </article>
         </div>
       </div>
@@ -201,10 +185,9 @@
     <section class="section" id="downloads" aria-labelledby="downloads-heading">
       <div class="container">
         <div class="section-header">
-          <h2 id="downloads-heading">Downloads — QuickSearch v1.0</h2>
+          <h2 id="downloads-heading">Downloads — v1.0</h2>
           <p class="section-subtitle">
-            The portable archive below links directly to the verified native Rust release asset published under tag
-            <a href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0"><code>quicksearch-v1.0</code></a>.
+            Verified native Rust portable package from release <a href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0"><code>quicksearch-v1.0</code></a>.
           </p>
         </div>
 
@@ -212,164 +195,105 @@
           <article class="download-card" data-platform="windows">
             <div class="download-card-head">
               <h3>Windows</h3>
-              <span class="badge badge-accent">Native Rust Portable ZIP · x64</span>
+              <span class="badge badge-accent">Native Rust Portable · x64</span>
             </div>
             <ul class="download-list">
               <li class="download-item">
                 <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/QuickSearch-rust-v1.0-win-x64.zip">Download QuickSearch v1.0 (.zip)</a>
-                <span class="download-meta"><code>QuickSearch-rust-v1.0-win-x64.zip</code> · 8.2 MB · Contains <code>qsearch-desktop.exe</code>, <code>qcm.exe</code>, and <code>LICENSE</code></span>
+                <span class="download-meta"><code>QuickSearch-rust-v1.0-win-x64.zip</code> · 8.2 MB · Includes <code>qsearch-desktop.exe</code>, <code>qcm.exe</code>, <code>LICENSE</code></span>
               </li>
             </ul>
           </article>
         </div>
 
-        <div class="notice" role="note">
-          <strong>Unsigned Executables &amp; Checksum Verification</strong>
-          QuickSearch v1.0 executables are currently unsigned, so Windows SmartScreen may display a warning on first launch. Verify your archive against
-          <a href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>
-          before extracting.
-        </div>
-
-        <div class="card">
-          <h3>Verify SHA-256 Checksum</h3>
-          <p>Download <a href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/SHA256SUMS.txt">SHA256SUMS.txt</a> alongside your archive and verify in PowerShell:</p>
-          <div class="code-block-wrap">
-            <button type="button" class="copy-btn" data-copy-target="qs-checksum-en" data-copied-label="Copied">Copy</button>
-            <pre><code id="qs-checksum-en">Get-FileHash .\QuickSearch-rust-v1.0-win-x64.zip -Algorithm SHA256
-Get-Content .\SHA256SUMS.txt</code></pre>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="install" aria-labelledby="install-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="install-heading">Installation Instructions</h2>
-        </div>
-
-        <div class="card">
-          <h3>Portable Windows x64 Setup</h3>
-          <ul>
-            <li>Extract <code>QuickSearch-rust-v1.0-win-x64.zip</code> to a writable folder (for example, <code>C:\Tools\QuickSearch</code>) that is <strong>outside</strong> any directory you plan to index.</li>
-            <li>Run <code>qsearch-desktop.exe</code> for the graphical interface, or run <code>qcm.exe --help</code> in PowerShell for the CLI. If Windows SmartScreen warns about an unrecognized publisher, select <strong>More info</strong> → <strong>Run anyway</strong> after checking the SHA-256 hash.</li>
-            <li>By default, both binaries share a <code>data</code> folder beside the executables. You can override it with <code>--data-dir &lt;path&gt;</code> or the <code>QSEARCH_DATA_DIR</code> environment variable.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="usage" aria-labelledby="usage-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="usage-heading">Basic Usage &amp; Query Syntax</h2>
-          <p class="section-subtitle">
-            Type part of a filename, then append scope, extension, time, or count filters only when needed.
-          </p>
-        </div>
-
-        <div class="feature-grid">
-          <article class="card">
-            <h3>Getting Started (Desktop)</h3>
-            <ul>
-              <li>Launch <code>qsearch-desktop.exe</code> and add one or more local folders to index.</li>
-              <li>Check the folder scopes you want to search, then type in the search box for live results.</li>
-              <li>Use <strong>Refresh</strong>, <strong>Rebuild</strong>, or <strong>Reload</strong> after files change on disk or after running CLI index updates.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>CLI Quick Start (<code>qcm.exe</code>)</h3>
+        <details class="details-box">
+          <summary>SHA-256 Verification &amp; SmartScreen Note</summary>
+          <div class="details-content">
+            <p>v1.0 executables are unsigned. Verify against <a href="https://github.com/1Upper/OneTake/releases/download/quicksearch-v1.0/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> before extracting, then choose <strong>More info → Run anyway</strong> if SmartScreen prompts:</p>
             <div class="code-block-wrap">
-              <button type="button" class="copy-btn" data-copy-target="qs-cli-en" data-copied-label="Copied">Copy</button>
-              <pre><code id="qs-cli-en">qcm add "D:\Documents"
-qcm search "report ext:pdf recent:10d last:10"
-qcm search "annual report" --substring --json
-qcm help-all</code></pre>
+              <button type="button" class="copy-btn" data-copy-target="qs-sha-en" data-copied-label="Copied">Copy</button>
+              <pre><code id="qs-sha-en">Get-FileHash .\QuickSearch-rust-v1.0-win-x64.zip -Algorithm SHA256
+Get-Content .\SHA256SUMS.txt</code></pre>
             </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="guide" aria-labelledby="guide-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="guide-heading">Quick Start &amp; Query Reference</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num">1</div>
+            <h3>Extract Anywhere</h3>
+            <p>Unzip to a writable folder (e.g., <code>C:\Tools\QuickSearch</code>) outside any directory you plan to index.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">2</div>
+            <h3>Add Folders</h3>
+            <p>Launch <code>qsearch-desktop.exe</code> and add folders in the sidebar, or run <code>qcm add "D:\Docs"</code>.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">3</div>
+            <h3>Search &amp; Act</h3>
+            <p>Type keywords or field filters to narrow results live; press <kbd>Enter</kbd> to open or <kbd>Ctrl + E</kbd> to reveal.</p>
           </article>
         </div>
 
-        <div class="section" aria-labelledby="query-syntax-heading" style="padding-bottom: 0;">
-          <h3 id="query-syntax-heading">Field Query Examples</h3>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Query</th>
-                  <th scope="col">Meaning</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td><code>report</code> or <code>name:report</code> / <code>名字:合同</code></td><td>Filename (including extension) matches tokens (or contiguous substring in substring mode)</td></tr>
-                <tr><td><code>path:projects 2026</code> / <code>路径:项目</code></td><td>Relative path matches <code>projects</code> and filename matches additional terms</td></tr>
-                <tr><td><code>ext:pdf,docx</code> / <code>类型:pdf,docx</code></td><td>Last extension is <code>pdf</code> or <code>docx</code> (commas mean OR within one <code>ext:</code> filter)</td></tr>
-                <tr><td><code>tag:featured</code> / <code>标签:精选</code></td><td>Matches tags stored in existing <code>.prop</code> sidecar metadata</td></tr>
-                <tr><td><code>glob:*.pdf</code></td><td>Whole-filename wildcard match (<code>*</code> and <code>?</code> are otherwise literal)</td></tr>
-                <tr><td><code>recent:10d</code> / <code>recent:3h</code> / <code>最近:10天</code></td><td>Modified within the past 10 days (240 hours) or 3 hours</td></tr>
-                <tr><td><code>last:10</code> / <code>最新:10</code></td><td>Newest 10 matching files globally, sorted by modification time descending</td></tr>
-              </tbody>
-            </table>
-          </div>
+        <div class="table-wrap" style="margin-bottom: 1.5rem;">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Filter / Shortcut</th>
+                <th scope="col">Effect</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><code>ext:pdf,docx</code> / <code>类型:pdf</code></td><td>Match by file extension (comma = OR)</td></tr>
+              <tr><td><code>path:2026</code> / <code>路径:项目</code></td><td>Filter by relative folder path</td></tr>
+              <tr><td><code>recent:10d</code> · <code>last:10</code></td><td>Modified in last 10 days · top 10 newest matches</td></tr>
+              <tr><td><code>tag:featured</code> · <code>glob:*.md</code></td><td>Match <code>.prop</code> sidecar tag · wildcard filename match</td></tr>
+              <tr><td><kbd>Ctrl + F</kbd> · <kbd>Alt + S</kbd> · <kbd>Ctrl + C</kbd></td><td>Focus search · focus &amp; select all · copy full path</td></tr>
+            </tbody>
+          </table>
         </div>
 
-        <div class="section" aria-labelledby="shortcuts-heading" style="padding-bottom: 0;">
-          <h3 id="shortcuts-heading">Desktop Keyboard Shortcuts</h3>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Action</th>
-                  <th scope="col">Shortcut</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td>Focus search box</td><td><kbd>Ctrl + F</kbd></td></tr>
-                <tr><td>Focus search box and select current query</td><td><kbd>Alt + S</kbd></td></tr>
-                <tr><td>Navigate / apply / dismiss suggestions</td><td><kbd>Up</kbd> / <kbd>Down</kbd> · <kbd>Tab</kbd> or <kbd>Enter</kbd> · <kbd>Esc</kbd></td></tr>
-                <tr><td>Open selected result</td><td><kbd>Enter</kbd></td></tr>
-                <tr><td>Reveal in File Explorer</td><td><kbd>Ctrl + E</kbd></td></tr>
-                <tr><td>Copy full path</td><td><kbd>Ctrl + C</kbd></td></tr>
-                <tr><td>Copy parent directory path</td><td><kbd>Ctrl + D</kbd></td></tr>
-              </tbody>
-            </table>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <div class="spec-label">Platform</div>
+            <div class="spec-value">Windows 10 / 11 (64-bit x64) with DirectX 12</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label">Dependencies</div>
+            <div class="spec-value">None — statically linked MSVC runtime</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label">Index Scope</div>
+            <div class="spec-value">Filenames, paths, sizes, timestamps, and <code>.prop</code> metadata</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label">Data Directory</div>
+            <div class="spec-value">Shared <code>data/</code> beside binaries (or <code>--data-dir</code>)</div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="requirements" aria-labelledby="requirements-heading">
+    <section class="section" aria-label="Support">
       <div class="container">
-        <div class="section-header">
-          <h2 id="requirements-heading">System Requirements &amp; Limitations</h2>
-        </div>
-
-        <div class="card">
-          <ul>
-            <li><strong>Operating System:</strong> 64-bit Windows 10 or Windows 11 (x64) with DirectX 12 support for the desktop GUI and a minimum window size of <code>960 × 640</code> logical pixels.</li>
-            <li><strong>Runtime Dependencies:</strong> None — the MSVC C runtime is statically linked, so no .NET runtime, browser engine, or Visual C++ Redistributable installation is needed.</li>
-            <li><strong>Filename &amp; Metadata Indexing Only:</strong> File contents are not indexed. QuickSearch indexes filenames, relative paths, file sizes/modification timestamps, and <code>.prop</code> sidecar metadata.</li>
-            <li><strong>Data Directory Placement:</strong> Keep the runtime <code>data</code> directory outside any indexed root folder.</li>
-            <li><strong>Multi-File Moves &amp; Concurrency:</strong> Multi-file moves never overwrite existing files, but are not transactional if interrupted mid-batch. A process lock prevents concurrent index writers; after updating indexes from the CLI, click <strong>Reload</strong> in a running desktop window.</li>
-            <li><strong>Code Signing:</strong> Release v1.0 executables are unsigned.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="support" aria-labelledby="support-heading">
-      <div class="container">
-        <div class="card">
-          <h2 id="support-heading">Release Notes &amp; Support</h2>
-          <p>
-            View the full asset list and release notes for version 1.0 on the
-            <a href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0">QuickSearch v1.0 Release Page</a>.
-          </p>
-          <p>
-            To report an issue or ask a question, open a ticket in the
-            <a href="https://github.com/1Upper/OneTake/issues">OneTake Issue Tracker</a>
-            and mention <code>QuickSearch v1.0</code> along with your Windows version.
-          </p>
+        <div class="support-bar">
+          <div>
+            <h2>Release Notes &amp; Support</h2>
+            <p>View full v1.0 release notes or report an issue on OneTake.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0">v1.0 Release</a>
+            <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/issues">Report Issue</a>
+          </div>
         </div>
       </div>
     </section>
@@ -387,11 +311,11 @@ qcm help-all</code></pre>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>QuickSearch v1.0 · Published on OneTake by 1Upper</p>
+      <p>QuickSearch v1.0 · Published by 1Upper on OneTake</p>
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="../../">OneTake Hub</a>
         <a href="../zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
-        <a href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0">v1.0 Release</a>
+        <a href="https://github.com/1Upper/OneTake/releases/tag/quicksearch-v1.0">Release v1.0</a>
         <a href="https://github.com/1Upper/OneTake/issues">Support</a>
       </nav>
     </div>

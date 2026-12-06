@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QuickMarkPad — Documentation &amp; Downloads | OneTake</title>
-  <meta name="description" content="QuickMarkPad is a cross-platform, Word-inspired WYSIWYG Markdown desktop editor built with Rust and Tauri 2 for Windows, macOS, and Linux.">
+  <meta name="description" content="QuickMarkPad is a cross-platform, Word-inspired WYSIWYG Markdown desktop editor built with Rust and Tauri 2.">
   <link rel="canonical" href="https://1upper.github.io/OneTake/quickmarkpad/en/">
   <link rel="alternate" hreflang="en" href="https://1upper.github.io/OneTake/quickmarkpad/en/">
   <link rel="alternate" hreflang="zh-CN" href="https://1upper.github.io/OneTake/quickmarkpad/zh-cn/">
@@ -12,23 +12,21 @@
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
   <link rel="stylesheet" href="../../assets/styles.css">
 </head>
-<body>
+<body data-product="quickmarkpad">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="../../">
-        <img class="brand-mark" src="../../assets/favicon.svg" alt="" width="28" height="28">
+        <img class="brand-mark" src="../../assets/favicon.svg" alt="" width="30" height="30">
         <span>OneTake</span>
       </a>
       <nav class="header-nav" aria-label="QuickMarkPad navigation">
         <a class="nav-link" href="../../">Hub</a>
-        <a class="nav-link" href="#features">Features</a>
         <a class="nav-link" href="#screenshots">Screenshots</a>
+        <a class="nav-link" href="#features">Features</a>
         <a class="nav-link" href="#downloads">Downloads</a>
-        <a class="nav-link" href="#install">Install</a>
-        <a class="nav-link" href="#usage">Usage</a>
-        <a class="nav-link" href="#requirements">Requirements</a>
+        <a class="nav-link" href="#guide">Guide</a>
         <div class="lang-switcher" role="group" aria-label="Language switcher">
           <a class="lang-link" href="./" aria-current="page" lang="en" hreflang="en">English</a>
           <a class="lang-link" href="../zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
@@ -42,26 +40,25 @@
       <div class="container">
         <div class="hero-card">
           <div class="hero-top">
-            <img class="app-icon" src="../../assets/quickmarkpad/icon-128.png" alt="QuickMarkPad application icon" width="56" height="56">
+            <img class="app-icon" src="../../assets/quickmarkpad/icon-128.png" alt="QuickMarkPad icon" width="64" height="64">
             <div>
               <p class="eyebrow">Desktop Markdown Editor</p>
               <h1>QuickMarkPad</h1>
             </div>
           </div>
           <p class="lead">
-            A cross-platform, Word-inspired WYSIWYG Markdown desktop editor built with Rust and Tauri 2 — combining a centered Fluent paper canvas, round-trip Markdown fidelity, multi-tab editing, customizable WCAG AA themes, and optional GitHub Copilot CLI writing assistance.
+            A calm, Word-style WYSIWYG Markdown editor built with Rust and Tauri 2 — keeping your Markdown files clean, portable, and effortless to write.
           </p>
           <div class="meta-badges">
-            <span class="badge badge-accent">Version 1.0.0</span>
-            <span class="badge">Windows x64</span>
-            <span class="badge">macOS (Apple Silicon &amp; Intel)</span>
-            <span class="badge">Linux x64 (.deb &amp; AppImage)</span>
+            <span class="badge badge-accent">v1.0.0 Available</span>
+            <span class="badge">Windows · macOS · Linux</span>
+            <span class="badge">Rust + Tauri 2</span>
             <span class="badge">MIT License</span>
           </div>
           <div class="actions">
             <a class="btn btn-primary" href="#downloads">Download v1.0.0</a>
             <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0">Release Notes</a>
-            <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/issues">Support &amp; Issues</a>
+            <a class="btn btn-secondary" href="https://github.com/1Upper/OneTake/issues">Support</a>
           </div>
         </div>
       </div>
@@ -71,9 +68,7 @@
       <div class="container">
         <div class="section-header">
           <h2 id="screenshots-heading">Screenshots</h2>
-          <p class="section-subtitle">
-            Real captures from QuickMarkPad showing the Light and Dark themes, hunk-level Copilot AI diff review, and Preferences drawer. Select any image to view it larger.
-          </p>
+          <p class="section-subtitle">Click any capture to inspect in full resolution.</p>
         </div>
 
         <div class="screenshot-grid">
@@ -81,52 +76,44 @@
             <a class="screenshot-trigger"
                href="../../assets/quickmarkpad/editor-light-en.png"
                data-lightbox-src="../../assets/quickmarkpad/editor-light-en.png"
-               data-lightbox-alt="QuickMarkPad editor in Light theme with document outline, ribbon toolbar, and centered paper canvas"
-               data-lightbox-caption="Fluent Paper (Light) — Rich Text editor, collapsible heading outline, and adaptive ribbon toolbar">
-              <img src="../../assets/quickmarkpad/editor-light-en.png"
-                   alt="QuickMarkPad editor in Light theme with document outline, ribbon toolbar, and centered paper canvas"
-                   width="2720" height="1720">
+               data-lightbox-alt="QuickMarkPad editor in Fluent Paper light theme with outline and ribbon toolbar"
+               data-lightbox-caption="Fluent Paper (Light) — Centered paper canvas, outline sidebar, and adaptive ribbon">
+              <img src="../../assets/quickmarkpad/editor-light-en.png" alt="QuickMarkPad editor in Fluent Paper light theme" width="2720" height="1720">
             </a>
-            <figcaption>Fluent Paper (Light) — Rich Text canvas, outline sidebar, and ribbon toolbar.</figcaption>
-          </figure>
-
-          <figure class="screenshot-figure">
-            <a class="screenshot-trigger"
-               href="../../assets/quickmarkpad/editor-dark-en.png"
-               data-lightbox-src="../../assets/quickmarkpad/editor-dark-en.png"
-               data-lightbox-alt="QuickMarkPad editor in Dark theme displaying formatted headings, bullet lists, and a table"
-               data-lightbox-caption="Fluent Obsidian (Dark) — High-contrast dark theme with status bar and language switcher">
-              <img src="../../assets/quickmarkpad/editor-dark-en.png"
-                   alt="QuickMarkPad editor in Dark theme displaying formatted headings, bullet lists, and a table"
-                   width="2720" height="1720" loading="lazy">
-            </a>
-            <figcaption>Fluent Obsidian (Dark) — Dark appearance mode with live status bar.</figcaption>
+            <figcaption>Fluent Paper (Light) — Centered canvas, heading outline, and adaptive ribbon.</figcaption>
           </figure>
 
           <figure class="screenshot-figure">
             <a class="screenshot-trigger"
                href="../../assets/quickmarkpad/diff-light-en.png"
                data-lightbox-src="../../assets/quickmarkpad/diff-light-en.png"
-               data-lightbox-alt="Review Copilot AI Changes modal showing line-by-line hunk diff with Keep, Apply Selected Hunks, Accept All, and Reject All controls"
-               data-lightbox-caption="Copilot AI Hunk Diff Review — Keep or skip individual hunks before applying changes">
-              <img src="../../assets/quickmarkpad/diff-light-en.png"
-                   alt="Review Copilot AI Changes modal showing line-by-line hunk diff with Keep, Apply Selected Hunks, Accept All, and Reject All controls"
-                   width="2720" height="1720" loading="lazy">
+               data-lightbox-alt="Copilot AI hunk-level diff review modal in QuickMarkPad"
+               data-lightbox-caption="Copilot AI Diff Review — Accept or skip changes per hunk with single-step Undo">
+              <img src="../../assets/quickmarkpad/diff-light-en.png" alt="Copilot AI hunk-level diff review modal" width="2720" height="1720" loading="lazy">
             </a>
-            <figcaption>Copilot AI Diff Modal — Review additions and deletions per hunk with single-step Undo.</figcaption>
+            <figcaption>Copilot AI Diff — Review and accept edits hunk by hunk before applying.</figcaption>
           </figure>
 
           <figure class="screenshot-figure">
             <a class="screenshot-trigger"
                href="../../assets/quickmarkpad/settings-light-en.png"
                data-lightbox-src="../../assets/quickmarkpad/settings-light-en.png"
-               data-lightbox-alt="Preferences drawer showing Appearance, Editor, Copilot AI, and Shortcuts tabs with theme presets and accent color swatches"
-               data-lightbox-caption="Preferences Drawer — Configure themes, accent colors, editor options, Copilot AI, and shortcuts">
-              <img src="../../assets/quickmarkpad/settings-light-en.png"
-                   alt="Preferences drawer showing Appearance, Editor, Copilot AI, and Shortcuts tabs with theme presets and accent color swatches"
-                   width="2720" height="1720" loading="lazy">
+               data-lightbox-alt="Preferences drawer showing theme presets, accent colors, editor, and Copilot AI settings"
+               data-lightbox-caption="Preferences — Built-in WCAG AA themes, custom TOML import, and shortcut settings">
+              <img src="../../assets/quickmarkpad/settings-light-en.png" alt="QuickMarkPad preferences drawer" width="2720" height="1720" loading="lazy">
             </a>
-            <figcaption>Preferences Drawer — Appearance, custom TOML theme import, Editor, Copilot AI, and Shortcuts.</figcaption>
+            <figcaption>Preferences — WCAG AA theme presets, custom TOML themes, and shortcuts.</figcaption>
+          </figure>
+
+          <figure class="screenshot-figure">
+            <a class="screenshot-trigger"
+               href="../../assets/quickmarkpad/editor-dark-en.png"
+               data-lightbox-src="../../assets/quickmarkpad/editor-dark-en.png"
+               data-lightbox-alt="QuickMarkPad editor in Fluent Obsidian dark theme"
+               data-lightbox-caption="Fluent Obsidian (Dark) — High-contrast dark theme with live status bar">
+              <img src="../../assets/quickmarkpad/editor-dark-en.png" alt="QuickMarkPad editor in Fluent Obsidian dark theme" width="2720" height="1720" loading="lazy">
+            </a>
+            <figcaption>Fluent Obsidian (Dark) — High-contrast dark appearance with status bar.</figcaption>
           </figure>
         </div>
       </div>
@@ -135,60 +122,82 @@
     <section class="section" id="features" aria-labelledby="features-heading">
       <div class="container">
         <div class="section-header">
-          <h2 id="features-heading">Verified Features</h2>
-          <p class="section-subtitle">
-            Designed for comfortable everyday Markdown authoring while preserving clean, predictable source files.
-          </p>
+          <h2 id="features-heading">Key Features</h2>
         </div>
 
-        <div class="feature-grid">
-          <article class="card">
-            <h3>Word-Style Fluent Interface</h3>
-            <ul>
-              <li>Centered paper canvas with configurable page width (600–1200 px) and zoom (50%–200% via <code>Ctrl/Cmd + Scroll</code>).</li>
-              <li>Adaptive ribbon toolbar with automatic overflow dropdown, plus contextual bars for tables and code blocks.</li>
-              <li>Collapsible document outline generated from <code>H1–H6</code> headings, Fullscreen (<code>F11</code>), and Focus Mode (<code>Ctrl/Cmd + Shift + F</code>).</li>
-              <li>One-click switch between <strong>Rich Text (WYSIWYG)</strong> and <strong>Source</strong> mode (<code>Ctrl/Cmd + /</code>).</li>
-            </ul>
+        <div class="bento-grid">
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+            </div>
+            <h3>Fluent Paper Canvas</h3>
+            <p>Word-style ribbon, collapsible heading outline, Focus Mode, and instant Rich Text / Source toggle.</p>
           </article>
 
-          <article class="card">
-            <h3>CommonMark + GFM Fidelity</h3>
-            <ul>
-              <li>Supports headings, paragraphs, bold, italic, underline, strikethrough, inline code, blockquotes, horizontal rules, bulleted/numbered/nested task lists, visual tables with alignment, and syntax-highlighted code blocks.</li>
-              <li>Local, pasted, and drag-and-dropped images are saved into <code>&lt;document-dir&gt;/assets/</code>.</li>
-              <li>Rope-backed Rust document core preserves <code>LF</code>/<code>CRLF</code> line endings and untouched Markdown blocks without format drift.</li>
-              <li>Optional Markdown symbol auto-completion (<code>*</code>, <code>`</code>, <code>~</code>, brackets) and <code>/</code> slash insert menu.</li>
-            </ul>
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Clean GFM Round-Trip</h3>
+            <p>Full CommonMark + GFM tables, tasks, code blocks, and images with zero formatting drift on save.</p>
           </article>
 
-          <article class="card">
-            <h3>Multi-Tab, Recovery &amp; Export</h3>
-            <ul>
-              <li>Multi-tab editing, Recent Files history, drag-and-drop file opening, and file association support for <code>.md</code>, <code>.markdown</code>, <code>.mdown</code>, and <code>.mkd</code>.</li>
-              <li>Configurable session snapshot interval for hot-exit and crash recovery (never overwrites original files automatically).</li>
-              <li>External file change watcher with <strong>Reload from Disk</strong> or <strong>Keep My Version</strong> banner.</li>
-              <li>Export to standalone HTML or Print / Save as PDF, optionally applying the active theme and syntax highlighting.</li>
-            </ul>
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></svg>
+            </div>
+            <h3>Optional Copilot AI</h3>
+            <p>Format optimization, tone polishing, and Ghost Text completion with safe hunk-level diff review.</p>
           </article>
 
-          <article class="card">
-            <h3>Optional GitHub Copilot CLI AI</h3>
-            <ul>
-              <li><strong>Optimize Format</strong>: tidies Markdown headings, lists, tables, spacing, and code fences without altering prose.</li>
-              <li><strong>Polish Content</strong>: refines clarity and flow in <strong>Formal</strong>, <strong>Concise</strong>, <strong>Academic</strong>, or <strong>Professional</strong> style.</li>
-              <li><strong>Auto-Complete (<code>Alt + \</code>)</strong>: generates inline Ghost Text (<code>Tab</code> to accept, <code>Esc</code> to dismiss).</li>
-              <li>Selection-aware with hunk-level diff review (Accept All, Reject All, or per-hunk Keep/Skip), single-step Undo, cancellation, and zero file-write or shell tool permissions.</li>
-            </ul>
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="10" y1="4" x2="10" y2="9"/></svg>
+            </div>
+            <h3>Multi-Tab &amp; Safe Recovery</h3>
+            <p>Tabbed workspace, hot-exit crash snapshots, and external disk-change detection that never overwrites silently.</p>
           </article>
 
-          <article class="card">
-            <h3>Multi-Language &amp; Accessible Themes</h3>
-            <ul>
-              <li>4 built-in interface languages: English (<code>en-US</code>), Simplified Chinese (<code>zh-CN</code>), Traditional Chinese (<code>zh-TW</code>), and Japanese (<code>ja-JP</code>), with instant switching.</li>
-              <li>Locale-aware word and CJK character counting in the status bar.</li>
-              <li>Light, Dark, and Follow System modes, custom accent colors, 4 built-in WCAG AA themes (<code>Fluent Paper</code>, <code>Warm Ivory</code>, <code>Fluent Obsidian</code>, <code>Nordic Slate</code>), and custom <code>.toml</code> theme import.</li>
-            </ul>
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18v-18z"/></svg>
+            </div>
+            <h3>WCAG AA Themes &amp; i18n</h3>
+            <p>4 built-in themes, custom <code>.toml</code> import, and 4 UI languages (EN, 简体中文, 繁體中文, 日本語).</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </div>
+            <h3>HTML &amp; PDF Export</h3>
+            <p>Export standalone styled HTML or print to PDF preserving your active theme and syntax highlighting.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="use-cases" aria-labelledby="use-cases-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="use-cases-heading">Built For</h2>
+        </div>
+        <div class="usecase-grid">
+          <article class="usecase-card">
+            <h3>Technical Docs &amp; READMEs</h3>
+            <p>Edit repo Markdown visually while keeping diffs spotless for Git pull requests.</p>
+          </article>
+          <article class="usecase-card">
+            <h3>Design Specs &amp; Reports</h3>
+            <p>Draft structured tables, outlines, and code blocks, then export directly to clean PDF or HTML.</p>
+          </article>
+          <article class="usecase-card">
+            <h3>Distraction-Free Writing</h3>
+            <p>Write long-form notes on a calm centered paper canvas with Focus Mode and CJK word counts.</p>
+          </article>
+          <article class="usecase-card">
+            <h3>Controlled AI Polishing</h3>
+            <p>Tighten tone or fix Markdown formatting via Copilot CLI without losing editorial control.</p>
           </article>
         </div>
       </div>
@@ -197,10 +206,9 @@
     <section class="section" id="downloads" aria-labelledby="downloads-heading">
       <div class="container">
         <div class="section-header">
-          <h2 id="downloads-heading">Downloads — QuickMarkPad v1.0.0</h2>
+          <h2 id="downloads-heading">Downloads — v1.0.0</h2>
           <p class="section-subtitle">
-            All packages below link directly to verified release assets published under tag
-            <a href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0"><code>quickmarkpad-v1.0.0</code></a>.
+            Verified installers from release <a href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0"><code>quickmarkpad-v1.0.0</code></a>.
           </p>
         </div>
 
@@ -208,15 +216,15 @@
           <article class="download-card" data-platform="windows">
             <div class="download-card-head">
               <h3>Windows</h3>
-              <span class="badge">x64 (64-bit)</span>
+              <span class="badge">x64</span>
             </div>
             <ul class="download-list">
               <li class="download-item">
-                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_x64-setup-x86_64-pc-windows-msvc.exe">Download NSIS Installer (.exe)</a>
+                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_x64-setup-x86_64-pc-windows-msvc.exe">NSIS Setup (.exe)</a>
                 <span class="download-meta"><code>QuickMarkPad_1.0.0_x64-setup-x86_64-pc-windows-msvc.exe</code> · 4.1 MB</span>
               </li>
               <li class="download-item">
-                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_x64_en-US-x86_64-pc-windows-msvc.msi">Download Windows Installer (.msi)</a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_x64_en-US-x86_64-pc-windows-msvc.msi">Windows Installer (.msi)</a>
                 <span class="download-meta"><code>QuickMarkPad_1.0.0_x64_en-US-x86_64-pc-windows-msvc.msi</code> · 5.8 MB</span>
               </li>
             </ul>
@@ -229,12 +237,12 @@
             </div>
             <ul class="download-list">
               <li class="download-item">
-                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_aarch64-aarch64-apple-darwin.dmg">Download Apple Silicon (.dmg)</a>
-                <span class="download-meta"><code>QuickMarkPad_1.0.0_aarch64-aarch64-apple-darwin.dmg</code> · arm64 · 5.7 MB</span>
+                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_aarch64-aarch64-apple-darwin.dmg">Apple Silicon (.dmg)</a>
+                <span class="download-meta"><code>QuickMarkPad_1.0.0_aarch64-aarch64-apple-darwin.dmg</code> · 5.7 MB</span>
               </li>
               <li class="download-item">
-                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_x64-x86_64-apple-darwin.dmg">Download Intel Mac (.dmg)</a>
-                <span class="download-meta"><code>QuickMarkPad_1.0.0_x64-x86_64-apple-darwin.dmg</code> · x86_64 · 5.9 MB</span>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_x64-x86_64-apple-darwin.dmg">Intel Mac (.dmg)</a>
+                <span class="download-meta"><code>QuickMarkPad_1.0.0_x64-x86_64-apple-darwin.dmg</code> · 5.9 MB</span>
               </li>
             </ul>
           </article>
@@ -242,178 +250,118 @@
           <article class="download-card" data-platform="linux">
             <div class="download-card-head">
               <h3>Linux</h3>
-              <span class="badge">x86_64 (amd64)</span>
+              <span class="badge">x86_64</span>
             </div>
             <ul class="download-list">
               <li class="download-item">
-                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.deb">Download Debian / Ubuntu (.deb)</a>
+                <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.deb">Debian / Ubuntu (.deb)</a>
                 <span class="download-meta"><code>QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.deb</code> · 7.3 MB</span>
               </li>
               <li class="download-item">
-                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.AppImage">Download Portable AppImage</a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.AppImage">Portable AppImage</a>
                 <span class="download-meta"><code>QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.AppImage</code> · 81.5 MB</span>
               </li>
             </ul>
           </article>
         </div>
 
-        <div class="notice" role="note">
-          <strong>Unsigned Installers &amp; Checksum Verification</strong>
-          QuickMarkPad v1.0.0 installers are currently unsigned. Windows SmartScreen and macOS Gatekeeper may display a security warning before installation or first launch. Always verify your download against
-          <a href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>.
-        </div>
-
-        <div class="card">
-          <h3>Verify SHA-256 Checksum</h3>
-          <p>Download <a href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/SHA256SUMS.txt">SHA256SUMS.txt</a> alongside your installer and compare the hash:</p>
-          <div class="code-block-wrap">
-            <button type="button" class="copy-btn" data-copy-target="checksum-cmd-en" data-copied-label="Copied">Copy</button>
-            <pre><code id="checksum-cmd-en"># Windows (PowerShell)
+        <details class="details-box">
+          <summary>SHA-256 Verification &amp; Unsigned Installer Notes</summary>
+          <div class="details-content">
+            <p>v1.0.0 installers are unsigned, so Windows SmartScreen or macOS Gatekeeper may warn on first run. Verify against <a href="https://github.com/1Upper/OneTake/releases/download/quickmarkpad-v1.0.0/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> before launching:</p>
+            <div class="code-block-wrap">
+              <button type="button" class="copy-btn" data-copy-target="qmp-sha-en" data-copied-label="Copied">Copy</button>
+              <pre><code id="qmp-sha-en"># Windows PowerShell
 Get-FileHash .\QuickMarkPad_1.0.0_x64-setup-x86_64-pc-windows-msvc.exe -Algorithm SHA256
 
-# macOS
+# macOS / Linux
 shasum -a 256 QuickMarkPad_1.0.0_aarch64-aarch64-apple-darwin.dmg
-
-# Linux
 sha256sum -c --ignore-missing SHA256SUMS.txt</code></pre>
+            </div>
+            <ul>
+              <li><strong>Windows:</strong> Select <strong>More info → Run anyway</strong> after checking the hash.</li>
+              <li><strong>macOS:</strong> Drag to <code>Applications</code>; Control-click → <strong>Open</strong> on first launch.</li>
+              <li><strong>Linux:</strong> Install via <code>sudo apt install ./QuickMarkPad_*.deb</code>, or run <code>chmod +x</code> on the AppImage.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="guide" aria-labelledby="guide-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="guide-heading">Quick Start &amp; Essentials</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num">1</div>
+            <h3>Install &amp; Open</h3>
+            <p>Install for your OS and open any <code>.md</code> file, drag it onto the window, or start a blank document.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">2</div>
+            <h3>Write Visually or in Source</h3>
+            <p>Use the ribbon or type <code>/</code> to insert blocks; press <kbd>Ctrl/Cmd + /</kbd> anytime to toggle raw Markdown.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">3</div>
+            <h3>Optional AI &amp; Export</h3>
+            <p>Enable Copilot CLI in <strong>Preferences → Copilot AI</strong> for diff-reviewed edits, or export to HTML / PDF.</p>
+          </article>
+        </div>
+
+        <div class="table-wrap" style="margin-bottom: 1.5rem;">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Action</th>
+                <th scope="col">Shortcut</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>New / Open / Save</td><td><kbd>Ctrl/Cmd + N</kbd> · <kbd>Ctrl/Cmd + O</kbd> · <kbd>Ctrl/Cmd + S</kbd></td></tr>
+              <tr><td>Toggle Rich Text / Source</td><td><kbd>Ctrl/Cmd + /</kbd></td></tr>
+              <tr><td>Focus Mode / Fullscreen</td><td><kbd>Ctrl/Cmd + Shift + F</kbd> · <kbd>F11</kbd></td></tr>
+              <tr><td>Find / Replace</td><td><kbd>Ctrl/Cmd + F</kbd> · <kbd>Ctrl/Cmd + H</kbd></td></tr>
+              <tr><td>Slash Insert / AI Auto-Complete</td><td><kbd>/</kbd> · <kbd>Alt + \</kbd> (<kbd>Tab</kbd> accept, <kbd>Esc</kbd> dismiss)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="spec-grid">
+          <div class="spec-item">
+            <div class="spec-label">Platforms</div>
+            <div class="spec-value">Windows 10/11 (x64), macOS (arm64 / x64), Linux (x86_64)</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label">Webview Runtime</div>
+            <div class="spec-value">WebView2 (Windows), WebKit (macOS), WebKitGTK (Linux)</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label">Copilot AI</div>
+            <div class="spec-value">Optional — requires authenticated GitHub Copilot CLI</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-label">Signing Status</div>
+            <div class="spec-value">v1.0.0 binaries are unsigned; SHA-256 provided</div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="install" aria-labelledby="install-heading">
+    <section class="section" aria-label="Support">
       <div class="container">
-        <div class="section-header">
-          <h2 id="install-heading">Installation Instructions</h2>
-        </div>
-
-        <div class="feature-grid">
-          <article class="card">
-            <h3>Windows (x64)</h3>
-            <ul>
-              <li>Download either the NSIS <code>.exe</code> setup or the <code>.msi</code> Windows Installer.</li>
-              <li>Run the installer. If Windows SmartScreen warns about an unrecognized publisher, select <strong>More info</strong> and choose <strong>Run anyway</strong> after verifying the SHA-256 checksum.</li>
-              <li>Launch QuickMarkPad from the Start Menu. Optionally enable <code>.md</code> file associations in <strong>Preferences → Editor</strong>.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>macOS (Apple Silicon &amp; Intel)</h3>
-            <ul>
-              <li>Choose the <code>aarch64</code> <code>.dmg</code> for Apple Silicon (M-series) Macs or the <code>x64</code> <code>.dmg</code> for Intel Macs.</li>
-              <li>Open the <code>.dmg</code> image and drag <strong>QuickMarkPad</strong> into your <strong>Applications</strong> folder.</li>
-              <li>Because the app is unsigned, macOS Gatekeeper may block first launch. Right-click <strong>QuickMarkPad</strong> in Applications and select <strong>Open</strong>, or allow it in <strong>System Settings → Privacy &amp; Security</strong> after verifying the checksum.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Linux (x86_64)</h3>
-            <ul>
-              <li><strong>Debian / Ubuntu (.deb):</strong> Install via <code>sudo apt install ./QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.deb</code> so system dependencies (GTK 3 / WebKitGTK 4.1) resolve automatically.</li>
-              <li><strong>Portable AppImage:</strong> Mark executable and run: <code>chmod +x QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.AppImage &amp;&amp; ./QuickMarkPad_1.0.0_amd64-x86_64-unknown-linux-gnu.AppImage</code>.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="usage" aria-labelledby="usage-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="usage-heading">Basic Usage</h2>
-          <p class="section-subtitle">
-            QuickMarkPad opens directly into a clean paper canvas so you can start writing immediately.
-          </p>
-        </div>
-
-        <div class="feature-grid">
-          <article class="card">
-            <h3>Editing &amp; Views</h3>
-            <ul>
-              <li>Use the ribbon toolbar or Markdown shortcuts to format headings, lists, task lists, tables, links, images, and code blocks.</li>
-              <li>Toggle between <strong>Rich Text</strong> and <strong>Source</strong> mode at any time with <code>Ctrl/Cmd + /</code>.</li>
-              <li>Click the outline toggle to jump between document headings, or enter <strong>Focus Mode</strong> (<code>Ctrl/Cmd + Shift + F</code>) to hide chrome.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Files, Tabs &amp; Exporting</h3>
-            <ul>
-              <li>Work across multiple documents using tabs, drag-and-drop <code>.md</code> files onto the window, or reopen recent files from the History button.</li>
-              <li>Session snapshots protect unsaved work across restarts without overwriting your files on disk.</li>
-              <li>Use the Export menu to save styled <strong>HTML</strong> or <strong>Print / Export PDF</strong>.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Optional Copilot AI Setup</h3>
-            <ul>
-              <li>Install GitHub Copilot CLI (<code>copilot</code> on your <code>PATH</code>) and sign in with <code>copilot login</code>.</li>
-              <li>Open <strong>Preferences → Copilot AI</strong> and click <strong>Re-check Copilot CLI</strong> to confirm readiness, choose a model, set a default polish style, or customize prompt templates.</li>
-              <li>Select text and choose <strong>Optimize Format</strong> or <strong>Polish Content</strong>, or press <code>Alt + \</code> for inline <strong>Auto-Complete</strong>.</li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="section" aria-labelledby="shortcuts-heading" style="padding-bottom: 0;">
-          <h3 id="shortcuts-heading">Keyboard Shortcuts</h3>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Action</th>
-                  <th scope="col">Shortcut</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td>Bold / Italic / Underline</td><td><kbd>Ctrl/Cmd + B</kbd> · <kbd>Ctrl/Cmd + I</kbd> · <kbd>Ctrl/Cmd + U</kbd></td></tr>
-                <tr><td>Save / Save All</td><td><kbd>Ctrl/Cmd + S</kbd> · <kbd>Ctrl/Cmd + Alt + S</kbd></td></tr>
-                <tr><td>Close Tab</td><td><kbd>Ctrl/Cmd + W</kbd></td></tr>
-                <tr><td>Find &amp; Replace</td><td><kbd>Ctrl/Cmd + F</kbd></td></tr>
-                <tr><td>Undo / Redo</td><td><kbd>Ctrl/Cmd + Z</kbd> · <kbd>Ctrl/Cmd + Y</kbd></td></tr>
-                <tr><td>Toggle Source Mode</td><td><kbd>Ctrl/Cmd + /</kbd></td></tr>
-                <tr><td>Toggle Fullscreen</td><td><kbd>F11</kbd></td></tr>
-                <tr><td>Toggle Focus Mode</td><td><kbd>Ctrl/Cmd + Shift + F</kbd></td></tr>
-                <tr><td>AI Auto-Complete (Ghost Text)</td><td><kbd>Alt + \</kbd> (<kbd>Tab</kbd> accept, <kbd>Esc</kbd> dismiss)</td></tr>
-                <tr><td>Zoom Paper Canvas (50%–200%)</td><td><kbd>Ctrl/Cmd + Scroll</kbd></td></tr>
-              </tbody>
-            </table>
+        <div class="support-bar">
+          <div>
+            <h2>Release Notes &amp; Support</h2>
+            <p>Need help or found an issue? Check the release changelog or open an issue on OneTake.</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="requirements" aria-labelledby="requirements-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="requirements-heading">System Requirements &amp; Limitations</h2>
-        </div>
-
-        <div class="card">
-          <ul>
-            <li><strong>Windows:</strong> 64-bit Windows (x64) with Microsoft Edge WebView2 Runtime (pre-installed on Windows 10 and Windows 11).</li>
-            <li><strong>macOS:</strong> Apple Silicon (<code>aarch64</code>) or Intel (<code>x86_64</code>) Mac. Use the matching <code>.dmg</code> for your CPU architecture.</li>
-            <li><strong>Linux:</strong> 64-bit <code>x86_64</code> Linux. The <code>.deb</code> package requires GTK 3 and WebKitGTK 4.1 (<code>libwebkit2gtk-4.1</code>, standard on Ubuntu 22.04+ / Debian 12+). The <code>.AppImage</code> requires FUSE (or run with <code>--appimage-extract-and-run</code>).</li>
-            <li><strong>Code Signing:</strong> Release v1.0.0 installers are unsigned, so OS security prompts (SmartScreen / Gatekeeper) are expected on first run.</li>
-            <li><strong>Optional AI Features:</strong> Copilot AI workflows require an active local GitHub Copilot CLI installation (<code>copilot</code>) and authentication. Without it, all offline editing, themes, outline, and export features remain fully available.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="support" aria-labelledby="support-heading">
-      <div class="container">
-        <div class="card">
-          <h2 id="support-heading">Release Notes &amp; Support</h2>
-          <p>
-            View the full asset list and changelog for version 1.0.0 on the
-            <a href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0">QuickMarkPad v1.0.0 Release Page</a>.
-          </p>
-          <p>
-            To report a bug, ask a question, or request a feature, open an issue in the
-            <a href="https://github.com/1Upper/OneTake/issues">OneTake Issue Tracker</a>
-            and mention <code>QuickMarkPad v1.0.0</code> along with your operating system.
-          </p>
+          <div class="actions">
+            <a class="btn btn-secondary btn-sm" href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0">v1.0.0 Release</a>
+            <a class="btn btn-primary btn-sm" href="https://github.com/1Upper/OneTake/issues">Report Issue</a>
+          </div>
         </div>
       </div>
     </section>
@@ -431,11 +379,11 @@ sha256sum -c --ignore-missing SHA256SUMS.txt</code></pre>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>QuickMarkPad v1.0.0 · Published on OneTake by 1Upper</p>
+      <p>QuickMarkPad v1.0.0 · Published by 1Upper on OneTake</p>
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="../../">OneTake Hub</a>
         <a href="../zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
-        <a href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0">v1.0.0 Release</a>
+        <a href="https://github.com/1Upper/OneTake/releases/tag/quickmarkpad-v1.0.0">Release v1.0.0</a>
         <a href="https://github.com/1Upper/OneTake/issues">Support</a>
       </nav>
     </div>
